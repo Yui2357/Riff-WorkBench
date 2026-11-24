@@ -1,0 +1,48 @@
+{
+  "node": "v24.22.1",
+  "npm": "11.9.0",
+  "validationProject": "/workspace/scratch/ff92c8e67ede/riff-tuner-verify-gb2vnztf/riff-workbench",
+  "sourceFilesVerified": 61,
+  "commands": [
+    {
+      "command": "npm ci",
+      "exitCode": 0,
+      "seconds": 3.106,
+      "passed": null,
+      "failed": null,
+      "log": "clean-ci.txt"
+    },
+    {
+      "command": "npm run typecheck",
+      "exitCode": 0,
+      "seconds": 6.425,
+      "passed": null,
+      "failed": null,
+      "log": "clean-typecheck.txt"
+    },
+    {
+      "command": "npm test",
+      "exitCode": 0,
+      "seconds": 29.705,
+      "passed": 299,
+      "failed": 0,
+      "log": "clean-tests.txt"
+    },
+    {
+      "command": "npm run build",
+      "exitCode": 0,
+      "seconds": 6.632,
+      "passed": null,
+      "failed": null,
+      "log": "clean-build.txt"
+    },
+    {
+      "command": "TUNER_EVALUATE=1 npm test -- tests/tunerEvaluation.test.ts",
+      "exitCode": 0,
+      "seconds": 26.345,
+      "passed": 1,
+      "failed": 0,
+      "log": "isolated-evaluation.txt"
+    }
+  ]
+}

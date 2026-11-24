@@ -1,0 +1,14 @@
+{
+  "environment": "Chrome 156 / Linux; development server",
+  "evidenceGroups": 38,
+  "automated": {
+    "passed": 299,
+    "failed": 0,
+    "originalTestsUnmodified": 107
+  },
+  "nativeMicrophone": "No device available; NotFound handling verified; real microphone accuracy unverified",
+  "backgroundVisibility": "Unverified; creating another cloud tab did not demonstrate hidden state",
+  "finalConsole": "Unverified; browser policy rejected additional observation",
+  "screenshots": "Actual captures from verification; some precede minor final visual fixes; see report",
+  "scope": "Task 1-3A only"
+}

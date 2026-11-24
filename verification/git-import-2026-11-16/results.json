@@ -1,0 +1,58 @@
+[
+  {
+    "target": "main",
+    "command": "npm ci",
+    "exitCode": 0,
+    "seconds": 5.12,
+    "log": "main-ci.log"
+  },
+  {
+    "target": "main",
+    "command": "npm run typecheck",
+    "exitCode": 0,
+    "seconds": 3.29,
+    "log": "main-run-typecheck.log"
+  },
+  {
+    "target": "main",
+    "command": "npm test",
+    "exitCode": 0,
+    "seconds": 16.91,
+    "log": "main-test.log"
+  },
+  {
+    "target": "main",
+    "command": "npm run build",
+    "exitCode": 0,
+    "seconds": 3.8,
+    "log": "main-run-build.log"
+  },
+  {
+    "target": "wip",
+    "command": "npm ci",
+    "exitCode": 0,
+    "seconds": 2.49,
+    "log": "wip-ci.log"
+  },
+  {
+    "target": "wip",
+    "command": "npm run typecheck",
+    "exitCode": 0,
+    "seconds": 3.38,
+    "log": "wip-run-typecheck.log"
+  },
+  {
+    "target": "wip",
+    "command": "npm test",
+    "exitCode": 0,
+    "seconds": 41.5,
+    "log": "wip-test.log"
+  },
+  {
+    "target": "wip",
+    "command": "npm run build",
+    "exitCode": 0,
+    "seconds": 3.84,
+    "log": "wip-run-build.log"
+  }
+]
