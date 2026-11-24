@@ -1,0 +1,1 @@
+These images came from earlier test-harness failures: a hidden evidence <pre> was incorrectly awaited as visible, and a summary locator matched two details controls. The final six-scenario summary in the parent directory passed after those selectors were corrected. These are retained as historical debugging evidence, not final failures.

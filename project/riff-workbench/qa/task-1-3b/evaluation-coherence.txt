@@ -1,0 +1,14 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm.
+
+> riff-workbench@0.3.0 test
+> vitest run tests/strobeAnalysis.test.ts tests/strobeEvaluation.test.ts tests/strobeWorker.test.ts
+
+
+ RUN  v4.1.12 /workspace/scratch/ff92c8e67ede/task-1-3b/riff-workbench
+
+
+ Test Files  3 passed (3)
+      Tests  194 passed (194)
+   Start at  17:01:13
+   Duration  33.72s (transform 383ms, setup 0ms, import 636ms, tests 36.26s, environment 1ms)
+
