@@ -1,0 +1,39 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm.
+
+> riff-workbench@0.3.0 test
+> vitest run tests/strobeAnalysis.test.ts tests/tunerRepository.test.ts tests/tunerUi.test.tsx tests/tunerInput.test.ts
+
+
+ RUN  v4.1.12 /workspace/scratch/ff92c8e67ede/task-1-3b/riff-workbench
+
+ ❯ tests/strobeAnalysis.test.ts (191 tests | 3 failed) 2948ms
+     × corrects harmonic order for 0.1 8ms
+     × corrects harmonic order for 0.002 1ms
+     × corrects harmonic order for 0 1ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 3 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  tests/strobeAnalysis.test.ts > PCM phase driven strobe > corrects harmonic order for 0.1
+ FAIL  tests/strobeAnalysis.test.ts > PCM phase driven strobe > corrects harmonic order for 0.002
+ FAIL  tests/strobeAnalysis.test.ts > PCM phase driven strobe > corrects harmonic order for 0
+TypeError: harmonics.forEach is not a function
+ ❯ tests/tunerSignals.ts:12:15
+     10|     const t = (i + offset) / sampleRate
+     11|     let x = 0
+     12|     harmonics.forEach((a, k) => {
+       |               ^
+     13|       x += a * Math.sin(2 * Math.PI * hz * (k + 1) * t + phase * (k + …
+     14|     })
+ ❯ signal tests/tunerSignals.ts:9:23
+ ❯ tests/strobeAnalysis.test.ts:12:28
+ ❯ run tests/strobeAnalysis.test.ts:10:16
+ ❯ tests/strobeAnalysis.test.ts:37:18
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/3]⎯
+
+
+ Test Files  1 failed | 3 passed (4)
+      Tests  3 failed | 256 passed (259)
+   Start at  16:49:49
+   Duration  3.66s (transform 774ms, setup 0ms, import 1.17s, tests 3.26s, environment 1ms)
+
