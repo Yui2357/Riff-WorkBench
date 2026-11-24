@@ -1,0 +1,10 @@
+[
+  {
+    "command": "npm test",
+    "exit_code": 1
+  },
+  {
+    "command": "npm run build",
+    "exit_code": 2
+  }
+]

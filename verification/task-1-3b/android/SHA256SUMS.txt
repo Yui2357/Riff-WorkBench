@@ -1,0 +1,2 @@
+34b2d23824a3891d0637692d08ae717e6373b6714b8d0504de8c9b1cc18a2827  RiffWorkbench-signed-release-5-1.apk
+af55c3ca15efb00a98d0609c0c4a6e2a7019ee261c6081e7e3ea06798f15ba4a  RiffWorkbench-web-5-1.zip
