@@ -1,0 +1,43 @@
+{
+  "note": "This is a new backup restore check; historical logs in project/qa are preserved unchanged.",
+  "startedAtUTC": "2026-11-15T15:36:45.349003+00:00",
+  "node": "v24.22.1",
+  "npm": "11.9.0",
+  "sourceFilesVerifiedBefore": 158,
+  "commands": [
+    {
+      "command": "npm ci",
+      "exitCode": 0,
+      "seconds": 9.859,
+      "passed": null,
+      "failed": null,
+      "log": "restore-ci.txt"
+    },
+    {
+      "command": "npm run typecheck",
+      "exitCode": 0,
+      "seconds": 2.708,
+      "passed": null,
+      "failed": null,
+      "log": "restore-typecheck.txt"
+    },
+    {
+      "command": "npm test",
+      "exitCode": 0,
+      "seconds": 16.677,
+      "passed": 299,
+      "failed": 0,
+      "log": "restore-tests.txt"
+    },
+    {
+      "command": "npm run build",
+      "exitCode": 0,
+      "seconds": 3.464,
+      "passed": null,
+      "failed": null,
+      "log": "restore-build.txt"
+    }
+  ],
+  "sourceFilesVerifiedAfter": 158,
+  "finishedAtUTC": "2026-11-15T15:37:18.339751+00:00"
+}

@@ -1,0 +1,28 @@
+$ node --version
+v24.22.1
+exit 0
+
+$ npm --version
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm.
+11.9.0
+exit 0
+
+$ npm ci
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm.
+
+added 58 packages in 10s
+npm notice
+npm notice New major version of npm available! 11.9.0 -> 12.2.2
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.2
+npm notice To update run: npm install -g npm@12.2.2
+npm notice
+exit 0
+
+$ npm run typecheck
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm.
+
+> riff-workbench@0.2.1 typecheck
+> tsc --noEmit
+
+src/pages/MetronomePage.tsx(5,1): error TS6133: 'Icon' is declared but its value is never read.
+exit 2

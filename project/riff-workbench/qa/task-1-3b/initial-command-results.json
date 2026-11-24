@@ -1,0 +1,31 @@
+{
+  "at": "2026-11-13T08:12:41.456413+00:00",
+  "node": "v24.22.1",
+  "npm": "11.9.0",
+  "results": [
+    {
+      "command": "npm ci",
+      "exitCode": 0,
+      "durationSeconds": 13.218,
+      "passedTests": null,
+      "failedTests": null,
+      "log": "clean-ci.txt"
+    },
+    {
+      "command": "npm run typecheck",
+      "exitCode": 0,
+      "durationSeconds": 8.284,
+      "passedTests": null,
+      "failedTests": null,
+      "log": "clean-typecheck.txt"
+    },
+    {
+      "command": "npm test",
+      "exitCode": 1,
+      "durationSeconds": 164.486,
+      "passedTests": 529,
+      "failedTests": 2,
+      "log": "clean-tests.txt"
+    }
+  ]
+}

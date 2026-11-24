@@ -1,0 +1,35 @@
+{
+  "date": "2026-11-13",
+  "checkout": "/workspace/scratch/ff92c8e67ede/riff-task-1-2-verify-x3diq2vv/riff-workbench",
+  "source": "Fresh extraction of the generated complete project ZIP; only reports and verification logs are updated afterward.",
+  "commands": [
+    {
+      "command": "node --version",
+      "exit_code": 0
+    },
+    {
+      "command": "npm --version",
+      "exit_code": 0
+    },
+    {
+      "command": "npm ci",
+      "exit_code": 0
+    },
+    {
+      "command": "npm run typecheck",
+      "exit_code": 0
+    },
+    {
+      "command": "npm test",
+      "exit_code": 0
+    },
+    {
+      "command": "npm run build",
+      "exit_code": 0
+    }
+  ],
+  "application_source_matches_manifest": true,
+  "test_files_passed": 4,
+  "tests_passed": 90,
+  "tests_failed": 0
+}

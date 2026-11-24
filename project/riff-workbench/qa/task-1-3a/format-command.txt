@@ -1,0 +1,24 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm.
+src/tuner/AnalysisSettings.tsx 162ms
+src/tuner/dsp.ts 149ms
+src/tuner/inputEngine.ts 121ms
+src/tuner/music.ts 16ms
+src/tuner/pitch.worker.ts 8ms
+src/tuner/PresetEditor.tsx 34ms
+src/tuner/protocol.ts 5ms
+src/tuner/settings.ts 22ms
+src/tuner/tracker.ts 14ms
+src/tuner/TunerDisplay.tsx 21ms
+src/tuner/useTunerSettings.ts 22ms
+src/pages/TunerPage.tsx 103ms
+src/styles/tuner.css 139ms
+src/data/tunerRepository.ts 10ms
+tests/tunerCapture.test.ts 20ms
+tests/tunerDsp.test.ts 31ms
+tests/tunerEvaluation.test.ts 51ms
+tests/tunerInput.test.ts 94ms
+tests/tunerRepository.test.ts 45ms
+tests/tunerSignals.ts 35ms
+tests/tunerUi.test.tsx 79ms
+qa/tuner-fixture.ts 42ms
+qa/tuner.html 67ms
