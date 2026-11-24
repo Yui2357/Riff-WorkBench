@@ -1,0 +1,61 @@
+{
+  "canonical": "archives/riff-workbench-task-1-3a.zip",
+  "canonicalSHA256": "df58003916a71d41e6cebe139ecccc6a59626dc24fd13f3bbed9ee0991e35552",
+  "canonicalUnpackedFiles": 158,
+  "archives": [
+    {
+      "path": "archives/task-1-1-v0.1.0.zip",
+      "sourceWorkspacePath": "/workspace/scratch/ff92c8e67ede/deliverables/riff-workbench-task-1-1.zip",
+      "bytes": 238103,
+      "sha256": "0012e9b3bf891207ea6b4d1415453605a1ac15b0e93b38e43d60289f4e8e0e90",
+      "packageVersion": "0.1.0",
+      "zipEntries": 40,
+      "zipCrcValid": true
+    },
+    {
+      "path": "archives/task-1-2-v0.2.0.zip",
+      "sourceWorkspacePath": "/workspace/scratch/ff92c8e67ede/deliverables-task-1-2/riff-workbench-task-1-2.zip",
+      "bytes": 574752,
+      "sha256": "f7ed04cbdea515f7d2d38be68f2291e13ad4b30b1aee5d0064b118cb2144a64d",
+      "packageVersion": "0.2.0",
+      "zipEntries": 55,
+      "zipCrcValid": true
+    },
+    {
+      "path": "archives/task-1-2-ui-refined-v0.2.1.zip",
+      "sourceWorkspacePath": "/workspace/scratch/ff92c8e67ede/final-quality-input/riff-workbench-task-1-2-ui-refined.zip",
+      "bytes": 582753,
+      "sha256": "0a959b00c6d985202318102ac3e51473f0a63417c434bd01125e81c6b4dbdcae",
+      "packageVersion": "0.2.1",
+      "zipEntries": 59,
+      "zipCrcValid": true
+    },
+    {
+      "path": "archives/task-1-2-final-v0.2.2.zip",
+      "sourceWorkspacePath": "/workspace/scratch/ff92c8e67ede/deliverables-task-1-2-final/riff-workbench-task-1-2-final.zip",
+      "bytes": 1686692,
+      "sha256": "413e232ac2e65f2551e8f0308edc0ca321cbf57bae033194200a569a1a1d3e40",
+      "packageVersion": "0.2.2",
+      "zipEntries": 97,
+      "zipCrcValid": true
+    },
+    {
+      "path": "archives/riff-workbench-task-1-3a.zip",
+      "sourceWorkspacePath": "/workspace/scratch/ff92c8e67ede/upload/riff-workbench-task-1-3a 2.zip",
+      "bytes": 2669075,
+      "sha256": "df58003916a71d41e6cebe139ecccc6a59626dc24fd13f3bbed9ee0991e35552",
+      "packageVersion": "0.3.0",
+      "zipEntries": 158,
+      "zipCrcValid": true
+    },
+    {
+      "path": "archives/intermediate-tuner-validation-input.zip",
+      "sourceWorkspacePath": "/workspace/scratch/ff92c8e67ede/riff-tuner-validation-input.zip",
+      "bytes": 2339998,
+      "sha256": "74c7a2f6951fe73b86a511c8d6794e508f9f00b1564266518482b409d9e875ec",
+      "packageVersion": "0.3.0",
+      "zipEntries": 145,
+      "zipCrcValid": true
+    }
+  ]
+}
