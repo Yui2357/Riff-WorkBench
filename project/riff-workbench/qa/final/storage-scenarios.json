@@ -1,0 +1,394 @@
+{
+  "existingBefore": {
+    "app": {
+      "version": 1,
+      "theme": "light"
+    },
+    "metronome": {
+      "version": 1,
+      "settings": {
+        "bpm": 151,
+        "numerator": 7,
+        "denominator": 8,
+        "accents": [
+          "strong",
+          "normal",
+          "strong",
+          "normal",
+          "strong",
+          "normal",
+          "normal"
+        ],
+        "division": 2,
+        "divisionLevels": [
+          1,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "swing": 66.7,
+        "volume": 41,
+        "precount": 2,
+        "ramp": {
+          "enabled": false,
+          "start": 120,
+          "target": 160,
+          "step": 5,
+          "every": 4
+        },
+        "silence": {
+          "enabled": false,
+          "audible": 3,
+          "silent": 1
+        }
+      }
+    },
+    "help-mode": {
+      "version": 1,
+      "enabled": false
+    }
+  },
+  "existingAfter": {
+    "app": {
+      "version": 1,
+      "theme": "light"
+    },
+    "metronome": {
+      "version": 1,
+      "settings": {
+        "bpm": 151,
+        "numerator": 7,
+        "denominator": 8,
+        "accents": [
+          "strong",
+          "normal",
+          "strong",
+          "normal",
+          "strong",
+          "normal",
+          "normal"
+        ],
+        "division": 2,
+        "divisionLevels": [
+          1,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "swing": 66.7,
+        "volume": 41,
+        "precount": 2,
+        "ramp": {
+          "enabled": false,
+          "start": 120,
+          "target": 160,
+          "step": 5,
+          "every": 4
+        },
+        "silence": {
+          "enabled": false,
+          "audible": 3,
+          "silent": 1
+        }
+      }
+    },
+    "help-mode": {
+      "version": 1,
+      "enabled": false
+    }
+  },
+  "corruptBefore": {
+    "app": {
+      "version": 1,
+      "theme": "light"
+    },
+    "metronome": {
+      "version": 1,
+      "settings": {
+        "bpm": 151,
+        "numerator": 7,
+        "denominator": 8,
+        "accents": [
+          "strong",
+          "normal",
+          "strong",
+          "normal",
+          "strong",
+          "normal",
+          "normal"
+        ],
+        "division": 2,
+        "divisionLevels": [
+          1,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "swing": 66.7,
+        "volume": 41,
+        "precount": 2,
+        "ramp": {
+          "enabled": false,
+          "start": 120,
+          "target": 160,
+          "step": 5,
+          "every": 4
+        },
+        "silence": {
+          "enabled": false,
+          "audible": 3,
+          "silent": 1
+        }
+      }
+    },
+    "help-mode": {
+      "version": 99,
+      "enabled": false
+    }
+  },
+  "corruptUnchanged": {
+    "app": {
+      "version": 1,
+      "theme": "light"
+    },
+    "metronome": {
+      "version": 1,
+      "settings": {
+        "bpm": 151,
+        "numerator": 7,
+        "denominator": 8,
+        "accents": [
+          "strong",
+          "normal",
+          "strong",
+          "normal",
+          "strong",
+          "normal",
+          "normal"
+        ],
+        "division": 2,
+        "divisionLevels": [
+          1,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "swing": 66.7,
+        "volume": 41,
+        "precount": 2,
+        "ramp": {
+          "enabled": false,
+          "start": 120,
+          "target": 160,
+          "step": 5,
+          "every": 4
+        },
+        "silence": {
+          "enabled": false,
+          "audible": 3,
+          "silent": 1
+        }
+      }
+    },
+    "help-mode": {
+      "version": 99,
+      "enabled": false
+    }
+  },
+  "corruptRecovered": {
+    "app": {
+      "version": 1,
+      "theme": "light"
+    },
+    "metronome": {
+      "version": 1,
+      "settings": {
+        "bpm": 151,
+        "numerator": 7,
+        "denominator": 8,
+        "accents": [
+          "strong",
+          "normal",
+          "strong",
+          "normal",
+          "strong",
+          "normal",
+          "normal"
+        ],
+        "division": 2,
+        "divisionLevels": [
+          1,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "swing": 66.7,
+        "volume": 41,
+        "precount": 2,
+        "ramp": {
+          "enabled": false,
+          "start": 120,
+          "target": 160,
+          "step": 5,
+          "every": 4
+        },
+        "silence": {
+          "enabled": false,
+          "audible": 3,
+          "silent": 1
+        }
+      }
+    },
+    "help-mode": {
+      "version": 1,
+      "enabled": true
+    }
+  },
+  "writeBefore": {
+    "app": {
+      "version": 1,
+      "theme": "light"
+    },
+    "metronome": {
+      "version": 1,
+      "settings": {
+        "bpm": 151,
+        "numerator": 7,
+        "denominator": 8,
+        "accents": [
+          "strong",
+          "normal",
+          "strong",
+          "normal",
+          "strong",
+          "normal",
+          "normal"
+        ],
+        "division": 2,
+        "divisionLevels": [
+          1,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "swing": 66.7,
+        "volume": 41,
+        "precount": 2,
+        "ramp": {
+          "enabled": false,
+          "start": 120,
+          "target": 160,
+          "step": 5,
+          "every": 4
+        },
+        "silence": {
+          "enabled": false,
+          "audible": 3,
+          "silent": 1
+        }
+      }
+    },
+    "help-mode": {
+      "version": 1,
+      "enabled": false
+    }
+  },
+  "writeFailed": {
+    "app": {
+      "version": 1,
+      "theme": "light"
+    },
+    "metronome": {
+      "version": 1,
+      "settings": {
+        "bpm": 151,
+        "numerator": 7,
+        "denominator": 8,
+        "accents": [
+          "strong",
+          "normal",
+          "strong",
+          "normal",
+          "strong",
+          "normal",
+          "normal"
+        ],
+        "division": 2,
+        "divisionLevels": [
+          1,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "swing": 66.7,
+        "volume": 41,
+        "precount": 2,
+        "ramp": {
+          "enabled": false,
+          "start": 120,
+          "target": 160,
+          "step": 5,
+          "every": 4
+        },
+        "silence": {
+          "enabled": false,
+          "audible": 3,
+          "silent": 1
+        }
+      }
+    },
+    "help-mode": {
+      "version": 1,
+      "enabled": false
+    }
+  },
+  "writeRecovered": {
+    "app": {
+      "version": 1,
+      "theme": "light"
+    },
+    "metronome": {
+      "version": 1,
+      "settings": {
+        "bpm": 151,
+        "numerator": 7,
+        "denominator": 8,
+        "accents": [
+          "strong",
+          "normal",
+          "strong",
+          "normal",
+          "strong",
+          "normal",
+          "normal"
+        ],
+        "division": 2,
+        "divisionLevels": [
+          1,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "swing": 66.7,
+        "volume": 41,
+        "precount": 2,
+        "ramp": {
+          "enabled": false,
+          "start": 120,
+          "target": 160,
+          "step": 5,
+          "every": 4
+        },
+        "silence": {
+          "enabled": false,
+          "audible": 3,
+          "silent": 1
+        }
+      }
+    },
+    "help-mode": {
+      "version": 1,
+      "enabled": true
+    }
+  }
+}
