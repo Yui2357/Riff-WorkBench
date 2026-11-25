@@ -1,0 +1,770 @@
+.tuner-page {
+  max-width: 1050px;
+  margin-inline: auto;
+}
+.tuner-back {
+  display: inline-flex;
+  min-height: 32px;
+  align-items: center;
+  color: var(--dim);
+  font-size: 0.78rem;
+}
+.tuner-back:hover {
+  color: var(--text);
+}
+.tuner-page-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+.tuner-page-heading .page-header {
+  margin: 0;
+}
+.tuner-page-heading h1 {
+  font-size: clamp(1.6rem, 2.6vw, 2.2rem);
+}
+.tuner-controls,
+.tuner-analysis {
+  border: 0;
+  padding: 0;
+  margin: 0;
+  min-width: 0;
+}
+.tuner-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.tuner-page button,
+.tuner-page select,
+.tuner-page input:not([type='radio']),
+.tuner-analysis button {
+  min-height: 44px;
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+}
+.tuner-page button {
+  cursor: pointer;
+  padding: 8px 14px;
+  font-size: 0.85rem;
+  touch-action: manipulation;
+}
+.tuner-page :where(button, select, input, summary):focus-visible,
+.tuner-analysis input:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 3px;
+}
+.tuner-page button:hover:not(:disabled) {
+  background: var(--hover);
+}
+.tuner-page :disabled,
+.tuner-analysis :disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+.tuner-console {
+  padding: 18px 28px 24px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+.tuner-console-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.tuner-input-state {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.75rem;
+  color: var(--muted);
+}
+.tuner-input-state i {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+  flex: none;
+}
+.tuner-input-state.active {
+  color: var(--mint);
+}
+.tuner-analysis-label {
+  color: var(--dim);
+  border-left: 1px solid var(--border);
+  padding-left: 8px;
+  margin-left: 3px;
+}
+.tuner-segmented {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0;
+}
+.tuner-segmented button {
+  border-radius: 0;
+  min-width: 74px;
+}
+.tuner-segmented button:first-child {
+  border-radius: 5px 0 0 5px;
+}
+.tuner-segmented button:last-child {
+  border-radius: 0 5px 5px 0;
+}
+.tuner-segmented button + button {
+  margin-left: -1px;
+}
+.tuner-page button[aria-pressed='true'] {
+  background: var(--mint-soft);
+  color: var(--mint);
+  border-color: var(--mint);
+  position: relative;
+  z-index: 1;
+}
+.tuner-display {
+  text-align: center;
+  max-width: 650px;
+  margin: 0 auto;
+  font-variant-numeric: tabular-nums;
+}
+.tuner-note {
+  height: 145px;
+  display: flex;
+  justify-content: center;
+  align-items: baseline;
+  padding-top: 16px;
+  font-family: ui-monospace, 'SFMono-Regular', Consolas, monospace;
+  line-height: 1;
+}
+.tuner-note > span {
+  font-size: 110px;
+  letter-spacing: -0.07em;
+  font-weight: 600;
+}
+.tuner-note sub {
+  font-size: 38px;
+  color: var(--muted);
+  margin-left: 8px;
+  bottom: 0;
+}
+.tuner-display.state-none .tuner-note {
+  color: var(--dim);
+}
+.needle-gauge {
+  display: block;
+  width: 100%;
+  max-width: 600px;
+  margin: -14px auto 0;
+  overflow: visible;
+}
+.needle-arc {
+  fill: none;
+  stroke: var(--border);
+  stroke-width: 1;
+}
+.needle-tick {
+  stroke: var(--border-strong);
+  stroke-width: 2;
+}
+.needle-centre {
+  stroke: var(--mint);
+  stroke-width: 3;
+}
+.needle-sign {
+  fill: var(--muted);
+  font-size: 30px;
+}
+.needle-zero {
+  fill: var(--dim);
+  font-size: 16px;
+}
+.needle-hand {
+  transform-origin: 300px 190px;
+  transition: transform 65ms linear;
+}
+.needle-hand line {
+  stroke: var(--amber);
+  stroke-width: 5;
+  stroke-linecap: round;
+}
+.needle-hand circle {
+  fill: var(--amber);
+}
+.state-tuned .needle-hand line {
+  stroke: var(--mint);
+}
+.state-tuned .needle-hand circle {
+  fill: var(--mint);
+}
+.tuner-pitch-state {
+  min-height: 28px;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--amber);
+  margin-top: 0;
+}
+.state-tuned .tuner-pitch-state {
+  color: var(--mint);
+}
+.state-none .tuner-pitch-state {
+  color: var(--muted);
+  font-size: 0.86rem;
+  font-weight: 500;
+}
+.tuner-offscale {
+  font-size: 0.75rem;
+  font-weight: 500;
+  margin-left: 8px;
+}
+.tuner-transport {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 18px;
+}
+.tuner-page .tuner-start,
+.tuner-page .tuner-primary {
+  background: var(--mint);
+  color: var(--canvas);
+  border-color: var(--mint);
+  font-weight: 650;
+}
+.tuner-page .tuner-start {
+  min-width: 230px;
+  min-height: 52px;
+  font-size: 0.95rem;
+}
+.tuner-page .tuner-start:hover:not(:disabled),
+.tuner-page .tuner-primary:hover:not(:disabled) {
+  background: var(--mint);
+  filter: brightness(0.93);
+}
+.tuner-page .tuner-start.is-stop {
+  background: var(--surface);
+  color: var(--text);
+  border-color: var(--border-strong);
+}
+.tuner-page .tuner-start.is-stop:hover:not(:disabled) {
+  background: var(--hover);
+  color: var(--text);
+}
+.tuner-transport > span {
+  font-size: 0.73rem;
+  color: var(--dim);
+  white-space: nowrap;
+}
+.tuner-target-controls {
+  padding: 20px 0 18px;
+}
+.tuner-target-mode {
+  justify-content: center;
+  max-width: 320px;
+  margin-inline: auto;
+}
+.tuner-target-mode button {
+  min-width: 0;
+  flex: 1;
+}
+.tuner-preset-controls {
+  display: grid;
+  grid-template-columns: minmax(180px, 1fr) minmax(0, 2fr);
+  gap: 20px;
+  align-items: end;
+  margin-top: 16px;
+}
+.tuner-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+  font-size: 0.8rem;
+}
+.tuner-field select,
+.tuner-field input {
+  width: 100%;
+  padding: 9px 11px;
+}
+.tuner-string-buttons {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 5px;
+}
+.tuner-string-buttons button {
+  padding: 5px 2px;
+  min-height: 58px;
+}
+.tuner-string-buttons small {
+  display: block;
+  color: var(--muted);
+  font-size: 0.68rem;
+  font-weight: 500;
+}
+.tuner-string-buttons strong {
+  display: block;
+  font:
+    600 1rem ui-monospace,
+    Consolas,
+    monospace;
+  margin-top: 3px;
+}
+.tuner-help {
+  color: var(--muted);
+  font-size: 0.77rem;
+  line-height: 1.75;
+  margin-top: 10px;
+  max-width: 70ch;
+}
+.tuner-target-controls > .tuner-help {
+  margin-inline: auto;
+}
+.tuner-details {
+  border-top: 1px solid var(--border);
+}
+.tuner-details > summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  min-height: 55px;
+  font-size: 0.87rem;
+  font-weight: 600;
+  list-style: none;
+}
+.tuner-details > summary::-webkit-details-marker {
+  display: none;
+}
+.tuner-details > summary > span {
+  font-size: 1.1rem;
+  color: var(--dim);
+}
+.tuner-details[open] > summary > span {
+  transform: rotate(45deg);
+}
+.tuner-detail-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px 32px;
+  padding: 8px 0 24px;
+}
+.tuner-detail-grid h2,
+.tuner-section-title h2 {
+  font-size: 0.9rem;
+  margin-bottom: 14px;
+}
+.tuner-page .tuner-refresh {
+  margin-top: 9px;
+  font-size: 0.78rem;
+}
+.tuner-privacy,
+.tuner-accuracy-note {
+  font-size: 0.73rem;
+  color: var(--dim);
+  line-height: 1.7;
+  margin-top: 12px;
+}
+.tuner-analysis {
+  margin-top: 12px;
+}
+.tuner-analysis legend {
+  font-size: 0.8rem;
+  margin-bottom: 6px;
+}
+.tuner-mode-options {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+.tuner-mode-options label {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  min-height: 46px;
+  padding: 8px 12px;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+.tuner-mode-options label:has(input:checked) {
+  color: var(--mint);
+  border-color: var(--mint);
+  background: var(--mint-soft);
+}
+.tuner-mode-options input {
+  accent-color: var(--mint);
+  width: 17px;
+  height: 17px;
+  margin: 0;
+}
+.tuner-diagnostics {
+  margin: 14px 0 0;
+  font-size: 0.75rem;
+  color: var(--muted);
+}
+.tuner-diagnostics > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding-block: 5px;
+  border-bottom: 1px solid var(--border);
+}
+.tuner-diagnostics dd {
+  color: var(--text);
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  margin: 0;
+}
+.tuner-actual {
+  grid-column: 1/-1;
+  max-width: 550px;
+}
+.tuner-warning,
+.tuner-error {
+  color: var(--error);
+  font-size: 0.8rem;
+  line-height: 1.75;
+  margin-top: 12px;
+}
+.tuner-save-status {
+  min-height: 25px;
+  font-size: 0.73rem;
+  color: var(--dim);
+  margin-top: 7px;
+}
+.tuner-save-status[data-save-status$='error'] {
+  color: var(--error);
+}
+.tuner-preset-editor {
+  padding: 5px 0 24px;
+}
+.tuner-section-title {
+  display: flex;
+  align-items: baseline;
+  gap: 20px;
+}
+.tuner-section-title > span {
+  font-size: 0.73rem;
+  color: var(--dim);
+}
+.tuner-inline-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.preset-form {
+  max-width: 540px;
+  margin-top: 20px;
+}
+.preset-strings {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px 24px;
+  margin: 17px 0;
+}
+.preset-string-row {
+  display: grid;
+  grid-template-columns: 25px minmax(58px, 1fr) minmax(50px, 0.7fr) 37px;
+  gap: 8px;
+  align-items: center;
+}
+.preset-string-row > strong {
+  font-size: 0.75rem;
+  color: var(--muted);
+}
+.preset-string-row select {
+  width: 100%;
+  padding: 6px;
+}
+.preset-string-row output {
+  font-size: 0.78rem;
+}
+.tuner-confirm {
+  border-left: 2px solid var(--error);
+  padding: 9px 12px;
+  margin-top: 15px;
+  font-size: 0.85rem;
+}
+.tuner-confirm button {
+  margin: 10px 8px 0 0;
+}
+.is-fine .tuner-note {
+  height: 115px;
+  padding-top: 15px;
+}
+.is-fine .tuner-note > span {
+  font-size: 80px;
+}
+.is-fine .tuner-note sub {
+  font-size: 30px;
+}
+.fine-values {
+  display: flex;
+  justify-content: center;
+  align-items: baseline;
+  gap: 32px;
+  font-family: ui-monospace, Consolas, monospace;
+  font-size: 1.4rem;
+  margin-top: 5px;
+}
+.fine-values strong {
+  font-weight: 600;
+  color: var(--mint);
+}
+.fine-values small {
+  color: var(--muted);
+  font:
+    500 0.75rem system-ui,
+    sans-serif;
+}
+.fine-gauge {
+  margin-top: 42px;
+  height: 100px;
+}
+.fine-scale {
+  position: relative;
+  padding: 0 34px;
+}
+.flat-symbol,
+.sharp-symbol {
+  position: absolute;
+  top: -3px;
+  font-size: 1.4rem;
+  color: var(--muted);
+}
+.flat-symbol {
+  left: 0;
+}
+.sharp-symbol {
+  right: 0;
+}
+.fine-track {
+  position: relative;
+  height: 65px;
+}
+.fine-axis {
+  height: 1px;
+  background: var(--border-strong);
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 17px;
+}
+.fine-tick {
+  position: absolute;
+  top: 8px;
+  transform: translateX(-50%);
+  color: var(--muted);
+}
+.fine-tick i {
+  display: block;
+  margin: auto;
+  height: 18px;
+  width: 1px;
+  background: var(--border-strong);
+}
+.fine-tick small {
+  display: block;
+  font-size: 0.72rem;
+  margin-top: 9px;
+  font-family: ui-monospace, Consolas, monospace;
+}
+.fine-tick.centre {
+  color: var(--mint);
+}
+.fine-tick.centre i {
+  background: var(--mint);
+  height: 26px;
+  margin-top: -8px;
+  width: 2px;
+}
+.fine-indicator {
+  position: absolute;
+  top: -10px;
+  transform: translateX(-50%);
+  width: 60px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  background: var(--mint);
+  color: var(--canvas);
+  border-radius: 0;
+  font:
+    650 0.85rem ui-monospace,
+    Consolas,
+    monospace;
+}
+.tuner-target-hz {
+  color: var(--dim);
+  font-size: 0.73rem;
+  margin-top: -13px;
+  margin-bottom: 15px;
+}
+.settings-primary {
+  display: grid;
+  gap: 16px;
+  align-content: start;
+  min-width: 0;
+}
+.settings-tuner .tuner-save-status {
+  margin-top: 12px;
+}
+@media (max-width: 700px) {
+  .tuner-console {
+    padding: 14px 18px 20px;
+  }
+  .tuner-preset-controls {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  .tuner-detail-grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+  .tuner-note {
+    height: 132px;
+  }
+  .needle-gauge {
+    margin-top: 0;
+  }
+}
+@media (max-width: 480px) {
+  .tuner-page-heading {
+    gap: 8px;
+    margin-bottom: 13px;
+  }
+  .tuner-page-heading h1 {
+    font-size: 1.45rem;
+  }
+  .tuner-console {
+    padding: 12px 11px 18px;
+  }
+  .tuner-console-top {
+    gap: 6px;
+  }
+  .tuner-input-state {
+    gap: 5px;
+    font-size: 0.67rem;
+    flex-wrap: wrap;
+  }
+  .tuner-analysis-label {
+    margin-left: 0;
+    padding-left: 6px;
+  }
+  .tuner-console-top button {
+    min-width: 58px;
+    padding: 7px 9px;
+    font-size: 0.76rem;
+  }
+  .tuner-note {
+    height: 135px;
+    padding-top: 25px;
+  }
+  .tuner-note > span {
+    font-size: 100px;
+  }
+  .tuner-note sub {
+    font-size: 30px;
+  }
+  .tuner-pitch-state {
+    min-height: 26px;
+    margin-top: 12px;
+    font-size: 0.9rem;
+  }
+  .tuner-offscale {
+    display: block;
+    margin: 4px 0;
+  }
+  .tuner-transport {
+    flex-direction: column;
+    gap: 9px;
+    margin-top: 13px;
+  }
+  .tuner-page .tuner-start {
+    width: 100%;
+  }
+  .tuner-string-buttons {
+    gap: 4px;
+  }
+  .tuner-string-buttons strong {
+    font-size: 0.85rem;
+  }
+  .tuner-string-buttons small {
+    font-size: 0.65rem;
+  }
+  .tuner-page .tuner-string-buttons button {
+    padding-inline: 1px;
+  }
+  .fine-values {
+    font-size: 1.12rem;
+    gap: 18px;
+  }
+  .fine-gauge {
+    margin-top: 38px;
+  }
+  .fine-scale {
+    padding: 0 29px;
+  }
+  .fine-indicator {
+    width: 52px;
+    height: 44px;
+    font-size: 0.76rem;
+  }
+  .is-fine .tuner-note {
+    height: 112px;
+    padding-top: 22px;
+  }
+  .preset-strings {
+    grid-template-columns: 1fr;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .needle-hand {
+    transition: none;
+  }
+}
+@media (max-width: 360px) {
+  .tuner-string-buttons { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+/* Task 1-3B: a phase-driven instrument display; no autonomous animation. */
+.tuner-kind-switch { max-width:320px; margin:0 auto 14px; }
+.tuner-kind-switch button { flex:1; }
+.strobe-view { margin:0 auto; max-width:600px; }
+.strobe-directions { display:flex; justify-content:space-between; color:var(--muted); font-size:1.1rem; margin-bottom:8px; }
+.strobe-pattern { width:100%; height:auto; display:block; color:var(--mint); background:var(--surface-alt); border-block:1px solid var(--border); }
+.strobe-pattern .strobe-band { opacity:.14; }
+.strobe-pattern[data-moving=true] .band-0 { opacity:.85; }
+.strobe-pattern[data-moving=true] .band-1 { opacity:.55; }
+.strobe-pattern[data-moving=true] .band-2 { opacity:.3; }
+.strobe-centre { stroke:var(--border-strong); stroke-width:2; }
+.strobe-status { min-height:28px; margin-top:12px; font-size:.9rem; color:var(--muted); }
+.strobe-status.at-reference { color:var(--mint); }
+.is-strobe.is-fine .tuner-note { height:95px; padding-top:10px; }
+.is-strobe.is-fine .tuner-note > span { font-size:68px; }
+.is-strobe.is-fine .strobe-pattern { max-height:92px; }
+.is-strobe.is-fine .fine-gauge { height:85px; margin-top:27px; }
+.is-strobe.is-fine .strobe-status { margin-top:6px; min-height:24px; }
+.strobe-help { margin-inline:auto; text-align:left; }
+.strobe-reduced-deviation { display:grid; gap:8px; color:var(--muted); font-size:.75rem; margin:10px 16px; }
+.strobe-reduced-deviation strong { color:var(--text); font-variant-numeric:tabular-nums; }
+.strobe-static-scale { position:relative; height:24px; border-top:1px solid var(--border-strong); }
+.strobe-static-centre { position:absolute; left:50%; height:18px; width:1px; background:var(--border-strong); }
+.strobe-static-marker { position:absolute; top:-5px; width:10px; height:10px; transform:translateX(-50%); background:var(--mint); }
+@media (max-width:480px) {
+ .is-strobe .tuner-note { height:120px; padding-top:20px; }
+ .is-strobe .tuner-note > span { font-size:88px; }
+ .strobe-directions { margin-bottom:6px; font-size:.95rem; }
+ .strobe-status { margin-top:10px; font-size:.8rem; }
+ .tuner-kind-switch { margin-bottom:12px; }
+}

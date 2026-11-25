@@ -1,0 +1,171 @@
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+.metro-back { display: inline-flex; align-items: center; min-height: 44px; color: var(--mint); font-size: .8rem; margin-top: -10px; }
+.metro-controls, .metro-subfieldset { padding: 0; margin: 0; border: 0; min-width: 0; }
+.metro-main-grid { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(260px, 1fr); gap: 16px; align-items: stretch; }
+.metro-console, .metro-session, .metro-details { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); min-width: 0; }
+.metro-console { padding: 23px 25px 18px; text-align: center; background: linear-gradient(155deg, var(--surface), var(--surface-alt)); }
+.metro-console-top { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; color: var(--muted); font-size: .75rem; }
+.metro-state { color: var(--dim); font-size: .67rem; font-weight: 750; letter-spacing: .12em; display: inline-flex; gap: 7px; align-items: center; }
+.metro-state i { display: inline-block; width: 6px; height: 6px; background: currentColor; border-radius: 50%; }
+.metro-state.is-playing { color: var(--mint); }
+.metro-tempo { display: flex; justify-content: center; align-items: baseline; gap: 12px; margin: 12px 0 7px; line-height: 1.25; }
+.metro-tempo output { font-size: clamp(4.5rem, 9vw, 7rem); letter-spacing: -.05em; font-weight: 750; font-variant-numeric: tabular-nums; }
+.metro-tempo > span { color: var(--muted); font-size: .8rem; letter-spacing: .12em; }
+.metro-tempo-controls { display: flex; justify-content: center; align-items: end; gap: 9px; }
+.metro-nudges { display: flex; gap: 5px; }
+.metronome-page button, .metronome-page select, .metronome-page input[type=number] { border: 1px solid var(--border-strong); border-radius: 8px; background: var(--surface-alt); color: var(--text); font: inherit; min-height: 44px; }
+.metronome-page button { cursor: pointer; padding: 7px 12px; font-size: .85rem; font-weight: 650; touch-action: manipulation; }
+.metronome-page button:hover:not(:disabled) { background: var(--hover); }
+.metronome-page button:disabled, .metronome-page select:disabled, .metronome-page input:disabled { opacity: .5; cursor: default; }
+.metronome-page :where(button, input, select, summary):focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+.metro-nudges button { min-width: 44px; padding-inline: 7px; }
+.metro-field { display: flex; flex-direction: column; gap: 5px; min-width: 0; margin-top: 15px; font-size: .8rem; text-align: left; }
+.metro-field > span { display: flex; justify-content: space-between; align-items: center; gap: 10px; font-weight: 650; }
+.metro-field output { font-variant-numeric: tabular-nums; color: var(--mint); }
+.metro-field input[type=number], .metro-field select { width: 100%; padding: 8px 10px; }
+.metro-tempo-controls .metro-field { max-width: 100px; margin: 0; }
+.metro-tempo-controls input { font-weight: 750; text-align: center; }
+.metro-field input[type=range] { accent-color: var(--mint); width: 100%; min-height: 36px; margin: 0; cursor: pointer; }
+.metro-hint { font-size: .75rem; color: var(--muted); margin-top: 9px; line-height: 1.7; }
+.metro-hint.storage-error { color: var(--error); }
+.metro-actions { display: grid; grid-template-columns: 1.4fr 1fr; gap: 10px; margin-top: 20px; }
+.metronome-page .metro-play { min-height: 56px; background: var(--mint); border-color: var(--mint); color: var(--canvas); display: flex; gap: 12px; align-items: center; justify-content: center; font-size: 1rem; }
+.metronome-page .metro-play:hover:not(:disabled) { background: var(--mint); filter: brightness(.92); }
+.metro-play kbd { font: inherit; font-size: .62rem; border: 1px solid currentColor; border-radius: 3px; opacity: .8; padding: 0 4px; }
+.metro-tap { letter-spacing: .05em; }
+.metro-beats { list-style: none; padding: 0; margin: 23px 0 14px; display: grid; grid-template-columns: repeat(auto-fit, minmax(40px, 1fr)); gap: 7px; }
+.metro-beats li { border: 1px solid var(--border); background: var(--surface-alt); color: var(--muted); border-radius: 9px; padding: 8px 2px 5px; display: grid; justify-items: center; line-height: 1.5; }
+.metro-beats li > span { font-size: 1.4rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+.metro-beats li > small { font-size: .61rem; }
+.metro-beats li.current { background: var(--mint-soft); border-color: var(--mint); color: var(--mint); box-shadow: inset 0 3px var(--mint); }
+.metro-bar { font-size: .84rem; font-weight: 650; color: var(--mint); }
+.metro-bar.is-silent { color: var(--amber); }
+.metro-session { padding: 22px; }
+.metro-section-heading { display: flex; gap: 9px; align-items: center; color: var(--mint); }
+.metro-section-heading h2 { font-size: .95rem; color: var(--text); }
+.metro-custom { margin-top: 8px; }
+.metro-custom > summary { cursor: pointer; min-height: 44px; padding-block: 10px; color: var(--muted); font-size: .8rem; }
+.metro-two-fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 12px; }
+.metro-custom .metro-field { margin-top: 0; }
+.metro-training-summary { border-top: 1px solid var(--border); margin-top: 15px; padding-top: 15px; font-size: .8rem; }
+.metro-training-summary > span { display: block; color: var(--muted); font-size: .72rem; }
+.metro-training-summary strong { display: block; margin-block: 5px; color: var(--mint); }
+.metro-training-summary p { color: var(--muted); }
+.metro-details { margin-top: 16px; }
+.metro-details > summary { cursor: pointer; padding: 17px 21px; min-height: 65px; display: flex; justify-content: space-between; gap: 12px; align-items: center; list-style: none; }
+.metro-details > summary::-webkit-details-marker { display: none; }
+.metro-details > summary strong { font-size: .9rem; }
+.metro-details > summary small { display: block; font-size: .73rem; color: var(--muted); }
+.metro-expand { color: var(--mint); font-size: 1.2rem; }
+.metro-details[open] .metro-expand { transform: rotate(45deg); }
+.metro-detail-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); padding: 0 21px 6px; gap: 0 28px; }
+.metro-detail-section { min-width: 0; border-top: 1px solid var(--border); padding: 20px 0; }
+.metro-detail-section h2 { font-size: .95rem; }
+.metro-detail-section h3 { font-size: .83rem; margin: 23px 0 0; }
+.metro-group-buttons { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
+.metronome-page button[aria-pressed=true] { color: var(--mint); background: var(--mint-soft); border-color: var(--mint); }
+.metro-accent-buttons { display: grid; grid-template-columns: repeat(auto-fit, minmax(44px, 1fr)); gap: 7px; margin-top: 12px; }
+.metro-accent-buttons button { display: grid; justify-items: center; padding: 6px 1px; }
+.metro-accent-buttons small { font-size: .65rem; font-weight: 500; }
+.metro-accent-buttons .accent-strong { color: var(--mint); border-color: var(--mint); }
+.metro-accent-buttons .accent-mute { border-style: dashed; color: var(--muted); }
+.metro-check { display: flex; gap: 10px; align-items: center; cursor: pointer; min-height: 44px; margin-top: 9px; font-size: .84rem; }
+.metro-check input { width: 19px; height: 19px; accent-color: var(--mint); }
+.metro-footer { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; font-size: .75rem; color: var(--muted); margin-top: 15px; }
+.metro-policy { font-size: .73rem; color: var(--muted); margin-top: 10px; }
+.metro-policy.storage-error { color: var(--error); }
+@media (max-width: 1080px) { .metro-main-grid { grid-template-columns: minmax(0, 1.5fr) minmax(230px, 1fr); } .metro-console { padding-inline: 18px; } .metro-play kbd { display: none; } }
+@media (max-width: 900px) { .metro-main-grid { grid-template-columns: minmax(0, 1fr); } .metro-session { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 20px; } .metro-section-heading, .metro-training-summary { grid-column: 1 / -1; } }
+@media (max-width: 560px) {
+  .metro-back { margin-top: -10px; }
+  .metro-console { padding: 16px 12px; }
+  .metro-console-top { font-size: .68rem; }
+  .metro-tempo { margin-top: 12px; }
+  .metro-tempo output { font-size: 5rem; }
+  .metro-tempo-controls { gap: 5px; }
+  .metro-nudges { gap: 4px; }
+  .metro-nudges button { min-width: 41px; padding-inline: 5px; }
+  .metro-tempo-controls .metro-field { max-width: 88px; }
+  .metro-actions { gap: 8px; }
+  .metro-beats { margin-top: 18px; }
+  .metro-session { padding: 16px; gap: 0 12px; }
+  .metro-session > .metro-hint { margin-top: 15px; }
+  .metro-detail-grid { grid-template-columns: minmax(0, 1fr); padding-inline: 16px; }
+  .metro-details > summary { padding-inline: 16px; }
+  .metro-details > summary small { font-size: .68rem; }
+}
+
+/* Task 1-2 visual refinement: purpose-built metronome, not a stack of dashboard cards. */
+.metro-page-heading { display:flex; align-items:center; justify-content:space-between; gap:18px; margin-bottom:16px; }
+.metro-page-heading .page-header { margin-bottom:0; }
+.metro-page-heading .page-header h1 { font-size:clamp(1.65rem,2.6vw,2.2rem); }
+.metro-back { min-height:30px; margin:0 0 3px; font-size:.78rem; color:var(--dim); }
+.metro-back:hover { color:var(--text); }
+.metro-main-grid { grid-template-columns:minmax(0,1.65fr) minmax(260px,1fr); gap:0; background:var(--surface); border:1px solid var(--border); border-radius:7px; overflow:hidden; }
+.metro-console,.metro-session { border:none; border-radius:0; background:transparent; }
+.metro-console { padding:24px 28px; background:transparent; }
+.metro-session { padding:22px 25px; border-left:1px solid var(--border); }
+.metro-console-top { text-transform:none; letter-spacing:0; font-size:.73rem; }
+.metro-state { letter-spacing:.09em; }
+.metro-tempo { margin:14px 0 8px; gap:10px; }
+.metro-tempo output { font-family:ui-monospace,"SFMono-Regular",Consolas,"Liberation Mono",monospace; font-weight:650; font-size:clamp(5rem,8vw,7.6rem); letter-spacing:-.065em; line-height:1.13; }
+.metro-tempo > span { font-size:.75rem; letter-spacing:.02em; }
+.metronome-page button,.metronome-page select,.metronome-page input[type=number] { background:var(--surface); border-color:var(--border); border-radius:5px; }
+.metronome-page button { font-weight:580; }
+.metro-tempo-controls { display:grid; grid-template-columns:88px minmax(0,100px) 88px; justify-content:center; gap:9px; max-width:310px; margin-inline:auto; }
+.metro-nudges { display:grid; grid-template-columns:repeat(2,44px); gap:0; border:0; border-radius:0; overflow:visible; }
+.metro-nudges button { border:1px solid var(--border); border-radius:5px 0 0 5px; min-width:44px; min-height:44px; }
+.metro-nudges button+button { border-left:0; border-radius:0 5px 5px 0; }
+.metro-nudges button:focus-visible { position:relative; z-index:1; }
+.metro-field { margin-top:14px; }
+.metro-field > span { font-weight:590; }
+.metro-tempo-controls .metro-field { width:100%; max-width:none; }
+.metro-tempo-controls input { font-weight:680; font-family:ui-monospace,"SFMono-Regular",Consolas,monospace; appearance:textfield; }
+.metro-tempo-controls input::-webkit-inner-spin-button,.metro-tempo-controls input::-webkit-outer-spin-button { appearance:none; margin:0; }
+.metro-actions { margin-top:18px; grid-template-columns:1.4fr .9fr; gap:8px; }
+.metronome-page .metro-play { min-height:56px; border-radius:5px; font-weight:700; }
+.metronome-page .metro-tap { font-size:.78rem; letter-spacing:0; white-space:nowrap; }
+.metro-tap-feedback { min-height:17px; line-height:1.4; margin-top:7px; color:var(--dim); font-size:.73rem; }
+.metro-system-message { font-size:.8rem; margin-top:10px; }
+.metro-section-note { margin-left:10px; color:var(--muted); font-size:.72rem; font-weight:500; }
+.metro-beats { margin:18px 0 11px; gap:3px; }
+.metro-beats li { border:0; border-radius:3px; background:var(--surface-alt); border-top:3px solid var(--border); padding:8px 2px 7px; }
+.metro-beats li > span { font-family:ui-monospace,"SFMono-Regular",Consolas,monospace; font-size:1.13rem; font-weight:620; }
+.metro-beats li.current { background:var(--mint-soft); color:var(--mint); border-top-color:var(--mint); box-shadow:none; }
+.metro-beats li > small { font-size:.66rem; }
+.metro-bar { margin-top:8px; font-size:.8rem; font-weight:580; }
+.metro-section-heading { border-bottom:1px solid var(--border); padding-bottom:12px; }
+.metro-section-heading h2 { font-size:.88rem; font-weight:680; }
+.metro-custom { margin-top:0; }
+.metro-training-summary { margin-top:10px; padding-top:12px; }
+.metro-training-summary strong { color:var(--text); font-weight:600; }
+.metro-details { margin-top:13px; background:transparent; border:1px solid var(--border); border-radius:6px; }
+.metro-details > summary { min-height:51px; padding:12px 18px; }
+.metro-detail-grid { gap:0 27px; }
+.metro-detail-section { padding:17px 0; }
+.metro-detail-section h2 { font-size:.9rem; }
+.metro-hint { color:var(--muted); line-height:1.65; margin-top:7px; font-size:.76rem; max-width:60ch; }
+.metro-footer { margin-top:9px; }
+.metro-policy { margin-top:5px; line-height:1.55; }
+@media (max-width:900px) {
+  .metro-main-grid { grid-template-columns:1fr; }
+  .metro-session { border-left:0; border-top:1px solid var(--border); display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .metro-session > .metro-hint { grid-column:1/-1; }
+}
+@media (max-width:560px) {
+  .metro-page-heading { align-items:center; gap:8px; }
+  .metro-page-heading .page-header h1 { font-size:1.45rem; }
+  .metro-main-grid { border-radius:5px; }
+  .metro-console { padding:14px 11px 19px; }
+  .metro-console-top { font-size:.67rem; }
+  .metro-tempo output { font-size:clamp(4.2rem,18vw,6rem); }
+  .metro-tempo-controls { gap:5px; }
+  .metro-nudges button { min-width:44px; padding-inline:4px; }
+  .metro-tempo-controls .metro-field { max-width:none; }
+  .metro-tempo-controls input { padding-inline:6px; }
+  .metro-actions { grid-template-columns:1.15fr 1fr; }
+  .metro-session { padding:16px; }
+  .metro-session > .metro-hint { grid-column:1/-1; }
+  .metro-details > summary { padding:11px 13px; }
+  .metro-details > summary small { font-size:.68rem; }
+}

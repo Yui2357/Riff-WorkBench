@@ -1,0 +1,1233 @@
+{
+  "date": "2026-11-13",
+  "version": "0.2.2",
+  "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+  "checks": [
+    {
+      "name": "Fresh launch help defaults OFF",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Fresh launch explanations absent",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Metronome help ON reflected in settings",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Settings help OFF hides optional explanations",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Settings OFF reflected in metronome",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Metronome help ON shows descriptions",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Metronome ON reflected in settings",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Help ON restored after reload",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Help OFF restored after committed save",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Help OFF leaves essential playback and BPM controls",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Isolated fresh final build defaults to help OFF",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Fresh final build has zero explanation nodes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Isolated help ON survives reload",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Isolated help OFF survives reload",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Seeded settings page reflects metronome help ON",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Help toggles preserve existing theme record exactly",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Help toggles preserve all existing metronome fields exactly",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Audio start failure remains visible with help OFF",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Help read failure remains visible when help is OFF",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Invalid help record not overwritten by ephemeral toggle",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Explicit help recovery writes current selection",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Read failure recovery preserves theme and metronome",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Recovered help selection survives reload",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Help write failure stays visible with descriptions OFF",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Failed help write preserves saved records",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Help settings retry succeeds after storage recovery",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Recovered help write commits new value",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Write failure recovery preserves theme and metronome",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Main layout 320x700 help false",
+      "pass": true,
+      "detail": "{\"buttons\":[{\"height\":44,\"width\":44,\"x\":28,\"y\":319.375},{\"height\":44,\"width\":44,\"x\":72,\"y\":319.375},{\"height\":44,\"width\":44,\"x\":189,\"y\":319.375},{\"height\":44,\"width\":44,\"x\":233,\"y\":319.375}],\"controlsWidth\":249,\"explanationWidth\":null,\"headingHeight\":44,\"inputHeight\":44,\"inputWidth\":63,\"scroll\":305,\"sessionWidth\":271,\"width\":305}"
+    },
+    {
+      "name": "Main layout 390x844 help false",
+      "pass": true,
+      "detail": "{\"buttons\":[{\"height\":44,\"width\":44,\"x\":44.5,\"y\":322.765625},{\"height\":44,\"width\":44,\"x\":88.5,\"y\":322.765625},{\"height\":44,\"width\":44,\"x\":242.5,\"y\":322.765625},{\"height\":44,\"width\":44,\"x\":286.5,\"y\":322.765625}],\"controlsWidth\":310,\"explanationWidth\":null,\"headingHeight\":44,\"inputHeight\":44,\"inputWidth\":100,\"scroll\":375,\"sessionWidth\":341,\"width\":375}"
+    },
+    {
+      "name": "Main layout 768x1024 help false",
+      "pass": true,
+      "detail": "{\"buttons\":[{\"height\":44,\"width\":44,\"x\":282,\"y\":357.328125},{\"height\":44,\"width\":44,\"x\":326,\"y\":357.328125},{\"height\":44,\"width\":44,\"x\":488,\"y\":357.328125},{\"height\":44,\"width\":44,\"x\":532,\"y\":357.328125}],\"controlsWidth\":310,\"explanationWidth\":null,\"headingHeight\":44,\"inputHeight\":44,\"inputWidth\":100,\"scroll\":753,\"sessionWidth\":596.875,\"width\":753}"
+    },
+    {
+      "name": "Main layout 820x1180 help false",
+      "pass": true,
+      "detail": "{\"buttons\":[{\"height\":44,\"width\":44,\"x\":315.5,\"y\":357.328125},{\"height\":44,\"width\":44,\"x\":359.5,\"y\":357.328125},{\"height\":44,\"width\":44,\"x\":521.5,\"y\":357.328125},{\"height\":44,\"width\":44,\"x\":565.5,\"y\":357.328125}],\"controlsWidth\":310,\"explanationWidth\":null,\"headingHeight\":44,\"inputHeight\":44,\"inputWidth\":100,\"scroll\":820,\"sessionWidth\":660.53125,\"width\":820}"
+    },
+    {
+      "name": "Main layout 1024x768 help false",
+      "pass": true,
+      "detail": "{\"buttons\":[{\"height\":44,\"width\":44,\"x\":256.84375,\"y\":359.5},{\"height\":44,\"width\":44,\"x\":300.84375,\"y\":359.5},{\"height\":44,\"width\":44,\"x\":462.84375,\"y\":359.5},{\"height\":44,\"width\":44,\"x\":506.84375,\"y\":359.5}],\"controlsWidth\":310,\"explanationWidth\":null,\"headingHeight\":44,\"inputHeight\":44,\"inputWidth\":100,\"scroll\":1024,\"sessionWidth\":321.3125,\"width\":1024}"
+    },
+    {
+      "name": "Main layout 1280x900 help false",
+      "pass": true,
+      "detail": "{\"buttons\":[{\"height\":44,\"width\":44,\"x\":424.328125,\"y\":382.65625},{\"height\":44,\"width\":44,\"x\":468.328125,\"y\":382.65625},{\"height\":44,\"width\":44,\"x\":630.328125,\"y\":382.65625},{\"height\":44,\"width\":44,\"x\":674.328125,\"y\":382.65625}],\"controlsWidth\":310,\"explanationWidth\":null,\"headingHeight\":44,\"inputHeight\":44,\"inputWidth\":100,\"scroll\":1280,\"sessionWidth\":365.3125,\"width\":1280}"
+    },
+    {
+      "name": "Main layout 320x700 help true",
+      "pass": true,
+      "detail": "{\"buttons\":[{\"height\":44,\"width\":44,\"x\":28,\"y\":319.375},{\"height\":44,\"width\":44,\"x\":72,\"y\":319.375},{\"height\":44,\"width\":44,\"x\":189,\"y\":319.375},{\"height\":44,\"width\":44,\"x\":233,\"y\":319.375}],\"controlsWidth\":249,\"explanationWidth\":239,\"headingHeight\":44,\"inputHeight\":44,\"inputWidth\":63,\"scroll\":305,\"sessionWidth\":271,\"width\":305}"
+    },
+    {
+      "name": "Main layout 390x844 help true",
+      "pass": true,
+      "detail": "{\"buttons\":[{\"height\":44,\"width\":44,\"x\":44.5,\"y\":322.765625},{\"height\":44,\"width\":44,\"x\":88.5,\"y\":322.765625},{\"height\":44,\"width\":44,\"x\":242.5,\"y\":322.765625},{\"height\":44,\"width\":44,\"x\":286.5,\"y\":322.765625}],\"controlsWidth\":310,\"explanationWidth\":309,\"headingHeight\":44,\"inputHeight\":44,\"inputWidth\":100,\"scroll\":375,\"sessionWidth\":341,\"width\":375}"
+    },
+    {
+      "name": "Main layout 768x1024 help true",
+      "pass": true,
+      "detail": "{\"buttons\":[{\"height\":44,\"width\":44,\"x\":282,\"y\":357.328125},{\"height\":44,\"width\":44,\"x\":326,\"y\":357.328125},{\"height\":44,\"width\":44,\"x\":488,\"y\":357.328125},{\"height\":44,\"width\":44,\"x\":532,\"y\":357.328125}],\"controlsWidth\":310,\"explanationWidth\":404.796875,\"headingHeight\":44,\"inputHeight\":44,\"inputWidth\":100,\"scroll\":753,\"sessionWidth\":596.875,\"width\":753}"
+    },
+    {
+      "name": "Main layout 820x1180 help true",
+      "pass": true,
+      "detail": "{\"buttons\":[{\"height\":44,\"width\":44,\"x\":308,\"y\":357.328125},{\"height\":44,\"width\":44,\"x\":352,\"y\":357.328125},{\"height\":44,\"width\":44,\"x\":514,\"y\":357.328125},{\"height\":44,\"width\":44,\"x\":558,\"y\":357.328125}],\"controlsWidth\":310,\"explanationWidth\":404.796875,\"headingHeight\":44,\"inputHeight\":44,\"inputWidth\":100,\"scroll\":805,\"sessionWidth\":645.53125,\"width\":805}"
+    },
+    {
+      "name": "Main layout 1024x768 help true",
+      "pass": true,
+      "detail": "{\"buttons\":[{\"height\":44,\"width\":44,\"x\":252.171875,\"y\":359.5},{\"height\":44,\"width\":44,\"x\":296.171875,\"y\":359.5},{\"height\":44,\"width\":44,\"x\":458.171875,\"y\":359.5},{\"height\":44,\"width\":44,\"x\":502.171875,\"y\":359.5}],\"controlsWidth\":310,\"explanationWidth\":264.640625,\"headingHeight\":44,\"inputHeight\":44,\"inputWidth\":100,\"scroll\":1009,\"sessionWidth\":315.640625,\"width\":1009}"
+    },
+    {
+      "name": "Main layout 1280x900 help true",
+      "pass": true,
+      "detail": "{\"buttons\":[{\"height\":44,\"width\":44,\"x\":424.328125,\"y\":382.65625},{\"height\":44,\"width\":44,\"x\":468.328125,\"y\":382.65625},{\"height\":44,\"width\":44,\"x\":630.328125,\"y\":382.65625},{\"height\":44,\"width\":44,\"x\":674.328125,\"y\":382.65625}],\"controlsWidth\":310,\"explanationWidth\":314.3125,\"headingHeight\":44,\"inputHeight\":44,\"inputWidth\":100,\"scroll\":1280,\"sessionWidth\":365.3125,\"width\":1280}"
+    },
+    {
+      "name": "Advanced layout 320x700 help false",
+      "pass": true,
+      "detail": "{\"scroll\":305,\"width\":305}"
+    },
+    {
+      "name": "Advanced layout 390x844 help false",
+      "pass": true,
+      "detail": "{\"scroll\":375,\"width\":375}"
+    },
+    {
+      "name": "Advanced layout 768x1024 help false",
+      "pass": true,
+      "detail": "{\"scroll\":753,\"width\":753}"
+    },
+    {
+      "name": "Advanced layout 820x1180 help false",
+      "pass": true,
+      "detail": "{\"scroll\":805,\"width\":805}"
+    },
+    {
+      "name": "Advanced layout 1024x768 help false",
+      "pass": true,
+      "detail": "{\"scroll\":1009,\"width\":1009}"
+    },
+    {
+      "name": "Advanced layout 1280x900 help false",
+      "pass": true,
+      "detail": "{\"scroll\":1265,\"width\":1265}"
+    },
+    {
+      "name": "Advanced layout 320x700 help true",
+      "pass": true,
+      "detail": "{\"scroll\":305,\"width\":305}"
+    },
+    {
+      "name": "Advanced layout 390x844 help true",
+      "pass": true,
+      "detail": "{\"scroll\":375,\"width\":375}"
+    },
+    {
+      "name": "Advanced layout 768x1024 help true",
+      "pass": true,
+      "detail": "{\"scroll\":753,\"width\":753}"
+    },
+    {
+      "name": "Advanced layout 820x1180 help true",
+      "pass": true,
+      "detail": "{\"scroll\":805,\"width\":805}"
+    },
+    {
+      "name": "Advanced layout 1024x768 help true",
+      "pass": true,
+      "detail": "{\"scroll\":1009,\"width\":1009}"
+    },
+    {
+      "name": "Advanced layout 1280x900 help true",
+      "pass": true,
+      "detail": "{\"scroll\":1265,\"width\":1265}"
+    },
+    {
+      "name": "BPM upper bound enforced by direct input",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "BPM lower bound enforced by direct input",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Actual playback advances beat indicator with help OFF",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "BPM changes during playback",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Meter changes during playback at bar boundary",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Swing unavailable for triplets",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Accent groups and muted beats can change during playback",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Six rapid start/stop cycles remain operable",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Space in numeric input does not toggle playback",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Space outside inputs starts and stops playback",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "One TAP does not replace the tempo",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Repeated TAP applies bounded tempo and feedback with help OFF",
+      "pass": true,
+      "detail": "7回 · 62 BPMを適用"
+    },
+    {
+      "name": "Invalid ramp error visible with help OFF",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Count-in visible with help OFF",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Silent-bar phase visible with help OFF",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Auto-ramp reaches 160 and continues playback",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Enabling help during playback does not stop transport",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Disabling help during playback does not stop transport",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Manual BPM after ramp uses current tempo",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Metronome settings restored without autoplay",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Tools integration and browser history remain functional",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Desktop regression ホーム",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Desktop regression プラクティス",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Desktop regression ソング",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Desktop regression ラーニング",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Desktop regression ツール",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Desktop regression アナリティクス",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Desktop regression バンド",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Live Web Audio PCM and offline timing regression",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Light theme preserves all metronome controls",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "System theme still selectable",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Mobile tools navigation remains selected",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Mobile play/stop remains functional",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Mobile regression ホーム",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Mobile regression プラクティス",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Mobile regression ソング",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Mobile regression ツール",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Mobile secondary regression ラーニング",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Mobile secondary regression アナリティクス",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Mobile secondary regression バンド",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Mobile disclosure Escape still works",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Settings layout 320x700 help false",
+      "pass": true,
+      "detail": "{\"scroll\":305,\"width\":305}"
+    },
+    {
+      "name": "Settings layout 390x844 help false",
+      "pass": true,
+      "detail": "{\"scroll\":390,\"width\":390}"
+    },
+    {
+      "name": "Settings layout 768x1024 help false",
+      "pass": true,
+      "detail": "{\"scroll\":768,\"width\":768}"
+    },
+    {
+      "name": "Settings layout 820x1180 help false",
+      "pass": true,
+      "detail": "{\"scroll\":820,\"width\":820}"
+    },
+    {
+      "name": "Settings layout 1024x768 help false",
+      "pass": true,
+      "detail": "{\"scroll\":1024,\"width\":1024}"
+    },
+    {
+      "name": "Settings layout 1280x900 help false",
+      "pass": true,
+      "detail": "{\"scroll\":1280,\"width\":1280}"
+    },
+    {
+      "name": "Settings layout 320x700 help true",
+      "pass": true,
+      "detail": "{\"scroll\":305,\"width\":305}"
+    },
+    {
+      "name": "Settings layout 390x844 help true",
+      "pass": true,
+      "detail": "{\"scroll\":375,\"width\":375}"
+    },
+    {
+      "name": "Settings layout 768x1024 help true",
+      "pass": true,
+      "detail": "{\"scroll\":768,\"width\":768}"
+    },
+    {
+      "name": "Settings layout 820x1180 help true",
+      "pass": true,
+      "detail": "{\"scroll\":820,\"width\":820}"
+    },
+    {
+      "name": "Settings layout 1024x768 help true",
+      "pass": true,
+      "detail": "{\"scroll\":1024,\"width\":1024}"
+    },
+    {
+      "name": "Settings layout 1280x900 help true",
+      "pass": true,
+      "detail": "{\"scroll\":1280,\"width\":1280}"
+    },
+    {
+      "name": "Keyboard focus outline is not clipped by nudge group",
+      "pass": true,
+      "detail": "{\"name\":\"BPMを1下げる\",\"outline\":\"solid\",\"parentOverflow\":\"visible\"}"
+    },
+    {
+      "name": "Application console main",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "Application console responsive",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "Application console fault-scenarios",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "Application console audio",
+      "pass": true,
+      "detail": "[]"
+    }
+  ],
+  "focusEvidence": {
+    "name": "BPMを1下げる",
+    "outline": "solid",
+    "parentOverflow": "visible"
+  },
+  "logs": [
+    {
+      "name": "main",
+      "application": [],
+      "extensionCount": 150
+    },
+    {
+      "name": "responsive",
+      "application": [],
+      "extensionCount": 79
+    },
+    {
+      "name": "fault-scenarios",
+      "application": [],
+      "extensionCount": 63
+    },
+    {
+      "name": "audio",
+      "application": [],
+      "extensionCount": 3
+    }
+  ],
+  "layouts": [
+    {
+      "size": "320x700",
+      "help": false,
+      "buttons": [
+        {
+          "height": 44,
+          "width": 44,
+          "x": 28,
+          "y": 319.375
+        },
+        {
+          "height": 44,
+          "width": 44,
+          "x": 72,
+          "y": 319.375
+        },
+        {
+          "height": 44,
+          "width": 44,
+          "x": 189,
+          "y": 319.375
+        },
+        {
+          "height": 44,
+          "width": 44,
+          "x": 233,
+          "y": 319.375
+        }
+      ],
+      "controlsWidth": 249,
+      "explanationWidth": null,
+      "headingHeight": 44,
+      "inputHeight": 44,
+      "inputWidth": 63,
+      "scroll": 305,
+      "sessionWidth": 271,
+      "width": 305
+    },
+    {
+      "size": "390x844",
+      "help": false,
+      "buttons": [
+        {
+          "height": 44,
+          "width": 44,
+          "x": 44.5,
+          "y": 322.765625
+        },
+        {
+          "height": 44,
+          "width": 44,
+          "x": 88.5,
+          "y": 322.765625
+        },
+        {
+          "height": 44,
+          "width": 44,
+          "x": 242.5,
+          "y": 322.765625
+        },
+        {
+          "height": 44,
+          "width": 44,
+          "x": 286.5,
+          "y": 322.765625
+        }
+      ],
+      "controlsWidth": 310,
+      "explanationWidth": null,
+      "headingHeight": 44,
+      "inputHeight": 44,
+      "inputWidth": 100,
+      "scroll": 375,
+      "sessionWidth": 341,
+      "width": 375
+    },
+    {
+      "size": "768x1024",
+      "help": false,
+      "buttons": [
+        {
+          "height": 44,
+          "width": 44,
+          "x": 282,
+          "y": 357.328125
+        },
+        {
+          "height": 44,
+          "width": 44,
+          "x": 326,
+          "y": 357.328125
+        },
+        {
+          "height": 44,
+          "width": 44,
+          "x": 488,
+          "y": 357.328125
+        },
+        {
+          "height": 44,
+          "width": 44,
+          "x": 532,
+          "y": 357.328125
+        }
+      ],
+      "controlsWidth": 310,
+      "explanationWidth": null,
+      "headingHeight": 44,
+      "inputHeight": 44,
+      "inputWidth": 100,
+      "scroll": 753,
+      "sessionWidth": 596.875,
+      "width": 753
+    },
+    {
+      "size": "820x1180",
+      "help": false,
+      "buttons": [
+        {
+          "height": 44,
+          "width": 44,
+          "x": 315.5,
+          "y": 357.328125
+        },
+        {
+          "height": 44,
+          "width": 44,
+          "x": 359.5,
+          "y": 357.328125
+        },
+        {
+          "height": 44,
+          "width": 44,
+          "x": 521.5,
+          "y": 357.328125
+        },
+        {
+          "height": 44,
+          "width": 44,
+          "x": 565.5,
+          "y": 357.328125
+        }
+      ],
+      "controlsWidth": 310,
+      "explanationWidth": null,
+      "headingHeight": 44,
+      "inputHeight": 44,
+      "inputWidth": 100,
+      "scroll": 820,
+      "sessionWidth": 660.53125,
+      "width": 820
+    },
+    {
+      "size": "1024x768",
+      "help": false,
+      "buttons": [
+        {
+          "height": 44,
+          "width": 44,
+          "x": 256.84375,
+          "y": 359.5
+        },
+        {
+          "height": 44,
+          "width": 44,
+          "x": 300.84375,
+          "y": 359.5
+        },
+        {
+          "height": 44,
+          "width": 44,
+          "x": 462.84375,
+          "y": 359.5
+        },
+        {
+          "height": 44,
+          "width": 44,
+          "x": 506.84375,
+          "y": 359.5
+        }
+      ],
+      "controlsWidth": 310,
+      "explanationWidth": null,
+      "headingHeight": 44,
+      "inputHeight": 44,
+      "inputWidth": 100,
+      "scroll": 1024,
+      "sessionWidth": 321.3125,
+      "width": 1024
+    },
+    {
+      "size": "1280x900",
+      "help": false,
+      "buttons": [
+        {
+          "height": 44,
+          "width": 44,
+          "x": 424.328125,
+          "y": 382.65625
+        },
+        {
+          "height": 44,
+          "width": 44,
+          "x": 468.328125,
+          "y": 382.65625
+        },
+        {
+          "height": 44,
+          "width": 44,
+          "x": 630.328125,
+          "y": 382.65625
+        },
+        {
+          "height": 44,
+          "width": 44,
+          "x": 674.328125,
+          "y": 382.65625
+        }
+      ],
+      "controlsWidth": 310,
+      "explanationWidth": null,
+      "headingHeight": 44,
+      "inputHeight": 44,
+      "inputWidth": 100,
+      "scroll": 1280,
+      "sessionWidth": 365.3125,
+      "width": 1280
+    },
+    {
+      "size": "320x700",
+      "help": true,
+      "buttons": [
+        {
+          "height": 44,
+          "width": 44,
+          "x": 28,
+          "y": 319.375
+        },
+        {
+          "height": 44,
+          "width": 44,
+          "x": 72,
+          "y": 319.375
+        },
+        {
+          "height": 44,
+          "width": 44,
+          "x": 189,
+          "y": 319.375
+        },
+        {
+          "height": 44,
+          "width": 44,
+          "x": 233,
+          "y": 319.375
+        }
+      ],
+      "controlsWidth": 249,
+      "explanationWidth": 239,
+      "headingHeight": 44,
+      "inputHeight": 44,
+      "inputWidth": 63,
+      "scroll": 305,
+      "sessionWidth": 271,
+      "width": 305
+    },
+    {
+      "size": "390x844",
+      "help": true,
+      "buttons": [
+        {
+          "height": 44,
+          "width": 44,
+          "x": 44.5,
+          "y": 322.765625
+        },
+        {
+          "height": 44,
+          "width": 44,
+          "x": 88.5,
+          "y": 322.765625
+        },
+        {
+          "height": 44,
+          "width": 44,
+          "x": 242.5,
+          "y": 322.765625
+        },
+        {
+          "height": 44,
+          "width": 44,
+          "x": 286.5,
+          "y": 322.765625
+        }
+      ],
+      "controlsWidth": 310,
+      "explanationWidth": 309,
+      "headingHeight": 44,
+      "inputHeight": 44,
+      "inputWidth": 100,
+      "scroll": 375,
+      "sessionWidth": 341,
+      "width": 375
+    },
+    {
+      "size": "768x1024",
+      "help": true,
+      "buttons": [
+        {
+          "height": 44,
+          "width": 44,
+          "x": 282,
+          "y": 357.328125
+        },
+        {
+          "height": 44,
+          "width": 44,
+          "x": 326,
+          "y": 357.328125
+        },
+        {
+          "height": 44,
+          "width": 44,
+          "x": 488,
+          "y": 357.328125
+        },
+        {
+          "height": 44,
+          "width": 44,
+          "x": 532,
+          "y": 357.328125
+        }
+      ],
+      "controlsWidth": 310,
+      "explanationWidth": 404.796875,
+      "headingHeight": 44,
+      "inputHeight": 44,
+      "inputWidth": 100,
+      "scroll": 753,
+      "sessionWidth": 596.875,
+      "width": 753
+    },
+    {
+      "size": "820x1180",
+      "help": true,
+      "buttons": [
+        {
+          "height": 44,
+          "width": 44,
+          "x": 308,
+          "y": 357.328125
+        },
+        {
+          "height": 44,
+          "width": 44,
+          "x": 352,
+          "y": 357.328125
+        },
+        {
+          "height": 44,
+          "width": 44,
+          "x": 514,
+          "y": 357.328125
+        },
+        {
+          "height": 44,
+          "width": 44,
+          "x": 558,
+          "y": 357.328125
+        }
+      ],
+      "controlsWidth": 310,
+      "explanationWidth": 404.796875,
+      "headingHeight": 44,
+      "inputHeight": 44,
+      "inputWidth": 100,
+      "scroll": 805,
+      "sessionWidth": 645.53125,
+      "width": 805
+    },
+    {
+      "size": "1024x768",
+      "help": true,
+      "buttons": [
+        {
+          "height": 44,
+          "width": 44,
+          "x": 252.171875,
+          "y": 359.5
+        },
+        {
+          "height": 44,
+          "width": 44,
+          "x": 296.171875,
+          "y": 359.5
+        },
+        {
+          "height": 44,
+          "width": 44,
+          "x": 458.171875,
+          "y": 359.5
+        },
+        {
+          "height": 44,
+          "width": 44,
+          "x": 502.171875,
+          "y": 359.5
+        }
+      ],
+      "controlsWidth": 310,
+      "explanationWidth": 264.640625,
+      "headingHeight": 44,
+      "inputHeight": 44,
+      "inputWidth": 100,
+      "scroll": 1009,
+      "sessionWidth": 315.640625,
+      "width": 1009
+    },
+    {
+      "size": "1280x900",
+      "help": true,
+      "buttons": [
+        {
+          "height": 44,
+          "width": 44,
+          "x": 424.328125,
+          "y": 382.65625
+        },
+        {
+          "height": 44,
+          "width": 44,
+          "x": 468.328125,
+          "y": 382.65625
+        },
+        {
+          "height": 44,
+          "width": 44,
+          "x": 630.328125,
+          "y": 382.65625
+        },
+        {
+          "height": 44,
+          "width": 44,
+          "x": 674.328125,
+          "y": 382.65625
+        }
+      ],
+      "controlsWidth": 310,
+      "explanationWidth": 314.3125,
+      "headingHeight": 44,
+      "inputHeight": 44,
+      "inputWidth": 100,
+      "scroll": 1280,
+      "sessionWidth": 365.3125,
+      "width": 1280
+    },
+    {
+      "size": "320x700",
+      "help": false,
+      "details": true,
+      "meter": "12/8",
+      "division": 4,
+      "scroll": 305,
+      "width": 305
+    },
+    {
+      "size": "390x844",
+      "help": false,
+      "details": true,
+      "meter": "12/8",
+      "division": 4,
+      "scroll": 375,
+      "width": 375
+    },
+    {
+      "size": "768x1024",
+      "help": false,
+      "details": true,
+      "meter": "12/8",
+      "division": 4,
+      "scroll": 753,
+      "width": 753
+    },
+    {
+      "size": "820x1180",
+      "help": false,
+      "details": true,
+      "meter": "12/8",
+      "division": 4,
+      "scroll": 805,
+      "width": 805
+    },
+    {
+      "size": "1024x768",
+      "help": false,
+      "details": true,
+      "meter": "12/8",
+      "division": 4,
+      "scroll": 1009,
+      "width": 1009
+    },
+    {
+      "size": "1280x900",
+      "help": false,
+      "details": true,
+      "meter": "12/8",
+      "division": 4,
+      "scroll": 1265,
+      "width": 1265
+    },
+    {
+      "size": "320x700",
+      "help": true,
+      "details": true,
+      "meter": "12/8",
+      "division": 4,
+      "scroll": 305,
+      "width": 305
+    },
+    {
+      "size": "390x844",
+      "help": true,
+      "details": true,
+      "meter": "12/8",
+      "division": 4,
+      "scroll": 375,
+      "width": 375
+    },
+    {
+      "size": "768x1024",
+      "help": true,
+      "details": true,
+      "meter": "12/8",
+      "division": 4,
+      "scroll": 753,
+      "width": 753
+    },
+    {
+      "size": "820x1180",
+      "help": true,
+      "details": true,
+      "meter": "12/8",
+      "division": 4,
+      "scroll": 805,
+      "width": 805
+    },
+    {
+      "size": "1024x768",
+      "help": true,
+      "details": true,
+      "meter": "12/8",
+      "division": 4,
+      "scroll": 1009,
+      "width": 1009
+    },
+    {
+      "size": "1280x900",
+      "help": true,
+      "details": true,
+      "meter": "12/8",
+      "division": 4,
+      "scroll": 1265,
+      "width": 1265
+    }
+  ],
+  "settingsLayouts": [
+    {
+      "size": "320x700",
+      "help": false,
+      "scroll": 305,
+      "width": 305
+    },
+    {
+      "size": "390x844",
+      "help": false,
+      "scroll": 390,
+      "width": 390
+    },
+    {
+      "size": "768x1024",
+      "help": false,
+      "scroll": 768,
+      "width": 768
+    },
+    {
+      "size": "820x1180",
+      "help": false,
+      "scroll": 820,
+      "width": 820
+    },
+    {
+      "size": "1024x768",
+      "help": false,
+      "scroll": 1024,
+      "width": 1024
+    },
+    {
+      "size": "1280x900",
+      "help": false,
+      "scroll": 1280,
+      "width": 1280
+    },
+    {
+      "size": "320x700",
+      "help": true,
+      "scroll": 305,
+      "width": 305
+    },
+    {
+      "size": "390x844",
+      "help": true,
+      "scroll": 375,
+      "width": 375
+    },
+    {
+      "size": "768x1024",
+      "help": true,
+      "scroll": 768,
+      "width": 768
+    },
+    {
+      "size": "820x1180",
+      "help": true,
+      "scroll": 820,
+      "width": 820
+    },
+    {
+      "size": "1024x768",
+      "help": true,
+      "scroll": 1024,
+      "width": 1024
+    },
+    {
+      "size": "1280x900",
+      "help": true,
+      "scroll": 1280,
+      "width": 1280
+    }
+  ],
+  "notes": [
+    "One initial OFF reload attempt occurred before the IndexedDB write committed and restored the previous value; repeated after the displayed saved status and passed.",
+    "Native Ctrl+End was used for screenshot scrolling after locator key handling did not scroll as expected."
+  ],
+  "unverified": [
+    "Physical Windows/iPad/Android devices and Safari/Firefox/Edge.",
+    "Real touch input, screen-reader software, OS background/lock interruptions and hardware speaker latency.",
+    "Sizes were verified with same-origin iframe viewports in Chrome."
+  ]
+}
