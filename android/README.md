@@ -1,17 +1,17 @@
 # Android APK / Release
 
-LoopDeck3の`main`コミット`14c1d2ef2bd5a98aea2d7de1ce6834fd300aa9ce`にある`.github/workflows/build-android-release.yml`、Gradle設定、ビルド番号方式を確認して採用しました。
+LoopDeck3の`.github/workflows/build-android-release.yml`を参考に、mainへのpush（PRのmergeを含む）でAPKと単一HTMLを生成する方式を採用しています。2026-11-29に現在のLoopDeck3設定も再確認しました。
 
-- mainへのpush／merge、またはmainでの手動実行：署名付きAPKとWeb版ZIPを生成し、ReleaseのLatestへ掲載。
-- featureブランチへのpush：同じ署名・同梱検証を行うが公開せず、Actions artifactに保存。手動`publish=false`でも検証ビルドのみ。
+- mainへのpush／merge、またはmainでの手動実行：署名付きAPK、単一HTML、Web版ZIPを生成し、ReleaseのLatestへ掲載。
+- 手動`publish=false`では公開せず、Actions artifactへ保存。PRではci.ymlが署名なしでWeb版と単一HTMLを検証します。
 - `signed-apk-<run>-<attempt>`タグ、`Riff Workbench build <run>.<attempt>`名。package.jsonの版更新やタグの手動pushは不要。
-- 安定した署名鍵を4つのGitHub Actions secretsへ設定済み：`ANDROID_KEYSTORE_BASE64`、`KEYSTORE_PASSWORD`、`KEY_ALIAS`、`KEY_PASSWORD`。LoopDeck3の鍵を使い回さず、前回Riff専用に生成した鍵を使用。
+- Yui専用鍵を2026-11-29に新規生成。必要な4つのGitHub Actions secretsは`ANDROID_KEYSTORE_BASE64`、`KEYSTORE_PASSWORD`、`KEY_ALIAS`、`KEY_PASSWORD`。Yui2357リポジトリへのSecrets登録は未完了です。登録・mainへのマージ後に自動リリースが利用できます。
 - ビルドごとにコード番号を単調増加させ、版名にrun・attempt・コミット短縮SHAを含める。
 - releaseではフル試験を繰り返さず、型を含む本番再ビルド、apksigner検証、証明書SHA-256固定照合、APK内全Web資産とdistのバイト一致、lab除外を確認。失敗したものは公開しない。
-- 配布物はAPK、Web版ZIP、SHA256SUMS.txt、payload-manifest.json。LoopDeck3の単一HTMLと異なり、音声Worker／Workletの外部ファイルを維持するためWeb ZIPを採用。
+- 配布物はAPK、単一HTML、Web版ZIP、SHA256SUMS.txt、payload-manifest.json。APKとWeb ZIPは全Web資産が同一。単一HTMLは同じソースをsingleモードで別ビルドし、JS/CSS/アイコン/音声Worker/AudioWorkletを埋め込みます。単一HTMLはAPK内index.htmlとバイト同一ではありません。
 - 秘密鍵はCIで一時復元し、終了時に消去。パスワードはGradleビルドステップにだけ環境変数で渡す。
 
-開発／マージ前は既存531件・lab生成器・ブラウザの全試験を維持。mainへのpushでは型チェック・ビルド・軽い生成器試験だけに絞り、フルブラウザ・DSP試験の重複実行を省きます。mainで手動CIを実行した場合はフル試験です。合格閾値を緩めた変更ではありません。
+開発／マージ前は既存の単体試験・lab生成器・ブラウザ試験を維持。mainへのpushでは型チェック・ビルド・軽い生成器試験だけに絞り、フルブラウザ・DSP試験の重複実行を省きます。mainで手動CIを実行した場合はフル試験です。合格閾値を緩めた変更ではありません。
 
 ## ホスト
 

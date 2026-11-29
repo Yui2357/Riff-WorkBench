@@ -35,6 +35,13 @@ jobs:
           STROBE_EVALUATE: '1'
           STROBE_OUTPUT_DIR: lab/results/noise/strobe
       - run: npm run build
+      - run: npm run build:single
+      - name: Preserve standalone HTML
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: riff-standalone-html-${{ github.run_id }}
+          path: release-output/RiffWorkbench.html
+          if-no-files-found: error
       - run: npm --prefix lab ci
       - run: npm --prefix lab test
       - run: npm --prefix lab run noise

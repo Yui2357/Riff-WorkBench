@@ -1,4 +1,6 @@
 import { analysisConfig } from './dsp'
+import InlinePitchWorker from './pitch.worker?worker&inline'
+import captureSource from '../../public/audio/tuner-capture.js?raw'
 import type { AnalysisMode } from './settings'
 import type { TunerTarget } from './settings'
 import type { AnalysisResponse, CaptureFrame } from './protocol'
@@ -43,7 +45,9 @@ function browserDependencies(): InputDependencies {
   return {
     media: typeof navigator !== 'undefined' ? navigator.mediaDevices : undefined,
     createContext: () => new AudioContext({ latencyHint: 'interactive' }),
-    createWorker: () => new Worker(new URL('./pitch.worker.ts', import.meta.url), { type: 'module' }),
+    createWorker: () => import.meta.env.MODE === 'single'
+      ? new InlinePitchWorker()
+      : new Worker(new URL('./pitch.worker.ts', import.meta.url), { type: 'module' }),
     createCapture: (context, options) => new AudioWorkletNode(context, 'riff-tuner-capture', options),
     supported: () => typeof AudioWorkletNode !== 'undefined' && typeof Worker !== 'undefined',
     now: () => performance.now(),
@@ -207,7 +211,11 @@ export class TunerInputEngine {
       track.onunmute = () => {
         if (this.current(ownSession)) this.update({ message: '' })
       }
-      await context.audioWorklet.addModule(`${import.meta.env.BASE_URL}audio/tuner-capture.js`)
+      if (import.meta.env.MODE === 'single') {
+        await context.audioWorklet.addModule(`data:text/javascript;charset=utf-8,${encodeURIComponent(captureSource)}`)
+      } else {
+        await context.audioWorklet.addModule(`${import.meta.env.BASE_URL}audio/tuner-capture.js`)
+      }
       if (!this.current(session)) {
         this.release(session)
         return

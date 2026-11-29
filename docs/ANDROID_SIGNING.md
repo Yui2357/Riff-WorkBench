@@ -1,5 +1,22 @@
 # Android署名鍵の準備記録
 
+## Yui2357/Riff-WorkBench の専用鍵（2026-11-29）
+
+Yui専用JKSを新規発行しました。stupidsavacan側の既存鍵は変更していません。
+
+- 保管先：`C:\Users\gamit\Documents\Codex\2026-11-29\github-plugin-github-openai-curated-remote\outputs\yui-riff-signing\yui-riff-workbench-release.jks`
+- alias：`yui-riff-workbench-release`
+- RSA 3072bit / SHA256withRSA / 有効期間10000日
+- 証明書SHA-256：`9D:F7:62:A2:02:FC:E3:3B:E0:C5:1A:76:10:F6:B9:F5:9F:06:E2:46:DD:83:DB:57:4E:10:D9:5B:88:E5:32:E5`
+- JKS SHA-256：`233af7f3f947638b6b98461beabeedf1c81bf1c939ab7bf92c9aafa21868b978`
+- パスワード：同フォルダの`signing-password.clixml`にWindows DPAPI暗号化。鍵と秘密はGitに含めていません。
+
+Yui側のActions Secrets登録は未完了です。Yui2357でGitHub CLIを認証後、同フォルダの`Register-GitHubSecrets.ps1`で4つの署名Secretsを登録できます。mainへのマージとSecrets登録の両方が必要です。
+
+署名が既存のstupidsavacan版と異なるため、同じアプリIDでも既存APKへ上書きできません。既存配布版の更新には下記の旧鍵を維持します。
+
+## 既存stupidsavacan/riff-workbench鍵の記録
+
 2026-11-16、ユーザーの明示依頼により、用意済みのOpenJDK keytoolで署名用JKSを生成しました。
 
 保管先：`C:\Users\gamit\Documents\Codex\2026-11-16\new-chat\outputs\riff-workbench-signing\riff-workbench-release.jks`

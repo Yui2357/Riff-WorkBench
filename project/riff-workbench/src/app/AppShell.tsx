@@ -1,6 +1,7 @@
 import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { matchPath, NavLink, Outlet, useLocation } from 'react-router'
 import { Icon } from '../components/Icon'
+import mark from '../../public/mark.svg?inline'
 import type { IconName } from '../components/Icon'
 import { metronomePage, tunerPage, pages, settingsPage, tools } from './routes'
 
@@ -111,7 +112,7 @@ export function AppShell() {
       }}>本文へ移動</a>
       <aside className="sidebar">
         <div className="brand">
-          <img src={`${import.meta.env.BASE_URL}mark.svg`} width="38" height="38" alt="" />
+          <img src={mark} width="38" height="38" alt="" />
           <div className="brand-text"><strong>RIFF</strong><span>WORKBENCH</span></div>
         </div>
         <nav className="desktop-nav" aria-label="メインナビゲーション">
@@ -132,7 +133,7 @@ export function AppShell() {
               <strong>{pageLabel}</strong>
             </div>
             <span className="topbar-brand">
-              <img src={`${import.meta.env.BASE_URL}mark.svg`} width="28" height="28" alt="" />
+              <img src={mark} width="28" height="28" alt="" />
               RIFF WORKBENCH
             </span>
             <NavLink to={settingsPage.path} end className="topbar-settings" aria-label="設定">
