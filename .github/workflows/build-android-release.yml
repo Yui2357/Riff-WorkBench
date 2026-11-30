@@ -1,7 +1,7 @@
-name: Release Web and APK
+name: Release HTML and APK
 on:
   push:
-    branches: [main, 'feat/**']
+    branches: [main]
   workflow_dispatch:
     inputs:
       publish:
@@ -36,6 +36,9 @@ jobs:
       # Here we rebuild and verify the exact downloadable artifacts.
       - run: npm run build
         working-directory: project/riff-workbench
+      - name: Build standalone HTML with embedded audio modules
+        run: npm run build:single
+        working-directory: project/riff-workbench
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
@@ -49,11 +52,14 @@ jobs:
       - name: Restore stable signing key
         env:
           ANDROID_KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
+          KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
         run: |
           python3 - <<'PY'
           import os, base64
           from pathlib import Path
-          names = ['ANDROID_KEYSTORE_BASE64']
+          names = ['ANDROID_KEYSTORE_BASE64', 'KEYSTORE_PASSWORD', 'KEY_ALIAS', 'KEY_PASSWORD']
           if not all(os.environ.get(n) for n in names):
               raise SystemExit('All four Android signing secrets must be configured.')
           Path(os.environ['RIFF_KEYSTORE_PATH']).write_bytes(base64.b64decode(os.environ['ANDROID_KEYSTORE_BASE64'], validate=True))
@@ -74,11 +80,12 @@ jobs:
           "$ANDROID_HOME/build-tools/35.0.0/aapt" dump permissions release-output/RiffWorkbench.apk > release-output/permissions.txt
           grep -q 'android.permission.RECORD_AUDIO' release-output/permissions.txt
           grep -q 'android.permission.MODIFY_AUDIO_SETTINGS' release-output/permissions.txt
-          grep -qi '98b082f3f142467360d788b75d07d086e86e6e6383d3f4e9e8952dc71e416176' release-output/signature.txt
+          grep -qi '9df762a202fce33be0c51a7610f6b9f59f06e246dd83db574e10d95b88e532e5' release-output/signature.txt
           cd release-output
           mv RiffWorkbench.apk "RiffWorkbench-signed-release-${GITHUB_RUN_NUMBER}-${GITHUB_RUN_ATTEMPT}.apk"
           mv RiffWorkbench-web.zip "RiffWorkbench-web-${GITHUB_RUN_NUMBER}-${GITHUB_RUN_ATTEMPT}.zip"
-          sha256sum *.apk *.zip > SHA256SUMS.txt
+          mv RiffWorkbench.html "RiffWorkbench-single-${GITHUB_RUN_NUMBER}-${GITHUB_RUN_ATTEMPT}.html"
+          sha256sum *.apk *.zip *.html > SHA256SUMS.txt
       - name: Publish Latest downloads
         if: github.ref == 'refs/heads/main' && (github.event_name == 'push' || inputs.publish)
         env:
@@ -86,7 +93,7 @@ jobs:
         run: |
           set -euo pipefail
           tag="signed-apk-${GITHUB_RUN_NUMBER}-${GITHUB_RUN_ATTEMPT}"
-          gh release create "$tag" release-output/*.apk release-output/*.zip release-output/SHA256SUMS.txt release-output/payload-manifest.json --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "Riff Workbench build ${GITHUB_RUN_NUMBER}.${GITHUB_RUN_ATTEMPT}" --notes "Signed APK and matching web ZIP built from ${GITHUB_SHA}. Android app ID: net.riffworkbench.app. Stable signing key; install future releases as updates. APK assets are byte-identical to the web ZIP. Hardware microphone/USB precision is not certified by this build." --draft
+          gh release create "$tag" release-output/*.apk release-output/*.html release-output/*.zip release-output/SHA256SUMS.txt release-output/payload-manifest.json --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "Riff Workbench build ${GITHUB_RUN_NUMBER}.${GITHUB_RUN_ATTEMPT}" --notes "Signed APK, standalone HTML and web ZIP built from ${GITHUB_SHA}. Android app ID: net.riffworkbench.app. Yui dedicated signing key. APK assets are byte-identical to the web ZIP; standalone HTML builds the same source with embedded Worker and AudioWorklet. Hardware microphone/USB precision is not certified by this build." --draft
           gh release edit "$tag" --repo "$GITHUB_REPOSITORY" --draft=false --latest
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         if: always()
