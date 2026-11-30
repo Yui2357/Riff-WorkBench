@@ -1,0 +1,69 @@
+{
+  "note": "Library metadata aliases discovered for provenance. Source bytes in this backup were taken from the retained local delivered/uploaded archives and verified by SHA-256; Library files were not downloaded for this copy.",
+  "files": [
+    {
+      "library_file_id": "libfile_12a39f7a3f088191a847bbb5ab4eff9c",
+      "name": "riff-workbench-task-1-3a.zip",
+      "path": "/森だよ/riff-workbench-task-1-3a.zip",
+      "size_bytes": 2669075,
+      "version_id": null,
+      "modified_at": "2026-11-13T06:46:33.877323Z"
+    },
+    {
+      "library_file_id": "libfile_404b17d631808191a49fa3e913f4b876",
+      "name": "riff-workbench-task-1-3a.zip",
+      "path": "/riff-workbench-task-1-3a.zip",
+      "size_bytes": 2669075,
+      "version_id": null,
+      "modified_at": "2026-11-13T06:20:32.624326Z"
+    },
+    {
+      "library_file_id": "libfile_379adef88fb88191baf2f075bcc1055f",
+      "name": "riff-workbench-task-1-2-ui-refined.zip",
+      "path": "/森だよ/riff-workbench-task-1-2-ui-refined.zip",
+      "size_bytes": 582753,
+      "version_id": null,
+      "modified_at": "2026-11-13T03:22:50.262444Z"
+    },
+    {
+      "library_file_id": "libfile_b48f06b9560081919578f4480734af00",
+      "name": "riff-workbench-task-1-2-final.zip",
+      "path": "/森だよ/riff-workbench-task-1-2-final.zip",
+      "size_bytes": 1686692,
+      "version_id": null,
+      "modified_at": "2026-11-13T04:35:57.992605Z"
+    },
+    {
+      "library_file_id": "libfile_99f5956c9c808191823cc2a23d749873",
+      "name": "riff-workbench-task-1-2-final.zip",
+      "path": "/riff-workbench-task-1-2-final.zip",
+      "size_bytes": 1686692,
+      "version_id": null,
+      "modified_at": "2026-11-13T04:20:32.234979Z"
+    },
+    {
+      "library_file_id": "libfile_392caf5eb988819182aafb0262673d08",
+      "name": "riff-workbench-task-1-1.zip",
+      "path": "/riff-workbench-task-1-1.zip",
+      "size_bytes": 238103,
+      "version_id": null,
+      "modified_at": "2026-11-03T06:20:20.487521Z"
+    },
+    {
+      "library_file_id": "libfile_9857b3cdc7988191a496121fbc83cce3",
+      "name": "riff-workbench-task-1-2.zip",
+      "path": "/森だよ/riff-workbench-task-1-2.zip",
+      "size_bytes": 574752,
+      "version_id": null,
+      "modified_at": "2026-11-13T03:02:18.618965Z"
+    },
+    {
+      "library_file_id": "libfile_27518b5b750c8191a8d8c270e1e4cc4f",
+      "name": "riff-workbench-task-1-2.zip",
+      "path": "/riff-workbench-task-1-2.zip",
+      "size_bytes": 574752,
+      "version_id": null,
+      "modified_at": "2026-11-13T01:56:48.496243Z"
+    }
+  ]
+}

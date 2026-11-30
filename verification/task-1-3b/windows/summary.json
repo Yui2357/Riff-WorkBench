@@ -1,0 +1,265 @@
+{
+  "startedAt": "2026-11-16T02:59:15.648Z",
+  "platform": "win32",
+  "cases": [
+    {
+      "name": "render-delay-recovery",
+      "pass": true
+    },
+    {
+      "name": "phase-sequence-standard",
+      "pass": true,
+      "segments": [
+        {
+          "signal": "a2",
+          "samples": 30,
+          "tracking": 30,
+          "drawn": 58,
+          "deltaHz": -0.00001158162559301987,
+          "centError": 0.0063898036361701395,
+          "drawnDelta": -0.000006965519756980516
+        },
+        {
+          "signal": "minus1",
+          "samples": 30,
+          "tracking": 30,
+          "drawn": 57,
+          "deltaHz": -0.06352466805291494,
+          "centError": 0.00619236060277589,
+          "drawnDelta": -0.059194367118495315,
+          "relativeSpeedError": 0.00007121527878339862
+        },
+        {
+          "signal": "plus1",
+          "samples": 30,
+          "tracking": 30,
+          "drawn": 57,
+          "deltaHz": 0.06356966493783056,
+          "centError": 0.00629561977319922,
+          "drawnDelta": 0.059455595992159466,
+          "relativeSpeedError": 0.00020169686910787021
+        },
+        {
+          "signal": "minus5",
+          "samples": 30,
+          "tracking": 30,
+          "drawn": 57,
+          "deltaHz": -0.3172519833721268,
+          "centError": 0.006259017693889768,
+          "drawnDelta": -0.2961511847472016,
+          "relativeSpeedError": 0.00005626814731884977
+        },
+        {
+          "signal": "plus5",
+          "samples": 30,
+          "tracking": 30,
+          "drawn": 57,
+          "deltaHz": 0.3181547400741006,
+          "centError": 0.008314957024766674,
+          "drawnDelta": 0.2973149231350602,
+          "relativeSpeedError": 0.000009663453162112035
+        },
+        {
+          "signal": "minus20",
+          "samples": 29,
+          "tracking": 29,
+          "drawn": 57,
+          "deltaHz": -1.2634725387376349,
+          "centError": 0.006369266779513382,
+          "drawnDelta": -1.1784369281919995,
+          "relativeSpeedError": 0.000011696122071525039
+        },
+        {
+          "signal": "plus20",
+          "samples": 29,
+          "tracking": 29,
+          "drawn": 58,
+          "deltaHz": 1.2781440884122963,
+          "centError": 0.012742458873902057,
+          "drawnDelta": 1.2146169544257432,
+          "relativeSpeedError": 0.0000044245604922110715
+        },
+        {
+          "signal": "minus50",
+          "samples": 30,
+          "tracking": 30,
+          "drawn": 57,
+          "deltaHz": -3.1314877671661083,
+          "centError": 0.00581071142679401,
+          "drawnDelta": -2.9241977886391277,
+          "relativeSpeedError": 4.1324232702422137e-7
+        },
+        {
+          "signal": "plus50",
+          "samples": 30,
+          "tracking": 30,
+          "drawn": 58,
+          "deltaHz": 3.223198537371205,
+          "centError": 0.004613504488231031,
+          "drawnDelta": 3.0520602949374256,
+          "relativeSpeedError": 0.000014734653348447146
+        },
+        {
+          "signal": "strong2",
+          "samples": 30,
+          "tracking": 30,
+          "drawn": 57,
+          "deltaHz": 0.31819800819009475,
+          "centError": 0.0005285452085005763,
+          "drawnDelta": 0.29699520503434496,
+          "relativeSpeedError": 0.00014566184848230357
+        },
+        {
+          "signal": "silence",
+          "samples": 30,
+          "tracking": 0,
+          "drawn": 0
+        },
+        {
+          "signal": "a2",
+          "samples": 30,
+          "tracking": 30,
+          "drawn": 57,
+          "deltaHz": 0.0000051946055940038235,
+          "centError": 0.006285259653906633,
+          "drawnDelta": -3.5320396598445573e-7
+        }
+      ]
+    },
+    {
+      "name": "phase-sequence-precise",
+      "pass": true,
+      "segments": [
+        {
+          "signal": "a2",
+          "samples": 19,
+          "tracking": 19,
+          "drawn": 58,
+          "deltaHz": -0.000004320493841366317,
+          "centError": 0.0002861901611344211,
+          "drawnDelta": -0.000004068709067106236
+        },
+        {
+          "signal": "minus1",
+          "samples": 19,
+          "tracking": 19,
+          "drawn": 57,
+          "deltaHz": -0.06352871900430225,
+          "centError": 0.0002296133696548454,
+          "drawnDelta": -0.059337942609033176,
+          "relativeSpeedError": 0.00013498955736079843
+        },
+        {
+          "signal": "plus1",
+          "samples": 19,
+          "tracking": 19,
+          "drawn": 57,
+          "deltaHz": 0.06356467092672768,
+          "centError": 0.00045591968338811796,
+          "drawnDelta": 0.05935242745267316,
+          "relativeSpeedError": 0.0001231213664028008
+        },
+        {
+          "signal": "minus5",
+          "samples": 19,
+          "tracking": 19,
+          "drawn": 58,
+          "deltaHz": -0.31724056834422687,
+          "centError": 0.00021406319863756371,
+          "drawnDelta": -0.3012306661888843,
+          "relativeSpeedError": 0.000020285172268375007
+        },
+        {
+          "signal": "plus5",
+          "samples": 19,
+          "tracking": 19,
+          "drawn": 57,
+          "deltaHz": 0.3181512804777444,
+          "centError": 0.0003081898631392216,
+          "drawnDelta": 0.29635825742568006,
+          "relativeSpeedError": 0.0000012105944383611345
+        },
+        {
+          "signal": "minus20",
+          "samples": 19,
+          "tracking": 19,
+          "drawn": 58,
+          "deltaHz": -1.2634612329994561,
+          "centError": 0.0009809457293915983,
+          "drawnDelta": -1.2117853015902773,
+          "relativeSpeedError": 0.00000274787027687573
+        },
+        {
+          "signal": "plus20",
+          "samples": 19,
+          "tracking": 19,
+          "drawn": 57,
+          "deltaHz": 1.2781352873067988,
+          "centError": 0.0009676561080693024,
+          "drawnDelta": 1.1926706778863447,
+          "relativeSpeedError": 0.0000024613176480281496
+        },
+        {
+          "signal": "minus50",
+          "samples": 20,
+          "tracking": 20,
+          "drawn": 59,
+          "deltaHz": -3.131482492411461,
+          "centError": 0.0003080766979338887,
+          "drawnDelta": -3.0241777724662535,
+          "relativeSpeedError": 0.0000012711828468736641
+        },
+        {
+          "signal": "plus50",
+          "samples": 19,
+          "tracking": 15,
+          "drawn": 47,
+          "deltaHz": 3.2232448493813552,
+          "centError": 0.0004320989649311108,
+          "drawnDelta": 2.4429427775242165,
+          "relativeSpeedError": 3.6652578128126834e-7
+        },
+        {
+          "signal": "strong2",
+          "samples": 18,
+          "tracking": 18,
+          "drawn": 57,
+          "deltaHz": 0.318150786685361,
+          "centError": 0.0002224348619849649,
+          "drawnDelta": 0.29655420627867934,
+          "relativeSpeedError": 0.0000027626604393038434
+        },
+        {
+          "signal": "silence",
+          "samples": 19,
+          "tracking": 0,
+          "drawn": 0
+        },
+        {
+          "signal": "a2",
+          "samples": 20,
+          "tracking": 20,
+          "drawn": 57,
+          "deltaHz": -0.000004317254391293574,
+          "centError": 0.0002781131403763751,
+          "drawnDelta": -0.00000403734592546524
+        }
+      ]
+    },
+    {
+      "name": "legacy-fine",
+      "pass": true
+    },
+    {
+      "name": "invalid",
+      "pass": true
+    },
+    {
+      "name": "stale-result-navigation",
+      "pass": true
+    }
+  ],
+  "scope": "Real synthetic MediaStream -> production Worklet/Worker/IQ/UI; not physical hardware",
+  "finishedAt": "2026-11-16T03:00:05.698Z",
+  "pass": true
+}

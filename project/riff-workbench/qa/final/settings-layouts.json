@@ -1,0 +1,74 @@
+[
+  {
+    "size": "320x700",
+    "help": false,
+    "scroll": 305,
+    "width": 305
+  },
+  {
+    "size": "390x844",
+    "help": false,
+    "scroll": 390,
+    "width": 390
+  },
+  {
+    "size": "768x1024",
+    "help": false,
+    "scroll": 768,
+    "width": 768
+  },
+  {
+    "size": "820x1180",
+    "help": false,
+    "scroll": 820,
+    "width": 820
+  },
+  {
+    "size": "1024x768",
+    "help": false,
+    "scroll": 1024,
+    "width": 1024
+  },
+  {
+    "size": "1280x900",
+    "help": false,
+    "scroll": 1280,
+    "width": 1280
+  },
+  {
+    "size": "320x700",
+    "help": true,
+    "scroll": 305,
+    "width": 305
+  },
+  {
+    "size": "390x844",
+    "help": true,
+    "scroll": 375,
+    "width": 375
+  },
+  {
+    "size": "768x1024",
+    "help": true,
+    "scroll": 768,
+    "width": 768
+  },
+  {
+    "size": "820x1180",
+    "help": true,
+    "scroll": 820,
+    "width": 820
+  },
+  {
+    "size": "1024x768",
+    "help": true,
+    "scroll": 1024,
+    "width": 1024
+  },
+  {
+    "size": "1280x900",
+    "help": true,
+    "scroll": 1280,
+    "width": 1280
+  }
+]

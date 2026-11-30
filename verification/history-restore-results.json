@@ -1,0 +1,8 @@
+{
+  "command": "python3 history/restore-historical-tree.py --tree ALL --destination TEMP_DIRECTORY",
+  "exitCode": 0,
+  "indexedFiles": 635,
+  "restoredAndVerifiedFiles": 635,
+  "missingOrChanged": 0,
+  "note": "Temporary restoration removed after SHA-256 verification; all retained historical source/QA file bytes reconstruct successfully."
+}

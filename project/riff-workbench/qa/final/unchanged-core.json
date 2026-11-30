@@ -1,0 +1,57 @@
+{
+  "base_zip_sha256": "0a959b00c6d985202318102ac3e51473f0a63417c434bd01125e81c6b4dbdcae",
+  "identical_to_input": [
+    {
+      "path": "src/metronome/engine.ts",
+      "sha256": "e9894b3128175c04cd3784b66c60cad6a941bb3c5c3555c7e718a2267bce1085"
+    },
+    {
+      "path": "src/metronome/timing.ts",
+      "sha256": "1ec2b0a2afa17b3eff607c5dcb7f9686ccf1eb05e046cb0fe04a26f61c42abc3"
+    },
+    {
+      "path": "src/metronome/settings.ts",
+      "sha256": "beb7bf640aea561f0483356ec8215d70dc6904c0fbaac9ca894fe4c5e5ebb61c"
+    },
+    {
+      "path": "src/data/settingsRepository.ts",
+      "sha256": "8d85232f50ee85b4af978b4e77859a8847541f931f7745cc6fd1f06bf2db4797"
+    },
+    {
+      "path": "src/data/metronomeRepository.ts",
+      "sha256": "10f69c8149ae09c3bbb36807d7ef5ca3e96c30da39a967d442dc90292ee9b595"
+    },
+    {
+      "path": "src/data/helpModeRepository.ts",
+      "sha256": "b92c1eb65482bd9c7f7bbe211e43a23ea7f70f97124a868dbc2ca85090800522"
+    },
+    {
+      "path": "src/app/useHelpMode.ts",
+      "sha256": "2931135419d8c8ddf3b22487a715f70c40ae1dc002a3b3cd80d78b21b8d2d514"
+    },
+    {
+      "path": "src/app/useThemeSettings.ts",
+      "sha256": "ae7166faca342826259002d689c4ec27c031e417248202216bd9f2038f912334"
+    },
+    {
+      "path": "src/metronome/useMetronomeSettings.ts",
+      "sha256": "adb579ad5a10b1e97906fe64268d4e8235a101ce4f0e445b57548ffee0045e9d"
+    },
+    {
+      "path": "tests/metronomeTiming.test.ts",
+      "sha256": "ac5808c41a7df15965fd940f643828b0c9d3b023a9744b795f653dac0f0849c5"
+    },
+    {
+      "path": "tests/metronomeEngine.test.ts",
+      "sha256": "4dc3ed996f9066b4d438f527a25be062a8b9c146e4915f9af49a113e643df1d0"
+    },
+    {
+      "path": "tests/metronomeRepository.test.ts",
+      "sha256": "207a9062a4c2f551e439eefadf97b0ef3dd589ba3775844614babcd3cada2a7a"
+    },
+    {
+      "path": "tests/settingsRepository.test.ts",
+      "sha256": "6b098d91b16b6af26d1accb71deb3967eca8a0da83bde3f54b05098797306d70"
+    }
+  ]
+}

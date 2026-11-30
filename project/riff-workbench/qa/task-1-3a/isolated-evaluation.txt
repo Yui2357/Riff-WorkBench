@@ -1,0 +1,14 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm.
+
+> riff-workbench@0.3.0 test
+> vitest run tests/tunerEvaluation.test.ts
+
+
+ RUN  v4.1.12 /workspace/scratch/ff92c8e67ede/riff-tuner-verify-gb2vnztf/riff-workbench
+
+
+ Test Files  1 passed (1)
+      Tests  1 passed (1)
+   Start at  15:01:59
+   Duration  25.60s (transform 120ms, setup 0ms, import 154ms, tests 25.22s, environment 0ms)
+

@@ -1,0 +1,36 @@
+{
+  "date": "2026-11-13",
+  "version": "0.2.2",
+  "checkout": "/workspace/scratch/ff92c8e67ede/riff-final-verify-5rg9x1zo/riff-workbench",
+  "commands": [
+    {
+      "command": "node --version",
+      "exit_code": 0
+    },
+    {
+      "command": "npm --version",
+      "exit_code": 0
+    },
+    {
+      "command": "npm ci",
+      "exit_code": 0
+    },
+    {
+      "command": "npm run typecheck",
+      "exit_code": 0
+    },
+    {
+      "command": "npm test",
+      "exit_code": 0
+    },
+    {
+      "command": "npm run build",
+      "exit_code": 0
+    }
+  ],
+  "passed_tests": 107,
+  "passed_files": 6,
+  "failed_tests": 0,
+  "application_source_matches": true,
+  "note": "Fresh extraction of complete source ZIP. Reports, screenshots and verification logs may be finalized afterward; runtime source is frozen."
+}

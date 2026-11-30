@@ -1,0 +1,344 @@
+{
+  "schemaVersion": 1,
+  "startedAt": "2026-11-16T02:36:14.015Z",
+  "node": "v24.22.2",
+  "platform": "linux",
+  "scope": "synthetic PCM16 -> native Chromium getUserMedia -> production Worklet/Worker/DSP -> production UI; excludes hardware and Android",
+  "thresholds": {
+    "medianAbsoluteErrorCents": 1,
+    "p95AbsoluteErrorCents": 2,
+    "minimumConfirmedFrames": 12,
+    "minimumCoverage": 0.8
+  },
+  "cases": [
+    {
+      "id": "e2-plus8-48k-standard",
+      "fixture": "e2-plus8-48k",
+      "mode": "standard",
+      "gate": "accuracy",
+      "pass": true,
+      "confirmedFrames": 20,
+      "totalFrames": 20,
+      "coverage": 1,
+      "medianAbsoluteErrorCents": 0.015589575750668693,
+      "p95AbsoluteErrorCents": 0.02349724684731333,
+      "actualSampleRates": [
+        44100
+      ],
+      "medianPhaseDeltaHz": 0.3827188890757406,
+      "visualCycleChange": 0.14167287326605071
+    },
+    {
+      "id": "e2-plus8-48k-precise",
+      "fixture": "e2-plus8-48k",
+      "mode": "precise",
+      "gate": "accuracy",
+      "pass": true,
+      "confirmedFrames": 20,
+      "totalFrames": 20,
+      "coverage": 1,
+      "medianAbsoluteErrorCents": 0.0004312492082361738,
+      "p95AbsoluteErrorCents": 0.001399590056434362,
+      "actualSampleRates": [
+        44100
+      ],
+      "medianPhaseDeltaHz": 0.38165875386098774,
+      "visualCycleChange": 0.13920118450943875
+    },
+    {
+      "id": "c2-minus5-44k-standard",
+      "fixture": "c2-minus5-44k",
+      "mode": "standard",
+      "gate": "accuracy",
+      "pass": true,
+      "confirmedFrames": 17,
+      "totalFrames": 20,
+      "coverage": 0.85,
+      "medianAbsoluteErrorCents": 0.16921739109284376,
+      "p95AbsoluteErrorCents": 0.23594006350006286,
+      "actualSampleRates": [
+        44100
+      ],
+      "medianPhaseDeltaHz": -0.18860688499705042,
+      "visualCycleChange": -0.06917953893073736
+    },
+    {
+      "id": "c2-minus5-44k-precise",
+      "fixture": "c2-minus5-44k",
+      "mode": "precise",
+      "gate": "accuracy",
+      "pass": true,
+      "confirmedFrames": 20,
+      "totalFrames": 20,
+      "coverage": 1,
+      "medianAbsoluteErrorCents": 0.003253028758749801,
+      "p95AbsoluteErrorCents": 0.007915376064885205,
+      "actualSampleRates": [
+        44100
+      ],
+      "medianPhaseDeltaHz": -0.1886024223620921,
+      "visualCycleChange": -0.06917277721045795
+    },
+    {
+      "id": "e4-plus5-48k-standard",
+      "fixture": "e4-plus5-48k",
+      "mode": "standard",
+      "gate": "accuracy",
+      "pass": true,
+      "confirmedFrames": 20,
+      "totalFrames": 20,
+      "coverage": 1,
+      "medianAbsoluteErrorCents": 0.0035587850569952107,
+      "p95AbsoluteErrorCents": 0.005520863722727693,
+      "actualSampleRates": [
+        44100
+      ],
+      "medianPhaseDeltaHz": 0.9533707876161613,
+      "visualCycleChange": 0.21813569071428085
+    },
+    {
+      "id": "e4-plus5-48k-precise",
+      "fixture": "e4-plus5-48k",
+      "mode": "precise",
+      "gate": "accuracy",
+      "pass": true,
+      "confirmedFrames": 20,
+      "totalFrames": 20,
+      "coverage": 1,
+      "medianAbsoluteErrorCents": 0.00019625390315040325,
+      "p95AbsoluteErrorCents": 0.00025276530878273924,
+      "actualSampleRates": [
+        44100
+      ],
+      "medianPhaseDeltaHz": 0.953379665366128,
+      "visualCycleChange": 0.21408226876964287
+    },
+    {
+      "id": "a2-zero-48k-standard",
+      "fixture": "a2-zero-48k",
+      "mode": "standard",
+      "gate": "accuracy",
+      "pass": true,
+      "confirmedFrames": 20,
+      "totalFrames": 20,
+      "coverage": 1,
+      "medianAbsoluteErrorCents": 0.0005014246941072145,
+      "p95AbsoluteErrorCents": 0.007721824204316789,
+      "actualSampleRates": [
+        44100
+      ],
+      "medianPhaseDeltaHz": -0.00004692203512951747,
+      "visualCycleChange": -0.00007184423886237031
+    },
+    {
+      "id": "a2-zero-48k-precise",
+      "fixture": "a2-zero-48k",
+      "mode": "precise",
+      "gate": "accuracy",
+      "pass": true,
+      "confirmedFrames": 20,
+      "totalFrames": 20,
+      "coverage": 1,
+      "medianAbsoluteErrorCents": 0.00016080120011614424,
+      "p95AbsoluteErrorCents": 0.0002244720241705453,
+      "actualSampleRates": [
+        44100
+      ],
+      "medianPhaseDeltaHz": 0.000022136718460599878,
+      "visualCycleChange": -0.0000073548121287977655
+    },
+    {
+      "id": "a2-minus5-48k-standard",
+      "fixture": "a2-minus5-48k",
+      "mode": "standard",
+      "gate": "accuracy",
+      "pass": true,
+      "confirmedFrames": 20,
+      "totalFrames": 20,
+      "coverage": 1,
+      "medianAbsoluteErrorCents": 0.00043816076597212177,
+      "p95AbsoluteErrorCents": 0.005626272328433284,
+      "actualSampleRates": [
+        44100
+      ],
+      "medianPhaseDeltaHz": -0.31739912971260786,
+      "visualCycleChange": -0.11619111743856092
+    },
+    {
+      "id": "a2-minus5-48k-precise",
+      "fixture": "a2-minus5-48k",
+      "mode": "precise",
+      "gate": "accuracy",
+      "pass": true,
+      "confirmedFrames": 20,
+      "totalFrames": 20,
+      "coverage": 1,
+      "medianAbsoluteErrorCents": 0.00030805918104403904,
+      "p95AbsoluteErrorCents": 0.0003686012953803326,
+      "actualSampleRates": [
+        44100
+      ],
+      "medianPhaseDeltaHz": -0.31725379734419834,
+      "visualCycleChange": -0.1150484240116687
+    },
+    {
+      "id": "weak-e2-plus8-48k-standard",
+      "fixture": "weak-e2-plus8-48k",
+      "mode": "standard",
+      "gate": "accuracy",
+      "pass": true,
+      "confirmedFrames": 20,
+      "totalFrames": 20,
+      "coverage": 1,
+      "medianAbsoluteErrorCents": 0.0008608067188777244,
+      "p95AbsoluteErrorCents": 0.005326293661167935,
+      "actualSampleRates": [
+        44100
+      ],
+      "medianPhaseDeltaHz": 0.38199532946396975,
+      "visualCycleChange": 0.1399673440221315
+    },
+    {
+      "id": "weak-e2-plus8-48k-precise",
+      "fixture": "weak-e2-plus8-48k",
+      "mode": "precise",
+      "gate": "accuracy",
+      "pass": true,
+      "confirmedFrames": 20,
+      "totalFrames": 20,
+      "coverage": 1,
+      "medianAbsoluteErrorCents": 0.00029380544325639037,
+      "p95AbsoluteErrorCents": 0.0003657005234616107,
+      "actualSampleRates": [
+        44100
+      ],
+      "medianPhaseDeltaHz": 0.3816532997515399,
+      "visualCycleChange": 0.14016765878289983
+    },
+    {
+      "id": "silence-48k-standard",
+      "fixture": "silence-48k",
+      "mode": "standard",
+      "gate": "reject",
+      "pass": true,
+      "confirmedFrames": 0,
+      "totalFrames": 20,
+      "coverage": 0,
+      "medianAbsoluteErrorCents": null,
+      "p95AbsoluteErrorCents": null,
+      "actualSampleRates": [
+        44100
+      ]
+    },
+    {
+      "id": "silence-48k-precise",
+      "fixture": "silence-48k",
+      "mode": "precise",
+      "gate": "reject",
+      "pass": true,
+      "confirmedFrames": 0,
+      "totalFrames": 20,
+      "coverage": 0,
+      "medianAbsoluteErrorCents": null,
+      "p95AbsoluteErrorCents": null,
+      "actualSampleRates": [
+        44100
+      ]
+    },
+    {
+      "id": "noise-48k-standard",
+      "fixture": "noise-48k",
+      "mode": "standard",
+      "gate": "reject",
+      "pass": true,
+      "confirmedFrames": 0,
+      "totalFrames": 20,
+      "coverage": 0,
+      "medianAbsoluteErrorCents": null,
+      "p95AbsoluteErrorCents": null,
+      "actualSampleRates": [
+        44100
+      ]
+    },
+    {
+      "id": "noise-48k-precise",
+      "fixture": "noise-48k",
+      "mode": "precise",
+      "gate": "reject",
+      "pass": true,
+      "confirmedFrames": 0,
+      "totalFrames": 20,
+      "coverage": 0,
+      "medianAbsoluteErrorCents": null,
+      "p95AbsoluteErrorCents": null,
+      "actualSampleRates": [
+        44100
+      ]
+    },
+    {
+      "id": "hum60-c2-48k-standard",
+      "fixture": "hum60-c2-48k",
+      "mode": "standard",
+      "gate": "characterize",
+      "pass": true,
+      "confirmedFrames": 20,
+      "totalFrames": 20,
+      "coverage": 1,
+      "medianAbsoluteErrorCents": 6.803089724675939,
+      "p95AbsoluteErrorCents": 9.465770609416628,
+      "actualSampleRates": [
+        44100
+      ]
+    },
+    {
+      "id": "hum60-c2-48k-precise",
+      "fixture": "hum60-c2-48k",
+      "mode": "precise",
+      "gate": "characterize",
+      "pass": true,
+      "confirmedFrames": 6,
+      "totalFrames": 20,
+      "coverage": 0.3,
+      "medianAbsoluteErrorCents": 2.750839303166928,
+      "p95AbsoluteErrorCents": 3.905286754148201,
+      "actualSampleRates": [
+        44100
+      ]
+    },
+    {
+      "id": "decay-e2-48k-standard",
+      "fixture": "decay-e2-48k",
+      "mode": "standard",
+      "gate": "characterize",
+      "pass": true,
+      "confirmedFrames": 20,
+      "totalFrames": 20,
+      "coverage": 1,
+      "medianAbsoluteErrorCents": 0.01342673317027485,
+      "p95AbsoluteErrorCents": 0.019696885592413914,
+      "actualSampleRates": [
+        44100
+      ]
+    },
+    {
+      "id": "decay-e2-48k-precise",
+      "fixture": "decay-e2-48k",
+      "mode": "precise",
+      "gate": "characterize",
+      "pass": true,
+      "confirmedFrames": 20,
+      "totalFrames": 20,
+      "coverage": 1,
+      "medianAbsoluteErrorCents": 0.0015094315762350795,
+      "p95AbsoluteErrorCents": 0.0025504432817934145,
+      "actualSampleRates": [
+        44100
+      ]
+    }
+  ],
+  "browserVersion": "159.0.8154.6",
+  "interactiveSyntheticPass": true,
+  "productionBuildExcludesLab": true,
+  "finishedAt": "2026-11-16T02:37:19.230Z",
+  "pass": true
+}

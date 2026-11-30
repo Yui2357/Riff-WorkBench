@@ -1,0 +1,28 @@
+{
+  "archive": "/workspace/scratch/ff92c8e67ede/deliverables-task-1-3a/riff-workbench-task-1-3a.zip",
+  "bytes": 2669075,
+  "sha256": "df58003916a71d41e6cebe139ecccc6a59626dc24fd13f3bbed9ee0991e35552",
+  "projectFiles": 158,
+  "sourceFilesVerified": 61,
+  "baseFilesRetained": 97,
+  "automatedTests": {
+    "passed": 299,
+    "failed": 0
+  },
+  "screenshots": [
+    "01-tuner-pc.jpg",
+    "02-tuner-mobile.jpg",
+    "03-tuner-fine.jpg",
+    "04-tuner-analysis-settings.jpg",
+    "05-tuner-presets.jpg",
+    "06-tuner-custom-preset.jpg",
+    "07-tuner-input-devices.jpg",
+    "08-app-settings-precise.jpg",
+    "09-tuner-light-help-on.jpg",
+    "11-tools-integration.jpg",
+    "TUNER_SCREENS_TASK_1-3A.jpg",
+    "after-primary-hover.jpg",
+    "before-primary-hover.jpg",
+    "primary-hover-comparison.jpg"
+  ]
+}

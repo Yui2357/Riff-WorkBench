@@ -1,0 +1,566 @@
+[
+  {
+    "size": "320x700",
+    "help": false,
+    "buttons": [
+      {
+        "height": 44,
+        "width": 44,
+        "x": 28,
+        "y": 319.375
+      },
+      {
+        "height": 44,
+        "width": 44,
+        "x": 72,
+        "y": 319.375
+      },
+      {
+        "height": 44,
+        "width": 44,
+        "x": 189,
+        "y": 319.375
+      },
+      {
+        "height": 44,
+        "width": 44,
+        "x": 233,
+        "y": 319.375
+      }
+    ],
+    "controlsWidth": 249,
+    "explanationWidth": null,
+    "headingHeight": 44,
+    "inputHeight": 44,
+    "inputWidth": 63,
+    "scroll": 305,
+    "sessionWidth": 271,
+    "width": 305
+  },
+  {
+    "size": "390x844",
+    "help": false,
+    "buttons": [
+      {
+        "height": 44,
+        "width": 44,
+        "x": 44.5,
+        "y": 322.765625
+      },
+      {
+        "height": 44,
+        "width": 44,
+        "x": 88.5,
+        "y": 322.765625
+      },
+      {
+        "height": 44,
+        "width": 44,
+        "x": 242.5,
+        "y": 322.765625
+      },
+      {
+        "height": 44,
+        "width": 44,
+        "x": 286.5,
+        "y": 322.765625
+      }
+    ],
+    "controlsWidth": 310,
+    "explanationWidth": null,
+    "headingHeight": 44,
+    "inputHeight": 44,
+    "inputWidth": 100,
+    "scroll": 375,
+    "sessionWidth": 341,
+    "width": 375
+  },
+  {
+    "size": "768x1024",
+    "help": false,
+    "buttons": [
+      {
+        "height": 44,
+        "width": 44,
+        "x": 282,
+        "y": 357.328125
+      },
+      {
+        "height": 44,
+        "width": 44,
+        "x": 326,
+        "y": 357.328125
+      },
+      {
+        "height": 44,
+        "width": 44,
+        "x": 488,
+        "y": 357.328125
+      },
+      {
+        "height": 44,
+        "width": 44,
+        "x": 532,
+        "y": 357.328125
+      }
+    ],
+    "controlsWidth": 310,
+    "explanationWidth": null,
+    "headingHeight": 44,
+    "inputHeight": 44,
+    "inputWidth": 100,
+    "scroll": 753,
+    "sessionWidth": 596.875,
+    "width": 753
+  },
+  {
+    "size": "820x1180",
+    "help": false,
+    "buttons": [
+      {
+        "height": 44,
+        "width": 44,
+        "x": 315.5,
+        "y": 357.328125
+      },
+      {
+        "height": 44,
+        "width": 44,
+        "x": 359.5,
+        "y": 357.328125
+      },
+      {
+        "height": 44,
+        "width": 44,
+        "x": 521.5,
+        "y": 357.328125
+      },
+      {
+        "height": 44,
+        "width": 44,
+        "x": 565.5,
+        "y": 357.328125
+      }
+    ],
+    "controlsWidth": 310,
+    "explanationWidth": null,
+    "headingHeight": 44,
+    "inputHeight": 44,
+    "inputWidth": 100,
+    "scroll": 820,
+    "sessionWidth": 660.53125,
+    "width": 820
+  },
+  {
+    "size": "1024x768",
+    "help": false,
+    "buttons": [
+      {
+        "height": 44,
+        "width": 44,
+        "x": 256.84375,
+        "y": 359.5
+      },
+      {
+        "height": 44,
+        "width": 44,
+        "x": 300.84375,
+        "y": 359.5
+      },
+      {
+        "height": 44,
+        "width": 44,
+        "x": 462.84375,
+        "y": 359.5
+      },
+      {
+        "height": 44,
+        "width": 44,
+        "x": 506.84375,
+        "y": 359.5
+      }
+    ],
+    "controlsWidth": 310,
+    "explanationWidth": null,
+    "headingHeight": 44,
+    "inputHeight": 44,
+    "inputWidth": 100,
+    "scroll": 1024,
+    "sessionWidth": 321.3125,
+    "width": 1024
+  },
+  {
+    "size": "1280x900",
+    "help": false,
+    "buttons": [
+      {
+        "height": 44,
+        "width": 44,
+        "x": 424.328125,
+        "y": 382.65625
+      },
+      {
+        "height": 44,
+        "width": 44,
+        "x": 468.328125,
+        "y": 382.65625
+      },
+      {
+        "height": 44,
+        "width": 44,
+        "x": 630.328125,
+        "y": 382.65625
+      },
+      {
+        "height": 44,
+        "width": 44,
+        "x": 674.328125,
+        "y": 382.65625
+      }
+    ],
+    "controlsWidth": 310,
+    "explanationWidth": null,
+    "headingHeight": 44,
+    "inputHeight": 44,
+    "inputWidth": 100,
+    "scroll": 1280,
+    "sessionWidth": 365.3125,
+    "width": 1280
+  },
+  {
+    "size": "320x700",
+    "help": true,
+    "buttons": [
+      {
+        "height": 44,
+        "width": 44,
+        "x": 28,
+        "y": 319.375
+      },
+      {
+        "height": 44,
+        "width": 44,
+        "x": 72,
+        "y": 319.375
+      },
+      {
+        "height": 44,
+        "width": 44,
+        "x": 189,
+        "y": 319.375
+      },
+      {
+        "height": 44,
+        "width": 44,
+        "x": 233,
+        "y": 319.375
+      }
+    ],
+    "controlsWidth": 249,
+    "explanationWidth": 239,
+    "headingHeight": 44,
+    "inputHeight": 44,
+    "inputWidth": 63,
+    "scroll": 305,
+    "sessionWidth": 271,
+    "width": 305
+  },
+  {
+    "size": "390x844",
+    "help": true,
+    "buttons": [
+      {
+        "height": 44,
+        "width": 44,
+        "x": 44.5,
+        "y": 322.765625
+      },
+      {
+        "height": 44,
+        "width": 44,
+        "x": 88.5,
+        "y": 322.765625
+      },
+      {
+        "height": 44,
+        "width": 44,
+        "x": 242.5,
+        "y": 322.765625
+      },
+      {
+        "height": 44,
+        "width": 44,
+        "x": 286.5,
+        "y": 322.765625
+      }
+    ],
+    "controlsWidth": 310,
+    "explanationWidth": 309,
+    "headingHeight": 44,
+    "inputHeight": 44,
+    "inputWidth": 100,
+    "scroll": 375,
+    "sessionWidth": 341,
+    "width": 375
+  },
+  {
+    "size": "768x1024",
+    "help": true,
+    "buttons": [
+      {
+        "height": 44,
+        "width": 44,
+        "x": 282,
+        "y": 357.328125
+      },
+      {
+        "height": 44,
+        "width": 44,
+        "x": 326,
+        "y": 357.328125
+      },
+      {
+        "height": 44,
+        "width": 44,
+        "x": 488,
+        "y": 357.328125
+      },
+      {
+        "height": 44,
+        "width": 44,
+        "x": 532,
+        "y": 357.328125
+      }
+    ],
+    "controlsWidth": 310,
+    "explanationWidth": 404.796875,
+    "headingHeight": 44,
+    "inputHeight": 44,
+    "inputWidth": 100,
+    "scroll": 753,
+    "sessionWidth": 596.875,
+    "width": 753
+  },
+  {
+    "size": "820x1180",
+    "help": true,
+    "buttons": [
+      {
+        "height": 44,
+        "width": 44,
+        "x": 308,
+        "y": 357.328125
+      },
+      {
+        "height": 44,
+        "width": 44,
+        "x": 352,
+        "y": 357.328125
+      },
+      {
+        "height": 44,
+        "width": 44,
+        "x": 514,
+        "y": 357.328125
+      },
+      {
+        "height": 44,
+        "width": 44,
+        "x": 558,
+        "y": 357.328125
+      }
+    ],
+    "controlsWidth": 310,
+    "explanationWidth": 404.796875,
+    "headingHeight": 44,
+    "inputHeight": 44,
+    "inputWidth": 100,
+    "scroll": 805,
+    "sessionWidth": 645.53125,
+    "width": 805
+  },
+  {
+    "size": "1024x768",
+    "help": true,
+    "buttons": [
+      {
+        "height": 44,
+        "width": 44,
+        "x": 252.171875,
+        "y": 359.5
+      },
+      {
+        "height": 44,
+        "width": 44,
+        "x": 296.171875,
+        "y": 359.5
+      },
+      {
+        "height": 44,
+        "width": 44,
+        "x": 458.171875,
+        "y": 359.5
+      },
+      {
+        "height": 44,
+        "width": 44,
+        "x": 502.171875,
+        "y": 359.5
+      }
+    ],
+    "controlsWidth": 310,
+    "explanationWidth": 264.640625,
+    "headingHeight": 44,
+    "inputHeight": 44,
+    "inputWidth": 100,
+    "scroll": 1009,
+    "sessionWidth": 315.640625,
+    "width": 1009
+  },
+  {
+    "size": "1280x900",
+    "help": true,
+    "buttons": [
+      {
+        "height": 44,
+        "width": 44,
+        "x": 424.328125,
+        "y": 382.65625
+      },
+      {
+        "height": 44,
+        "width": 44,
+        "x": 468.328125,
+        "y": 382.65625
+      },
+      {
+        "height": 44,
+        "width": 44,
+        "x": 630.328125,
+        "y": 382.65625
+      },
+      {
+        "height": 44,
+        "width": 44,
+        "x": 674.328125,
+        "y": 382.65625
+      }
+    ],
+    "controlsWidth": 310,
+    "explanationWidth": 314.3125,
+    "headingHeight": 44,
+    "inputHeight": 44,
+    "inputWidth": 100,
+    "scroll": 1280,
+    "sessionWidth": 365.3125,
+    "width": 1280
+  },
+  {
+    "size": "320x700",
+    "help": false,
+    "details": true,
+    "meter": "12/8",
+    "division": 4,
+    "scroll": 305,
+    "width": 305
+  },
+  {
+    "size": "390x844",
+    "help": false,
+    "details": true,
+    "meter": "12/8",
+    "division": 4,
+    "scroll": 375,
+    "width": 375
+  },
+  {
+    "size": "768x1024",
+    "help": false,
+    "details": true,
+    "meter": "12/8",
+    "division": 4,
+    "scroll": 753,
+    "width": 753
+  },
+  {
+    "size": "820x1180",
+    "help": false,
+    "details": true,
+    "meter": "12/8",
+    "division": 4,
+    "scroll": 805,
+    "width": 805
+  },
+  {
+    "size": "1024x768",
+    "help": false,
+    "details": true,
+    "meter": "12/8",
+    "division": 4,
+    "scroll": 1009,
+    "width": 1009
+  },
+  {
+    "size": "1280x900",
+    "help": false,
+    "details": true,
+    "meter": "12/8",
+    "division": 4,
+    "scroll": 1265,
+    "width": 1265
+  },
+  {
+    "size": "320x700",
+    "help": true,
+    "details": true,
+    "meter": "12/8",
+    "division": 4,
+    "scroll": 305,
+    "width": 305
+  },
+  {
+    "size": "390x844",
+    "help": true,
+    "details": true,
+    "meter": "12/8",
+    "division": 4,
+    "scroll": 375,
+    "width": 375
+  },
+  {
+    "size": "768x1024",
+    "help": true,
+    "details": true,
+    "meter": "12/8",
+    "division": 4,
+    "scroll": 753,
+    "width": 753
+  },
+  {
+    "size": "820x1180",
+    "help": true,
+    "details": true,
+    "meter": "12/8",
+    "division": 4,
+    "scroll": 805,
+    "width": 805
+  },
+  {
+    "size": "1024x768",
+    "help": true,
+    "details": true,
+    "meter": "12/8",
+    "division": 4,
+    "scroll": 1009,
+    "width": 1009
+  },
+  {
+    "size": "1280x900",
+    "help": true,
+    "details": true,
+    "meter": "12/8",
+    "division": 4,
+    "scroll": 1265,
+    "width": 1265
+  }
+]

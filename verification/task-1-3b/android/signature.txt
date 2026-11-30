@@ -1,0 +1,17 @@
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): false
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: CN=Riff Workbench, OU=Application Signing, O=Riff Workbench
+Signer #1 certificate SHA-256 digest: 98b082f3f142467360d788b75d07d086e86e6e6383d3f4e9e8952dc71e416176
+Signer #1 certificate SHA-1 digest: a2b7badd924dc5f5730657b1509bd6661303fed3
+Signer #1 certificate MD5 digest: 620cd0145093b3df14c1a93acd68a0be
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 3072
+Signer #1 public key SHA-256 digest: dda25a513c620dcfff87e3952df94f5d824d733797219756449f9473180fe7e1
+Signer #1 public key SHA-1 digest: fdb690f974e83866fbefdbea6fc2c9edac7b9f6c
+Signer #1 public key MD5 digest: b140a516fd245b99ff634e88f2acefd2

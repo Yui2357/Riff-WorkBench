@@ -1,0 +1,76 @@
+Riff Workbench Task 1-3A / v0.3.0
+Node v24.22.1 / npm 11.9.0
+Clean extraction: /workspace/scratch/ff92c8e67ede/riff-tuner-verify-gb2vnztf/riff-workbench
+Production source/config/assets verified by SHA-256: 61 files
+
+COMMAND: npm ci
+EXIT: 0 / PASSED: None / FAILED: None / SECONDS: 3.106
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm.
+
+added 60 packages in 3s
+
+
+COMMAND: npm run typecheck
+EXIT: 0 / PASSED: None / FAILED: None / SECONDS: 6.425
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm.
+
+> riff-workbench@0.3.0 typecheck
+> tsc --noEmit
+
+
+
+COMMAND: npm test
+EXIT: 0 / PASSED: 299 / FAILED: 0 / SECONDS: 29.705
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm.
+
+> riff-workbench@0.3.0 test
+> vitest run
+
+
+ RUN  v4.1.12 /workspace/scratch/ff92c8e67ede/riff-tuner-verify-gb2vnztf/riff-workbench
+
+
+ Test Files  12 passed (12)
+      Tests  299 passed (299)
+   Start at  15:01:23
+   Duration  28.48s (transform 3.43s, setup 0ms, import 4.41s, tests 31.59s, environment 4ms)
+
+
+
+COMMAND: npm run build
+EXIT: 0 / PASSED: None / FAILED: None / SECONDS: 6.632
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm.
+
+> riff-workbench@0.3.0 build
+> tsc --noEmit && vite build
+
+vite v8.3.5 building client environment for production...
+transforming...
+✓ 54 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                         0.73 kB │ gzip:   0.49 kB
+dist/assets/pitch.worker-C3bsDiJ0.js    5.09 kB
+dist/assets/index-DNsQx7Vd.css         39.18 kB │ gzip:   8.39 kB
+dist/assets/index-lXFhGpT_.js         345.41 kB │ gzip: 107.32 kB
+
+✓ built in 314ms
+
+
+COMMAND: TUNER_EVALUATE=1 npm test -- tests/tunerEvaluation.test.ts
+EXIT: 0 / PASSED: 1 / FAILED: 0 / SECONDS: 26.345
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm.
+
+> riff-workbench@0.3.0 test
+> vitest run tests/tunerEvaluation.test.ts
+
+
+ RUN  v4.1.12 /workspace/scratch/ff92c8e67ede/riff-tuner-verify-gb2vnztf/riff-workbench
+
+
+ Test Files  1 passed (1)
+      Tests  1 passed (1)
+   Start at  15:01:59
+   Duration  25.60s (transform 120ms, setup 0ms, import 154ms, tests 25.22s, environment 0ms)
+
+

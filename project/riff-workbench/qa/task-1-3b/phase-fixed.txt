@@ -1,0 +1,31 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm.
+
+> riff-workbench@0.3.0 test
+> vitest run tests/strobeAnalysis.test.ts
+
+
+ RUN  v4.1.12 /workspace/scratch/ff92c8e67ede/task-1-3b/riff-workbench
+
+ ❯ tests/strobeAnalysis.test.ts (191 tests | 1 failed) 2025ms
+     × corrects harmonic order for [ 0.1, 0.4, 0.2 ] 18ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  tests/strobeAnalysis.test.ts > PCM phase driven strobe > corrects harmonic order for [ 0.1, 0.4, 0.2 ]
+AssertionError: expected -0.09733971536834797 to be close to +0, received difference is 0.09733971536834797, but expected 0.05
+ ❯ tests/strobeAnalysis.test.ts:39:54
+     37|     const last = run(target, hz, 48000, harmonics).at(-1)!
+     38|     expect(last.status).toBe('tracking')
+     39|     expect(centsBetween(target + last.deltaHz!, hz)).toBeCloseTo(0, 1)
+       |                                                      ^
+     40|     if (harmonics[0] < .01) expect(last.harmonic).toBe(2)
+     41|   })
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 190 passed (191)
+   Start at  16:51:20
+   Duration  2.37s (transform 78ms, setup 0ms, import 110ms, tests 2.02s, environment 0ms)
+

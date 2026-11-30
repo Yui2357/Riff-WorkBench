@@ -1,0 +1,13 @@
+
+> riff-workbench@0.3.1 test
+> vitest run
+
+
+ RUN  v4.1.12 C:/Users/gamit/Documents/Codex/2026-11-16/new-chat/work/checkpoint/riff-workbench-task-1-3b-WIP-checkpoint/project/riff-workbench
+
+
+ Test Files  17 passed (17)
+      Tests  531 passed (531)
+   Start at  06:59:29
+   Duration  40.41s (transform 516ms, setup 0ms, import 1.37s, tests 35.36s, environment 2ms)
+

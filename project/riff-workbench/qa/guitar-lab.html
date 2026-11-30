@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Riff Workbench — Guitar Lab</title>
+<style>
+  #guitar-lab{font:14px system-ui;background:#152b28;color:#edf7f1;padding:14px;display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+  #guitar-lab label{display:flex;align-items:center;gap:6px} #guitar-lab button,#guitar-lab select,#guitar-lab input{font:inherit;min-height:44px;max-width:100%}
+  #guitar-lab p{flex-basis:100%;margin:0} #lab-status{color:#b8e9cf} #guitar-lab a{color:#b8e9cf}
+</style></head><body>
+<aside id="guitar-lab" aria-label="開発専用 Guitar Lab">
+<strong>Guitar Lab · 開発専用</strong>
+<p>合成入力の試験です。実機精度の保証ではありません。設定はlab専用DBに隔離します。</p>
+<label>音<select id="lab-midi"><option value="36">C2</option><option value="40" selected>E2</option><option value="45">A2</option><option value="64">E4</option></select></label>
+<label>偏差 cent<input id="lab-cents" type="number" min="-50" max="50" value="8" step="1" style="width:80px"></label>
+<label>信号<select id="lab-profile"><option value="harmonic">倍音</option><option value="weak-fundamental">弱い基音</option><option value="decay">減衰</option><option value="hum50">50Hzハム</option><option value="hum60">60Hzハム</option><option value="hum-drift">59.6Hzハム</option><option value="hum-harmonic">60+120Hzハム</option><option value="hum-white">ハム＋広帯域ノイズ</option><option value="noise">広帯域ノイズのみ</option><option value="colored-only">有色ノイズのみ</option><option value="silence">無音</option></select></label>
+<button id="lab-apply">試験信号を準備・更新</button><button id="lab-download">JSONを保存</button><button id="lab-clear">記録を消去</button>
+<p id="lab-status" role="status">未準備。信号を準備し、アプリの「入力を開始」を押してください。音はスピーカーに出しません。</p>
+</aside><div id="root"></div><script type="module" src="/qa/guitar-lab.js"></script>
+</body></html>

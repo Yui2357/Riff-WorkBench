@@ -1,0 +1,617 @@
+{
+  "date": "2026-11-13",
+  "browser": "Chrome 156 on Linux",
+  "checks": [
+    {
+      "name": "Swing and custom accents",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Swing disabled for triplets",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Invalid ascending target blocks playback",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Count-in visible before training",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Precount and ramp locked during playback",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Silent training bar appears",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Ramp reaches target while continuing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Manual nudge from ramp uses current BPM (after commit)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Meter switches during playback",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Space in numeric input does not stop playback",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Space outside controls stops playback",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Eight rapid start-stop cycles return to stop",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Space outside controls starts playback",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Metronome width 320x700",
+      "pass": true,
+      "detail": "{\"scroll\":305,\"width\":305}"
+    },
+    {
+      "name": "Metronome width 390x844",
+      "pass": true,
+      "detail": "{\"scroll\":375,\"width\":375}"
+    },
+    {
+      "name": "Metronome width 768x1024",
+      "pass": true,
+      "detail": "{\"scroll\":753,\"width\":753}"
+    },
+    {
+      "name": "Metronome width 820x1180",
+      "pass": true,
+      "detail": "{\"scroll\":805,\"width\":805}"
+    },
+    {
+      "name": "Metronome width 1024x768",
+      "pass": true,
+      "detail": "{\"scroll\":1009,\"width\":1009}"
+    },
+    {
+      "name": "Metronome width 1280x900",
+      "pass": true,
+      "detail": "{\"scroll\":1265,\"width\":1265}"
+    },
+    {
+      "name": "Direct reload restores BPM and remains stopped (after load)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Nested route page title",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Tools ancestor active",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Restored swing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Restored count-in",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "TAP applies a bounded tempo after stable samples",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Desktop navigation ホーム",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Desktop navigation プラクティス",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Desktop navigation ソング",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Desktop navigation ラーニング",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Desktop navigation ツール",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Desktop navigation アナリティクス",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Desktop navigation バンド",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Theme saves and reloads",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Theme update preserves metronome settings",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Browser back and forward across home/tools/metronome",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "System theme selectable",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Tools metronome launch exists after route commit",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Mobile tools navigation selected",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Mobile play/stop works",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Mobile navigation ホーム",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Mobile navigation プラクティス",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Mobile navigation ソング",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Mobile navigation ツール",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Mobile secondary navigation ラーニング",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Mobile secondary navigation アナリティクス",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Mobile secondary navigation バンド",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Mobile disclosure Escape closes panel",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Mobile settings accessible",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ホーム width 320x700",
+      "pass": true,
+      "detail": "{\"scroll\":305,\"width\":305}"
+    },
+    {
+      "name": "ホーム width 390x844",
+      "pass": true,
+      "detail": "{\"scroll\":375,\"width\":375}"
+    },
+    {
+      "name": "ホーム width 768x1024",
+      "pass": true,
+      "detail": "{\"scroll\":753,\"width\":753}"
+    },
+    {
+      "name": "ホーム width 820x1180",
+      "pass": true,
+      "detail": "{\"scroll\":820,\"width\":820}"
+    },
+    {
+      "name": "ホーム width 1024x768",
+      "pass": true,
+      "detail": "{\"scroll\":1009,\"width\":1009}"
+    },
+    {
+      "name": "ホーム width 1280x900",
+      "pass": true,
+      "detail": "{\"scroll\":1265,\"width\":1265}"
+    },
+    {
+      "name": "プラクティス width 320x700",
+      "pass": true,
+      "detail": "{\"scroll\":305,\"width\":305}"
+    },
+    {
+      "name": "プラクティス width 390x844",
+      "pass": true,
+      "detail": "{\"scroll\":375,\"width\":375}"
+    },
+    {
+      "name": "プラクティス width 768x1024",
+      "pass": true,
+      "detail": "{\"scroll\":768,\"width\":768}"
+    },
+    {
+      "name": "プラクティス width 820x1180",
+      "pass": true,
+      "detail": "{\"scroll\":820,\"width\":820}"
+    },
+    {
+      "name": "プラクティス width 1024x768",
+      "pass": true,
+      "detail": "{\"scroll\":1009,\"width\":1009}"
+    },
+    {
+      "name": "プラクティス width 1280x900",
+      "pass": true,
+      "detail": "{\"scroll\":1280,\"width\":1280}"
+    },
+    {
+      "name": "設定 width 320x700",
+      "pass": true,
+      "detail": "{\"scroll\":305,\"width\":305}"
+    },
+    {
+      "name": "設定 width 390x844",
+      "pass": true,
+      "detail": "{\"scroll\":375,\"width\":375}"
+    },
+    {
+      "name": "設定 width 768x1024",
+      "pass": true,
+      "detail": "{\"scroll\":768,\"width\":768}"
+    },
+    {
+      "name": "設定 width 820x1180",
+      "pass": true,
+      "detail": "{\"scroll\":820,\"width\":820}"
+    },
+    {
+      "name": "設定 width 1024x768",
+      "pass": true,
+      "detail": "{\"scroll\":1024,\"width\":1024}"
+    },
+    {
+      "name": "設定 width 1280x900",
+      "pass": true,
+      "detail": "{\"scroll\":1280,\"width\":1280}"
+    },
+    {
+      "name": "12/8 four-way advanced layout 320x700",
+      "pass": true,
+      "detail": "{\"scroll\":305,\"width\":305}"
+    },
+    {
+      "name": "12/8 four-way advanced layout 390x844",
+      "pass": true,
+      "detail": "{\"scroll\":375,\"width\":375}"
+    },
+    {
+      "name": "12/8 four-way advanced layout 768x1024",
+      "pass": true,
+      "detail": "{\"scroll\":753,\"width\":753}"
+    },
+    {
+      "name": "12/8 four-way advanced layout 820x1180",
+      "pass": true,
+      "detail": "{\"scroll\":805,\"width\":805}"
+    },
+    {
+      "name": "12/8 four-way advanced layout 1024x768",
+      "pass": true,
+      "detail": "{\"scroll\":1009,\"width\":1009}"
+    },
+    {
+      "name": "12/8 four-way advanced layout 1280x900",
+      "pass": true,
+      "detail": "{\"scroll\":1265,\"width\":1265}"
+    },
+    {
+      "name": "Custom 1/4 meter works",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Reopened tab restores volume, count-in, ramp and silence without autoplay",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Leaving metronome stops audio and return stays stopped",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Final real Web Audio PCM and offline rendering",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "App console metronome",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "App console responsive",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "App console audio",
+      "pass": true,
+      "detail": "[]"
+    }
+  ],
+  "earlyHarnessReads": [
+    {
+      "name": "Manual nudge from ramp uses current BPM",
+      "pass": false,
+      "detail": "Read before React committed; rechecked after render below.",
+      "reason": "Asynchronous rendering/loading was not yet complete. Retested after waiting for the expected DOM state; see passing checks."
+    },
+    {
+      "name": "Direct reload restores BPM and remains stopped",
+      "pass": false,
+      "detail": "",
+      "reason": "Asynchronous rendering/loading was not yet complete. Retested after waiting for the expected DOM state; see passing checks."
+    },
+    {
+      "name": "Only metronome is implemented in tools",
+      "pass": false,
+      "detail": "",
+      "reason": "Asynchronous rendering/loading was not yet complete. Retested after waiting for the expected DOM state; see passing checks."
+    }
+  ],
+  "layoutResults": [
+    {
+      "size": "320x700",
+      "scroll": 305,
+      "width": 305
+    },
+    {
+      "size": "390x844",
+      "scroll": 375,
+      "width": 375
+    },
+    {
+      "size": "768x1024",
+      "scroll": 753,
+      "width": 753
+    },
+    {
+      "size": "820x1180",
+      "scroll": 805,
+      "width": 805
+    },
+    {
+      "size": "1024x768",
+      "scroll": 1009,
+      "width": 1009
+    },
+    {
+      "size": "1280x900",
+      "scroll": 1265,
+      "width": 1265
+    }
+  ],
+  "detailLayouts": [
+    {
+      "size": "320x700",
+      "scroll": 305,
+      "width": 305
+    },
+    {
+      "size": "390x844",
+      "scroll": 375,
+      "width": 375
+    },
+    {
+      "size": "768x1024",
+      "scroll": 753,
+      "width": 753
+    },
+    {
+      "size": "820x1180",
+      "scroll": 805,
+      "width": 805
+    },
+    {
+      "size": "1024x768",
+      "scroll": 1009,
+      "width": 1009
+    },
+    {
+      "size": "1280x900",
+      "scroll": 1265,
+      "width": 1265
+    }
+  ],
+  "regressionLayouts": [
+    {
+      "title": "ホーム",
+      "size": "320x700",
+      "scroll": 305,
+      "width": 305
+    },
+    {
+      "title": "ホーム",
+      "size": "390x844",
+      "scroll": 375,
+      "width": 375
+    },
+    {
+      "title": "ホーム",
+      "size": "768x1024",
+      "scroll": 753,
+      "width": 753
+    },
+    {
+      "title": "ホーム",
+      "size": "820x1180",
+      "scroll": 820,
+      "width": 820
+    },
+    {
+      "title": "ホーム",
+      "size": "1024x768",
+      "scroll": 1009,
+      "width": 1009
+    },
+    {
+      "title": "ホーム",
+      "size": "1280x900",
+      "scroll": 1265,
+      "width": 1265
+    },
+    {
+      "title": "プラクティス",
+      "size": "320x700",
+      "scroll": 305,
+      "width": 305
+    },
+    {
+      "title": "プラクティス",
+      "size": "390x844",
+      "scroll": 375,
+      "width": 375
+    },
+    {
+      "title": "プラクティス",
+      "size": "768x1024",
+      "scroll": 768,
+      "width": 768
+    },
+    {
+      "title": "プラクティス",
+      "size": "820x1180",
+      "scroll": 820,
+      "width": 820
+    },
+    {
+      "title": "プラクティス",
+      "size": "1024x768",
+      "scroll": 1009,
+      "width": 1009
+    },
+    {
+      "title": "プラクティス",
+      "size": "1280x900",
+      "scroll": 1280,
+      "width": 1280
+    },
+    {
+      "title": "設定",
+      "size": "320x700",
+      "scroll": 305,
+      "width": 305
+    },
+    {
+      "title": "設定",
+      "size": "390x844",
+      "scroll": 375,
+      "width": 375
+    },
+    {
+      "title": "設定",
+      "size": "768x1024",
+      "scroll": 768,
+      "width": 768
+    },
+    {
+      "title": "設定",
+      "size": "820x1180",
+      "scroll": 820,
+      "width": 820
+    },
+    {
+      "title": "設定",
+      "size": "1024x768",
+      "scroll": 1024,
+      "width": 1024
+    },
+    {
+      "title": "設定",
+      "size": "1280x900",
+      "scroll": 1280,
+      "width": 1280
+    }
+  ],
+  "logResults": [
+    {
+      "name": "metronome",
+      "app": [],
+      "extensionMessages": 8
+    },
+    {
+      "name": "responsive",
+      "app": [],
+      "extensionMessages": 72
+    },
+    {
+      "name": "audio",
+      "app": [],
+      "extensionMessages": 9
+    }
+  ],
+  "limitations": [
+    "Widths use same-origin iframes, not physical mobile devices.",
+    "This cloud browser leaves documents visible across tab creation, so native OS/tab hiding was not reproduced.",
+    "Speaker/microphone loopback and physical acoustic latency were not measured."
+  ]
+}

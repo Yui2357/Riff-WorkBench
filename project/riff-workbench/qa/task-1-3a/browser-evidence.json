@@ -1,0 +1,2112 @@
+[
+  {
+    "test": "standard E2 live pipeline",
+    "syntheticInput": true,
+    "requestCount": 1,
+    "constraints": [
+      {
+        "video": false,
+        "audio": {
+          "echoCancellation": {
+            "ideal": false
+          },
+          "noiseSuppression": {
+            "ideal": false
+          },
+          "autoGainControl": {
+            "ideal": false
+          },
+          "channelCount": {
+            "ideal": 1
+          }
+        }
+      }
+    ],
+    "activeTracks": 1,
+    "stoppedTracks": 0,
+    "firstConfirmedMs": 291.10000000009313,
+    "captureOutputPeak": 0,
+    "latestMeasurements": [
+      {
+        "rms": 0.23006859083919318,
+        "peak": 0.3537696301937103,
+        "clipped": false,
+        "frequency": 82.40770332980159,
+        "confidence": 0.9999977235238963,
+        "reason": "pitch",
+        "acquiredAt": 9.27827664399093,
+        "windowEnd": 9.324716553287981,
+        "processingMs": 3.5,
+        "receivedAtMs": 10514.800000000047
+      },
+      {
+        "rms": 0.22492717482745211,
+        "peak": 0.35376960039138794,
+        "clipped": false,
+        "frequency": 82.40744547537658,
+        "confidence": 0.9999977892219967,
+        "reason": "pitch",
+        "acquiredAt": 9.310272108843538,
+        "windowEnd": 9.35671201814059,
+        "processingMs": 2.800000000046566,
+        "receivedAtMs": 10543.399999999907
+      },
+      {
+        "rms": 0.2247133156980056,
+        "peak": 0.35376957058906555,
+        "clipped": false,
+        "frequency": 82.40658791643533,
+        "confidence": 0.999997589443988,
+        "reason": "pitch",
+        "acquiredAt": 9.342267573696146,
+        "windowEnd": 9.388707482993198,
+        "processingMs": 3.300000000046566,
+        "receivedAtMs": 10574.300000000047
+      },
+      {
+        "rms": 0.2291066178530729,
+        "peak": 0.35376986861228943,
+        "clipped": false,
+        "frequency": 82.407474631261,
+        "confidence": 0.9999977062033658,
+        "reason": "pitch",
+        "acquiredAt": 9.374263038548754,
+        "windowEnd": 9.420702947845806,
+        "processingMs": 3.0999999998603016,
+        "receivedAtMs": 10604.100000000093
+      },
+      {
+        "rms": 0.2241813795683692,
+        "peak": 0.3537699580192566,
+        "clipped": false,
+        "frequency": 82.40637926923694,
+        "confidence": 0.9999978002050693,
+        "reason": "pitch",
+        "acquiredAt": 9.40625850340136,
+        "windowEnd": 9.452698412698412,
+        "processingMs": 2.800000000046566,
+        "receivedAtMs": 10644.300000000047
+      },
+      {
+        "rms": 0.2274135586914145,
+        "peak": 0.3537699580192566,
+        "clipped": false,
+        "frequency": 82.4061636145646,
+        "confidence": 0.9999976586102935,
+        "reason": "pitch",
+        "acquiredAt": 9.438253968253969,
+        "windowEnd": 9.48469387755102,
+        "processingMs": 5.300000000046566,
+        "receivedAtMs": 10676
+      },
+      {
+        "rms": 0.22627889305894935,
+        "peak": 0.3537699580192566,
+        "clipped": false,
+        "frequency": 82.40740403605554,
+        "confidence": 0.9999976212918135,
+        "reason": "pitch",
+        "acquiredAt": 9.470249433106577,
+        "windowEnd": 9.516689342403629,
+        "processingMs": 4.899999999906868,
+        "receivedAtMs": 10705.899999999907
+      },
+      {
+        "rms": 0.22451277225236027,
+        "peak": 0.3537697494029999,
+        "clipped": false,
+        "frequency": 82.40596438718208,
+        "confidence": 0.9999978112400089,
+        "reason": "pitch",
+        "acquiredAt": 9.502244897959185,
+        "windowEnd": 9.548684807256237,
+        "processingMs": 4.600000000093132,
+        "receivedAtMs": 10792.300000000047
+      }
+    ],
+    "records": {
+      "app": null,
+      "metronome": null,
+      "help-mode": null,
+      "tuner": null
+    }
+  },
+  {
+    "test": "fine live positions",
+    "checks": [
+      {
+        "signal": "minus50",
+        "expected": -50,
+        "cents": -50.00097745122811,
+        "left": "left: 0%;",
+        "range": " ← −50 cent 範囲外",
+        "square": "-50.0",
+        "value": "-50.0 cent"
+      },
+      {
+        "signal": "minus20",
+        "expected": -20,
+        "cents": -19.99422289062629,
+        "left": "left: 30.0058%;",
+        "range": null,
+        "square": "-20.0",
+        "value": "-20.0 cent"
+      },
+      {
+        "signal": "a2",
+        "expected": 0,
+        "cents": 0.006143738225573203,
+        "left": "left: 50.0061%;",
+        "range": null,
+        "square": "0.0",
+        "value": "0.0 cent"
+      },
+      {
+        "signal": "plus20",
+        "expected": 20,
+        "cents": 19.998611876646397,
+        "left": "left: 69.9986%;",
+        "range": null,
+        "square": "+20.0",
+        "value": "+20.0 cent"
+      },
+      {
+        "signal": "plus50",
+        "expected": 50,
+        "cents": 50.00445114125787,
+        "left": "left: 100%;",
+        "range": " +50 → cent 範囲外",
+        "square": "+50.0",
+        "value": "+50.0 cent"
+      },
+      {
+        "signal": "plus80",
+        "expected": 80,
+        "cents": 79.99855891496415,
+        "left": "left: 100%;",
+        "range": " +50 → cent 範囲外",
+        "square": "+80.0",
+        "value": "+80.0 cent"
+      }
+    ]
+  },
+  {
+    "test": "precise A2 +20 live pipeline",
+    "syntheticInput": true,
+    "requestCount": 1,
+    "constraints": [
+      {
+        "video": false,
+        "audio": {
+          "echoCancellation": {
+            "ideal": false
+          },
+          "noiseSuppression": {
+            "ideal": false
+          },
+          "autoGainControl": {
+            "ideal": false
+          },
+          "channelCount": {
+            "ideal": 1
+          }
+        }
+      }
+    ],
+    "activeTracks": 1,
+    "stoppedTracks": 0,
+    "firstConfirmedMs": 291.10000000009313,
+    "captureOutputPeak": 0,
+    "latestMeasurements": [
+      {
+        "rms": 0.2831750329830228,
+        "peak": 0.3999999463558197,
+        "clipped": false,
+        "frequency": 111.27815616551078,
+        "confidence": 0.999988420679361,
+        "reason": "pitch",
+        "acquiredAt": 284.4837188208617,
+        "windowEnd": 284.5765986394558,
+        "processingMs": 11.099999999860302,
+        "receivedAtMs": 286112.5
+      },
+      {
+        "rms": 0.28371825846686377,
+        "peak": 0.3999999463558197,
+        "clipped": false,
+        "frequency": 111.27812793092491,
+        "confidence": 0.9999885156270784,
+        "reason": "pitch",
+        "acquiredAt": 284.5337188208617,
+        "windowEnd": 284.6265986394558,
+        "processingMs": 11,
+        "receivedAtMs": 286162
+      },
+      {
+        "rms": 0.28372679423702074,
+        "peak": 0.3999999463558197,
+        "clipped": false,
+        "frequency": 111.27811894075907,
+        "confidence": 0.9999885169539553,
+        "reason": "pitch",
+        "acquiredAt": 284.5837188208617,
+        "windowEnd": 284.6765986394558,
+        "processingMs": 11,
+        "receivedAtMs": 286212.69999999995
+      },
+      {
+        "rms": 0.2831954585569162,
+        "peak": 0.3999999463558197,
+        "clipped": false,
+        "frequency": 111.27811624370943,
+        "confidence": 0.9999884243905625,
+        "reason": "pitch",
+        "acquiredAt": 284.6337188208617,
+        "windowEnd": 284.7265986394558,
+        "processingMs": 15.900000000139698,
+        "receivedAtMs": 286266.8999999999
+      },
+      {
+        "rms": 0.2824472042986552,
+        "peak": 0.3999999463558197,
+        "clipped": false,
+        "frequency": 111.27811543459454,
+        "confidence": 0.9999882927534295,
+        "reason": "pitch",
+        "acquiredAt": 284.6837188208617,
+        "windowEnd": 284.7765986394558,
+        "processingMs": 11.699999999953434,
+        "receivedAtMs": 286313.5
+      },
+      {
+        "rms": 0.28193929861490435,
+        "peak": 0.3999999463558197,
+        "clipped": false,
+        "frequency": 111.2781444774756,
+        "confidence": 0.9999882028814743,
+        "reason": "pitch",
+        "acquiredAt": 284.73371882086167,
+        "windowEnd": 284.82659863945577,
+        "processingMs": 12.299999999813735,
+        "receivedAtMs": 286364.19999999995
+      },
+      {
+        "rms": 0.28198376897370325,
+        "peak": 0.3999999463558197,
+        "clipped": false,
+        "frequency": 111.27815319034143,
+        "confidence": 0.9999882107186124,
+        "reason": "pitch",
+        "acquiredAt": 284.7837188208617,
+        "windowEnd": 284.8765986394558,
+        "processingMs": 11.5,
+        "receivedAtMs": 286413.3999999999
+      },
+      {
+        "rms": 0.2825532529314198,
+        "peak": 0.3999999463558197,
+        "clipped": false,
+        "frequency": 111.27815580420123,
+        "confidence": 0.9999883115466353,
+        "reason": "pitch",
+        "acquiredAt": 284.8337188208617,
+        "windowEnd": 284.9265986394558,
+        "processingMs": 10,
+        "receivedAtMs": 286460.80000000005
+      }
+    ],
+    "records": {
+      "app": null,
+      "metronome": null,
+      "help-mode": null,
+      "tuner": {
+        "version": 1,
+        "settings": {
+          "targetMode": "preset",
+          "presetId": "standard-e",
+          "stringIndex": 1,
+          "view": "fine",
+          "analysisMode": "precise",
+          "customPresets": [],
+          "deviceId": ""
+        }
+      }
+    }
+  },
+  {
+    "test": "nine preset UI selections",
+    "checks": [
+      {
+        "id": "standard-e",
+        "strings": [
+          "6弦E2",
+          "5弦A2",
+          "4弦D3",
+          "3弦G3",
+          "2弦B3",
+          "1弦E4"
+        ]
+      },
+      {
+        "id": "half-step-down",
+        "strings": [
+          "6弦D♯2",
+          "5弦G♯2",
+          "4弦C♯3",
+          "3弦F♯3",
+          "2弦A♯3",
+          "1弦D♯4"
+        ]
+      },
+      {
+        "id": "d-standard",
+        "strings": [
+          "6弦D2",
+          "5弦G2",
+          "4弦C3",
+          "3弦F3",
+          "2弦A3",
+          "1弦D4"
+        ]
+      },
+      {
+        "id": "drop-d",
+        "strings": [
+          "6弦D2",
+          "5弦A2",
+          "4弦D3",
+          "3弦G3",
+          "2弦B3",
+          "1弦E4"
+        ]
+      },
+      {
+        "id": "drop-c-sharp",
+        "strings": [
+          "6弦C♯2",
+          "5弦G♯2",
+          "4弦C♯3",
+          "3弦F♯3",
+          "2弦A♯3",
+          "1弦D♯4"
+        ]
+      },
+      {
+        "id": "drop-c",
+        "strings": [
+          "6弦C2",
+          "5弦G2",
+          "4弦C3",
+          "3弦F3",
+          "2弦A3",
+          "1弦D4"
+        ]
+      },
+      {
+        "id": "dadgad",
+        "strings": [
+          "6弦D2",
+          "5弦A2",
+          "4弦D3",
+          "3弦G3",
+          "2弦A3",
+          "1弦D4"
+        ]
+      },
+      {
+        "id": "open-d",
+        "strings": [
+          "6弦D2",
+          "5弦A2",
+          "4弦D3",
+          "3弦F♯3",
+          "2弦A3",
+          "1弦D4"
+        ]
+      },
+      {
+        "id": "open-g",
+        "strings": [
+          "6弦D2",
+          "5弦G2",
+          "4弦D3",
+          "3弦G3",
+          "2弦B3",
+          "1弦D4"
+        ]
+      }
+    ]
+  },
+  {
+    "test": "reload restores settings without microphone auto-start",
+    "syntheticInput": true,
+    "collectedAt": "2026-11-13T05:24:03.696Z",
+    "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+    "analysisMode": "高精度",
+    "displayedCents": "",
+    "requestCount": 0,
+    "constraints": [],
+    "activeTracks": 0,
+    "stoppedTracks": 0,
+    "firstConfirmedMs": null,
+    "captureOutputPeak": 0,
+    "latestMeasurements": [],
+    "records": {
+      "app": null,
+      "metronome": null,
+      "help-mode": null,
+      "tuner": {
+        "version": 1,
+        "settings": {
+          "targetMode": "preset",
+          "presetId": "custom-2e819eda-b17d-450b-b493-93b2f09eecd8",
+          "stringIndex": 0,
+          "view": "needle",
+          "analysisMode": "precise",
+          "customPresets": [
+            {
+              "id": "custom-2e819eda-b17d-450b-b493-93b2f09eecd8",
+              "name": "低音リフ用 改",
+              "notes": [
+                37,
+                43,
+                48,
+                53,
+                57,
+                62
+              ]
+            }
+          ],
+          "deviceId": "qa-b"
+        }
+      }
+    }
+  },
+  {
+    "test": "custom CRUD deletion target frozen across preset change",
+    "syntheticInput": true,
+    "collectedAt": "2026-11-13T05:24:05.770Z",
+    "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+    "analysisMode": "高精度",
+    "displayedCents": "",
+    "requestCount": 0,
+    "constraints": [],
+    "activeTracks": 0,
+    "stoppedTracks": 0,
+    "firstConfirmedMs": null,
+    "captureOutputPeak": 0,
+    "latestMeasurements": [],
+    "records": {
+      "app": null,
+      "metronome": null,
+      "help-mode": null,
+      "tuner": {
+        "version": 1,
+        "settings": {
+          "targetMode": "preset",
+          "presetId": "standard-e",
+          "stringIndex": 0,
+          "view": "needle",
+          "analysisMode": "precise",
+          "customPresets": [],
+          "deviceId": "qa-b"
+        }
+      }
+    }
+  },
+  {
+    "test": "custom invalid name UI",
+    "message": "名前は1〜40文字、各弦の音程はC2〜E6で指定してください。"
+  },
+  {
+    "test": "out-of-range custom note UI",
+    "message": "名前は1〜40文字、各弦の音程はC2〜E6で指定してください。"
+  },
+  {
+    "test": "settings page mode/help/theme shared; browser back and forward",
+    "result": "passed",
+    "title": "チューナー | Riff Workbench"
+  },
+  {
+    "test": "precise restart end-to-end and light theme",
+    "syntheticInput": true,
+    "collectedAt": "2026-11-13T05:25:09.508Z",
+    "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+    "analysisMode": "高精度",
+    "displayedCents": "-0.00024150727950764475",
+    "requestCount": 1,
+    "constraints": [
+      {
+        "video": false,
+        "audio": {
+          "deviceId": {
+            "exact": "qa-b"
+          },
+          "echoCancellation": {
+            "ideal": false
+          },
+          "noiseSuppression": {
+            "ideal": false
+          },
+          "autoGainControl": {
+            "ideal": false
+          },
+          "channelCount": {
+            "ideal": 1
+          }
+        }
+      }
+    ],
+    "activeTracks": 1,
+    "stoppedTracks": 0,
+    "firstConfirmedMs": 309.79999999981374,
+    "captureOutputPeak": 0,
+    "latestMeasurements": [
+      {
+        "rms": 0.22463134432557053,
+        "peak": 0.3537699282169342,
+        "clipped": false,
+        "frequency": 82.4069356362438,
+        "confidence": 0.9999977003785933,
+        "reason": "pitch",
+        "acquiredAt": 17.145124716553287,
+        "windowEnd": 17.23800453514739,
+        "processingMs": 18.100000000093132,
+        "generation": 1,
+        "receivedAtMs": 92915.8999999999
+      },
+      {
+        "rms": 0.22522129211222602,
+        "peak": 0.35376977920532227,
+        "clipped": false,
+        "frequency": 82.40695395022551,
+        "confidence": 0.9999977128842336,
+        "reason": "pitch",
+        "acquiredAt": 17.19512471655329,
+        "windowEnd": 17.288004535147394,
+        "processingMs": 15.5,
+        "generation": 1,
+        "receivedAtMs": 92963.1000000001
+      },
+      {
+        "rms": 0.22708855611054668,
+        "peak": 0.35376983880996704,
+        "clipped": false,
+        "frequency": 82.40695944442083,
+        "confidence": 0.9999977591882239,
+        "reason": "pitch",
+        "acquiredAt": 17.245124716553292,
+        "windowEnd": 17.338004535147395,
+        "processingMs": 12.099999999627471,
+        "generation": 1,
+        "receivedAtMs": 93009.3999999999
+      },
+      {
+        "rms": 0.22727084931591368,
+        "peak": 0.35376986861228943,
+        "clipped": false,
+        "frequency": 82.40692287070847,
+        "confidence": 0.999997694131592,
+        "reason": "pitch",
+        "acquiredAt": 17.29512471655329,
+        "windowEnd": 17.38800453514739,
+        "processingMs": 12.900000000372529,
+        "generation": 1,
+        "receivedAtMs": 93060.29999999981
+      },
+      {
+        "rms": 0.22714869557190578,
+        "peak": 0.35376986861228943,
+        "clipped": false,
+        "frequency": 82.40684403888226,
+        "confidence": 0.9999976577209526,
+        "reason": "pitch",
+        "acquiredAt": 17.34512471655329,
+        "windowEnd": 17.438004535147392,
+        "processingMs": 13.299999999813735,
+        "generation": 1,
+        "receivedAtMs": 93110.8999999999
+      },
+      {
+        "rms": 0.22712749335516105,
+        "peak": 0.35376986861228943,
+        "clipped": false,
+        "frequency": 82.4068203893491,
+        "confidence": 0.9999976694485597,
+        "reason": "pitch",
+        "acquiredAt": 17.39512471655329,
+        "windowEnd": 17.488004535147393,
+        "processingMs": 14.200000000186265,
+        "generation": 1,
+        "receivedAtMs": 93161.6000000001
+      },
+      {
+        "rms": 0.22740823020101197,
+        "peak": 0.35376986861228943,
+        "clipped": false,
+        "frequency": 82.40681523195661,
+        "confidence": 0.9999977588720969,
+        "reason": "pitch",
+        "acquiredAt": 17.445124716553288,
+        "windowEnd": 17.53800453514739,
+        "processingMs": 10.600000000093132,
+        "generation": 1,
+        "receivedAtMs": 93208
+      },
+      {
+        "rms": 0.22565968643166706,
+        "peak": 0.3537697494029999,
+        "clipped": false,
+        "frequency": 82.40687773245108,
+        "confidence": 0.9999977235519873,
+        "reason": "pitch",
+        "acquiredAt": 17.495124716553292,
+        "windowEnd": 17.588004535147395,
+        "processingMs": 13.699999999720603,
+        "generation": 1,
+        "receivedAtMs": 93319.5
+      }
+    ],
+    "records": {
+      "app": {
+        "version": 1,
+        "theme": "light"
+      },
+      "metronome": null,
+      "help-mode": {
+        "version": 1,
+        "enabled": true
+      },
+      "tuner": {
+        "version": 1,
+        "settings": {
+          "targetMode": "preset",
+          "presetId": "standard-e",
+          "stringIndex": 0,
+          "view": "needle",
+          "analysisMode": "precise",
+          "customPresets": [],
+          "deviceId": "qa-b"
+        }
+      }
+    }
+  },
+  {
+    "test": "silence clears fine reading",
+    "text": "—\n— Hz\n— cent\n♭\n♯\n-50\n-20\n0\n+20\n+50\n\n目標 — Hz\n\n単音を鳴らしてください",
+    "squareCount": 0
+  },
+  {
+    "test": "low input warning with help off",
+    "text": "入力レベルが不足しています"
+  },
+  {
+    "test": "aperiodic noise unconfirmed",
+    "squareCount": 0
+  },
+  {
+    "test": "weak fundamental E4 octave rejection",
+    "reading": "E\n4\n329.63 Hz\n0.0 cent\n♭\n♯\n-50\n-20\n0\n+20\n+50\n0.0\n\n目標 329.63 Hz\n\n合っています"
+  },
+  {
+    "test": "clipping warning help off",
+    "message": "入力がクリッピングしています。機器側の入力ゲインを下げてください。"
+  },
+  {
+    "test": "track-ended disconnect",
+    "syntheticInput": true,
+    "collectedAt": "2026-11-13T05:25:40.133Z",
+    "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+    "analysisMode": "高精度",
+    "displayedCents": "",
+    "requestCount": 1,
+    "constraints": [
+      {
+        "video": false,
+        "audio": {
+          "deviceId": {
+            "exact": "qa-b"
+          },
+          "echoCancellation": {
+            "ideal": false
+          },
+          "noiseSuppression": {
+            "ideal": false
+          },
+          "autoGainControl": {
+            "ideal": false
+          },
+          "channelCount": {
+            "ideal": 1
+          }
+        }
+      }
+    ],
+    "activeTracks": 0,
+    "stoppedTracks": 1,
+    "firstConfirmedMs": 309.79999999981374,
+    "captureOutputPeak": 0,
+    "latestMeasurements": [
+      {
+        "rms": 0.2531373033624008,
+        "peak": 0.46165111660957336,
+        "clipped": false,
+        "frequency": 329.6275850380676,
+        "confidence": 0.9997572958775186,
+        "reason": "pitch",
+        "acquiredAt": 46.845124716553286,
+        "windowEnd": 46.93800453514739,
+        "processingMs": 12.900000000372529,
+        "generation": 1,
+        "receivedAtMs": 122890.29999999981
+      },
+      {
+        "rms": 0.2535959147689924,
+        "peak": 0.46165111660957336,
+        "clipped": false,
+        "frequency": 329.62758515698255,
+        "confidence": 0.9997571202817285,
+        "reason": "pitch",
+        "acquiredAt": 46.89512471655328,
+        "windowEnd": 46.98800453514739,
+        "processingMs": 42.8000000002794,
+        "generation": 1,
+        "receivedAtMs": 123005.29999999981
+      },
+      {
+        "rms": 0.25359639375632814,
+        "peak": 0.46165135502815247,
+        "clipped": false,
+        "frequency": 329.6275851926571,
+        "confidence": 0.9997568375928853,
+        "reason": "pitch",
+        "acquiredAt": 46.995124716553285,
+        "windowEnd": 47.08800453514739,
+        "processingMs": 14.800000000279397,
+        "generation": 1,
+        "receivedAtMs": 123043.8999999999
+      },
+      {
+        "rms": 0.48814500473936256,
+        "peak": 1.699999451637268,
+        "clipped": true,
+        "frequency": null,
+        "confidence": 0,
+        "reason": "uncertain",
+        "acquiredAt": 47.04512471655329,
+        "windowEnd": 47.138004535147395,
+        "processingMs": 1.7999999998137355,
+        "generation": 1,
+        "receivedAtMs": 123081.8999999999
+      },
+      {
+        "rms": 0.781009504389552,
+        "peak": 1.699999451637268,
+        "clipped": true,
+        "frequency": null,
+        "confidence": 0.9268228012513459,
+        "reason": "unstable",
+        "acquiredAt": 47.095124716553286,
+        "windowEnd": 47.18800453514739,
+        "processingMs": 6.600000000093132,
+        "generation": 1,
+        "receivedAtMs": 123137
+      },
+      {
+        "rms": 0.9907519896597072,
+        "peak": 1.699999451637268,
+        "clipped": true,
+        "frequency": null,
+        "confidence": 0.955601033634806,
+        "reason": "unstable",
+        "acquiredAt": 47.14512471655329,
+        "windowEnd": 47.2380045351474,
+        "processingMs": 20.699999999720603,
+        "generation": 1,
+        "receivedAtMs": 123197.8999999999
+      },
+      {
+        "rms": 1.1632979823732703,
+        "peak": 1.699999451637268,
+        "clipped": true,
+        "frequency": 110.01673293045711,
+        "confidence": 0.9719207204627577,
+        "reason": "pitch",
+        "acquiredAt": 47.19512471655329,
+        "windowEnd": 47.288004535147394,
+        "processingMs": 11.100000000093132,
+        "generation": 1,
+        "receivedAtMs": 123238.6000000001
+      },
+      {
+        "rms": 1.2027229611571364,
+        "peak": 1.699999451637268,
+        "clipped": true,
+        "frequency": 110.00553460824636,
+        "confidence": 0.9999989872177899,
+        "reason": "pitch",
+        "acquiredAt": 47.245124716553285,
+        "windowEnd": 47.33800453514739,
+        "processingMs": 12,
+        "generation": 1,
+        "receivedAtMs": 123289.8999999999
+      }
+    ],
+    "records": {
+      "app": {
+        "version": 1,
+        "theme": "light"
+      },
+      "metronome": null,
+      "help-mode": {
+        "version": 1,
+        "enabled": false
+      },
+      "tuner": {
+        "version": 1,
+        "settings": {
+          "targetMode": "chromatic",
+          "presetId": "standard-e",
+          "stringIndex": 0,
+          "view": "fine",
+          "analysisMode": "precise",
+          "customPresets": [],
+          "deviceId": ""
+        }
+      }
+    }
+  },
+  {
+    "test": "permission denial help off",
+    "text": "マイクを利用できません。ブラウザのマイク権限と安全な接続（HTTPS）を確認し、入力を開始し直してください。"
+  },
+  {
+    "test": "rapid start stop five cycles then restart",
+    "syntheticInput": true,
+    "collectedAt": "2026-11-13T05:25:49.732Z",
+    "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+    "analysisMode": "高精度",
+    "displayedCents": "0.0015903677845621386",
+    "requestCount": 8,
+    "constraints": [
+      {
+        "video": false,
+        "audio": {
+          "deviceId": {
+            "exact": "qa-b"
+          },
+          "echoCancellation": {
+            "ideal": false
+          },
+          "noiseSuppression": {
+            "ideal": false
+          },
+          "autoGainControl": {
+            "ideal": false
+          },
+          "channelCount": {
+            "ideal": 1
+          }
+        }
+      },
+      {
+        "video": false,
+        "audio": {
+          "echoCancellation": {
+            "ideal": false
+          },
+          "noiseSuppression": {
+            "ideal": false
+          },
+          "autoGainControl": {
+            "ideal": false
+          },
+          "channelCount": {
+            "ideal": 1
+          }
+        }
+      },
+      {
+        "video": false,
+        "audio": {
+          "echoCancellation": {
+            "ideal": false
+          },
+          "noiseSuppression": {
+            "ideal": false
+          },
+          "autoGainControl": {
+            "ideal": false
+          },
+          "channelCount": {
+            "ideal": 1
+          }
+        }
+      },
+      {
+        "video": false,
+        "audio": {
+          "echoCancellation": {
+            "ideal": false
+          },
+          "noiseSuppression": {
+            "ideal": false
+          },
+          "autoGainControl": {
+            "ideal": false
+          },
+          "channelCount": {
+            "ideal": 1
+          }
+        }
+      },
+      {
+        "video": false,
+        "audio": {
+          "echoCancellation": {
+            "ideal": false
+          },
+          "noiseSuppression": {
+            "ideal": false
+          },
+          "autoGainControl": {
+            "ideal": false
+          },
+          "channelCount": {
+            "ideal": 1
+          }
+        }
+      },
+      {
+        "video": false,
+        "audio": {
+          "echoCancellation": {
+            "ideal": false
+          },
+          "noiseSuppression": {
+            "ideal": false
+          },
+          "autoGainControl": {
+            "ideal": false
+          },
+          "channelCount": {
+            "ideal": 1
+          }
+        }
+      },
+      {
+        "video": false,
+        "audio": {
+          "echoCancellation": {
+            "ideal": false
+          },
+          "noiseSuppression": {
+            "ideal": false
+          },
+          "autoGainControl": {
+            "ideal": false
+          },
+          "channelCount": {
+            "ideal": 1
+          }
+        }
+      },
+      {
+        "video": false,
+        "audio": {
+          "echoCancellation": {
+            "ideal": false
+          },
+          "noiseSuppression": {
+            "ideal": false
+          },
+          "autoGainControl": {
+            "ideal": false
+          },
+          "channelCount": {
+            "ideal": 1
+          }
+        }
+      }
+    ],
+    "activeTracks": 1,
+    "stoppedTracks": 6,
+    "firstConfirmedMs": 354.60000000009313,
+    "captureOutputPeak": 0,
+    "latestMeasurements": [
+      {
+        "rms": 0.2832345687490231,
+        "peak": 0.39999979734420776,
+        "clipped": false,
+        "frequency": 109.99980958932382,
+        "confidence": 0.9999989907772424,
+        "reason": "pitch",
+        "acquiredAt": 0.4241496598639456,
+        "windowEnd": 0.5170294784580499,
+        "processingMs": 23.600000000093132,
+        "generation": 1,
+        "receivedAtMs": 132219.7999999998
+      },
+      {
+        "rms": 0.283234574590179,
+        "peak": 0.39999979734420776,
+        "clipped": false,
+        "frequency": 109.99995338902984,
+        "confidence": 0.9999989908136664,
+        "reason": "pitch",
+        "acquiredAt": 0.47414965986394564,
+        "windowEnd": 0.56702947845805,
+        "processingMs": 14.799999999813735,
+        "generation": 1,
+        "receivedAtMs": 132261
+      },
+      {
+        "rms": 0.23355657341186836,
+        "peak": 0.39999979734420776,
+        "clipped": false,
+        "frequency": null,
+        "confidence": 0.9628063510941485,
+        "reason": "unstable",
+        "acquiredAt": 0.1741496598639456,
+        "windowEnd": 0.2670294784580499,
+        "processingMs": 71.3000000002794,
+        "generation": 1,
+        "receivedAtMs": 133226.3999999999
+      },
+      {
+        "rms": 0.282760664375524,
+        "peak": 0.39999979734420776,
+        "clipped": false,
+        "frequency": 110.01561978263314,
+        "confidence": 0.9999989838283103,
+        "reason": "pitch",
+        "acquiredAt": 0.27414965986394557,
+        "windowEnd": 0.3670294784580499,
+        "processingMs": 16.600000000093132,
+        "generation": 1,
+        "receivedAtMs": 133270.69999999972
+      },
+      {
+        "rms": 0.28276065416334506,
+        "peak": 0.39999979734420776,
+        "clipped": false,
+        "frequency": 110.00466778184058,
+        "confidence": 0.9999989838440673,
+        "reason": "pitch",
+        "acquiredAt": 0.32414965986394556,
+        "windowEnd": 0.4170294784580499,
+        "processingMs": 15,
+        "generation": 1,
+        "receivedAtMs": 133318.2999999998
+      },
+      {
+        "rms": 0.28276064888761243,
+        "peak": 0.39999979734420776,
+        "clipped": false,
+        "frequency": 110.00138235087985,
+        "confidence": 0.9999989839158442,
+        "reason": "pitch",
+        "acquiredAt": 0.3741496598639456,
+        "windowEnd": 0.46702947845804993,
+        "processingMs": 14.099999999627471,
+        "generation": 1,
+        "receivedAtMs": 133367.8999999999
+      },
+      {
+        "rms": 0.2827606565743086,
+        "peak": 0.39999979734420776,
+        "clipped": false,
+        "frequency": 110.00039673319873,
+        "confidence": 0.9999989838829764,
+        "reason": "pitch",
+        "acquiredAt": 0.4241496598639456,
+        "windowEnd": 0.5170294784580499,
+        "processingMs": 12.300000000279397,
+        "generation": 1,
+        "receivedAtMs": 133415.7999999998
+      },
+      {
+        "rms": 0.2827606675328366,
+        "peak": 0.39999979734420776,
+        "clipped": false,
+        "frequency": 110.00010104961646,
+        "confidence": 0.9999989838321821,
+        "reason": "pitch",
+        "acquiredAt": 0.47414965986394564,
+        "windowEnd": 0.56702947845805,
+        "processingMs": 15.600000000093132,
+        "generation": 1,
+        "receivedAtMs": 133469.7999999998
+      }
+    ],
+    "records": {
+      "app": {
+        "version": 1,
+        "theme": "light"
+      },
+      "metronome": null,
+      "help-mode": {
+        "version": 1,
+        "enabled": false
+      },
+      "tuner": {
+        "version": 1,
+        "settings": {
+          "targetMode": "chromatic",
+          "presetId": "standard-e",
+          "stringIndex": 0,
+          "view": "fine",
+          "analysisMode": "precise",
+          "customPresets": [],
+          "deviceId": ""
+        }
+      }
+    }
+  },
+  {
+    "test": "route leave resource release",
+    "syntheticInput": true,
+    "collectedAt": "2026-11-13T05:25:50.932Z",
+    "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+    "analysisMode": null,
+    "displayedCents": null,
+    "requestCount": 8,
+    "constraints": [
+      {
+        "video": false,
+        "audio": {
+          "deviceId": {
+            "exact": "qa-b"
+          },
+          "echoCancellation": {
+            "ideal": false
+          },
+          "noiseSuppression": {
+            "ideal": false
+          },
+          "autoGainControl": {
+            "ideal": false
+          },
+          "channelCount": {
+            "ideal": 1
+          }
+        }
+      },
+      {
+        "video": false,
+        "audio": {
+          "echoCancellation": {
+            "ideal": false
+          },
+          "noiseSuppression": {
+            "ideal": false
+          },
+          "autoGainControl": {
+            "ideal": false
+          },
+          "channelCount": {
+            "ideal": 1
+          }
+        }
+      },
+      {
+        "video": false,
+        "audio": {
+          "echoCancellation": {
+            "ideal": false
+          },
+          "noiseSuppression": {
+            "ideal": false
+          },
+          "autoGainControl": {
+            "ideal": false
+          },
+          "channelCount": {
+            "ideal": 1
+          }
+        }
+      },
+      {
+        "video": false,
+        "audio": {
+          "echoCancellation": {
+            "ideal": false
+          },
+          "noiseSuppression": {
+            "ideal": false
+          },
+          "autoGainControl": {
+            "ideal": false
+          },
+          "channelCount": {
+            "ideal": 1
+          }
+        }
+      },
+      {
+        "video": false,
+        "audio": {
+          "echoCancellation": {
+            "ideal": false
+          },
+          "noiseSuppression": {
+            "ideal": false
+          },
+          "autoGainControl": {
+            "ideal": false
+          },
+          "channelCount": {
+            "ideal": 1
+          }
+        }
+      },
+      {
+        "video": false,
+        "audio": {
+          "echoCancellation": {
+            "ideal": false
+          },
+          "noiseSuppression": {
+            "ideal": false
+          },
+          "autoGainControl": {
+            "ideal": false
+          },
+          "channelCount": {
+            "ideal": 1
+          }
+        }
+      },
+      {
+        "video": false,
+        "audio": {
+          "echoCancellation": {
+            "ideal": false
+          },
+          "noiseSuppression": {
+            "ideal": false
+          },
+          "autoGainControl": {
+            "ideal": false
+          },
+          "channelCount": {
+            "ideal": 1
+          }
+        }
+      },
+      {
+        "video": false,
+        "audio": {
+          "echoCancellation": {
+            "ideal": false
+          },
+          "noiseSuppression": {
+            "ideal": false
+          },
+          "autoGainControl": {
+            "ideal": false
+          },
+          "channelCount": {
+            "ideal": 1
+          }
+        }
+      }
+    ],
+    "activeTracks": 0,
+    "stoppedTracks": 7,
+    "firstConfirmedMs": 354.60000000009313,
+    "captureOutputPeak": 0,
+    "latestMeasurements": [
+      {
+        "rms": 0.28276066240260955,
+        "peak": 0.39999979734420776,
+        "clipped": false,
+        "frequency": 109.99997459490258,
+        "confidence": 0.9999989839106712,
+        "reason": "pitch",
+        "acquiredAt": 0.7741496598639456,
+        "windowEnd": 0.8670294784580499,
+        "processingMs": 12.700000000186265,
+        "generation": 1,
+        "receivedAtMs": 133766.69999999972
+      },
+      {
+        "rms": 0.2827606709214563,
+        "peak": 0.39999979734420776,
+        "clipped": false,
+        "frequency": 109.99997436969376,
+        "confidence": 0.9999989838301745,
+        "reason": "pitch",
+        "acquiredAt": 0.8241496598639455,
+        "windowEnd": 0.9170294784580498,
+        "processingMs": 12.800000000279397,
+        "generation": 1,
+        "receivedAtMs": 133816.69999999972
+      },
+      {
+        "rms": 0.28276066688792084,
+        "peak": 0.39999979734420776,
+        "clipped": false,
+        "frequency": 109.99997435213906,
+        "confidence": 0.9999989838539689,
+        "reason": "pitch",
+        "acquiredAt": 0.8741496598639457,
+        "windowEnd": 0.96702947845805,
+        "processingMs": 14.300000000279397,
+        "generation": 1,
+        "receivedAtMs": 133871.19999999972
+      },
+      {
+        "rms": 0.2827606564638226,
+        "peak": 0.39999979734420776,
+        "clipped": false,
+        "frequency": 109.99997434687259,
+        "confidence": 0.999998983914604,
+        "reason": "pitch",
+        "acquiredAt": 0.9241496598639455,
+        "windowEnd": 1.0170294784580498,
+        "processingMs": 16,
+        "generation": 1,
+        "receivedAtMs": 133919.69999999972
+      },
+      {
+        "rms": 0.28276067318714615,
+        "peak": 0.39999979734420776,
+        "clipped": false,
+        "frequency": 109.99997432569798,
+        "confidence": 0.9999989838808405,
+        "reason": "pitch",
+        "acquiredAt": 0.9741496598639455,
+        "windowEnd": 1.0670294784580499,
+        "processingMs": 15.200000000186265,
+        "generation": 1,
+        "receivedAtMs": 133969.7999999998
+      },
+      {
+        "rms": 0.2827606748923962,
+        "peak": 0.39999979734420776,
+        "clipped": false,
+        "frequency": 109.99997431934563,
+        "confidence": 0.9999989838273444,
+        "reason": "pitch",
+        "acquiredAt": 1.0241496598639457,
+        "windowEnd": 1.11702947845805,
+        "processingMs": 13.399999999906868,
+        "generation": 1,
+        "receivedAtMs": 134020.19999999972
+      },
+      {
+        "rms": 0.282760667164307,
+        "peak": 0.3999997675418854,
+        "clipped": false,
+        "frequency": 109.99997431743991,
+        "confidence": 0.9999989838731551,
+        "reason": "pitch",
+        "acquiredAt": 1.0741496598639455,
+        "windowEnd": 1.1670294784580497,
+        "processingMs": 12.800000000279397,
+        "generation": 1,
+        "receivedAtMs": 134069.5
+      },
+      {
+        "rms": 0.2827606618596604,
+        "peak": 0.3999997675418854,
+        "clipped": false,
+        "frequency": 109.99997430957177,
+        "confidence": 0.9999989839209992,
+        "reason": "pitch",
+        "acquiredAt": 1.1241496598639458,
+        "windowEnd": 1.21702947845805,
+        "processingMs": 12.299999999813735,
+        "generation": 1,
+        "receivedAtMs": 134149.2999999998
+      }
+    ],
+    "records": {
+      "app": {
+        "version": 1,
+        "theme": "light"
+      },
+      "metronome": null,
+      "help-mode": {
+        "version": 1,
+        "enabled": false
+      },
+      "tuner": {
+        "version": 1,
+        "settings": {
+          "targetMode": "chromatic",
+          "presetId": "standard-e",
+          "stringIndex": 0,
+          "view": "fine",
+          "analysisMode": "precise",
+          "customPresets": [],
+          "deviceId": ""
+        }
+      }
+    }
+  },
+  {
+    "test": "system theme selected",
+    "theme": "system"
+  },
+  {
+    "test": "existing v0.2.2 theme/metronome/help bytewise records preserved during tuner changes",
+    "before": {
+      "app": {
+        "version": 1,
+        "theme": "light"
+      },
+      "metronome": {
+        "version": 1,
+        "settings": {
+          "bpm": 151,
+          "numerator": 4,
+          "denominator": 4,
+          "accents": [
+            "strong",
+            "normal",
+            "normal",
+            "normal"
+          ],
+          "division": 2,
+          "divisionLevels": [
+            1,
+            0.5,
+            0.5,
+            0.5
+          ],
+          "swing": 66.7,
+          "volume": 41,
+          "precount": 0,
+          "ramp": {
+            "enabled": false,
+            "start": 120,
+            "target": 160,
+            "step": 5,
+            "every": 4
+          },
+          "silence": {
+            "enabled": false,
+            "audible": 3,
+            "silent": 1
+          }
+        }
+      },
+      "help-mode": {
+        "version": 1,
+        "enabled": true
+      },
+      "tuner": null
+    },
+    "after": {
+      "app": {
+        "version": 1,
+        "theme": "light"
+      },
+      "metronome": {
+        "version": 1,
+        "settings": {
+          "bpm": 151,
+          "numerator": 4,
+          "denominator": 4,
+          "accents": [
+            "strong",
+            "normal",
+            "normal",
+            "normal"
+          ],
+          "division": 2,
+          "divisionLevels": [
+            1,
+            0.5,
+            0.5,
+            0.5
+          ],
+          "swing": 66.7,
+          "volume": 41,
+          "precount": 0,
+          "ramp": {
+            "enabled": false,
+            "start": 120,
+            "target": 160,
+            "step": 5,
+            "every": 4
+          },
+          "silence": {
+            "enabled": false,
+            "audible": 3,
+            "silent": 1
+          }
+        }
+      },
+      "help-mode": {
+        "version": 1,
+        "enabled": true
+      },
+      "tuner": {
+        "version": 1,
+        "settings": {
+          "targetMode": "preset",
+          "presetId": "drop-d",
+          "stringIndex": 5,
+          "view": "fine",
+          "analysisMode": "precise",
+          "customPresets": [],
+          "deviceId": "qa-a"
+        }
+      }
+    },
+    "requestCount": 0
+  },
+  {
+    "test": "all tuner preferences restored; no autoplay",
+    "syntheticInput": true,
+    "collectedAt": "2026-11-13T05:26:31.540Z",
+    "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+    "analysisMode": "高精度",
+    "displayedCents": "",
+    "requestCount": 0,
+    "constraints": [],
+    "activeTracks": 0,
+    "stoppedTracks": 0,
+    "firstConfirmedMs": null,
+    "captureOutputPeak": 0,
+    "latestMeasurements": [],
+    "records": {
+      "app": {
+        "version": 1,
+        "theme": "light"
+      },
+      "metronome": {
+        "version": 1,
+        "settings": {
+          "bpm": 151,
+          "numerator": 4,
+          "denominator": 4,
+          "accents": [
+            "strong",
+            "normal",
+            "normal",
+            "normal"
+          ],
+          "division": 2,
+          "divisionLevels": [
+            1,
+            0.5,
+            0.5,
+            0.5
+          ],
+          "swing": 66.7,
+          "volume": 41,
+          "precount": 0,
+          "ramp": {
+            "enabled": false,
+            "start": 120,
+            "target": 160,
+            "step": 5,
+            "every": 4
+          },
+          "silence": {
+            "enabled": false,
+            "audible": 3,
+            "silent": 1
+          }
+        }
+      },
+      "help-mode": {
+        "version": 1,
+        "enabled": true
+      },
+      "tuner": {
+        "version": 1,
+        "settings": {
+          "targetMode": "preset",
+          "presetId": "drop-d",
+          "stringIndex": 5,
+          "view": "fine",
+          "analysisMode": "precise",
+          "customPresets": [],
+          "deviceId": "qa-a"
+        }
+      }
+    }
+  },
+  {
+    "test": "invalid future tuner record retained, error visible with help off",
+    "syntheticInput": true,
+    "collectedAt": "2026-11-13T05:26:50.474Z",
+    "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+    "analysisMode": "標準",
+    "displayedCents": "",
+    "requestCount": 0,
+    "constraints": [],
+    "activeTracks": 0,
+    "stoppedTracks": 0,
+    "firstConfirmedMs": null,
+    "captureOutputPeak": 0,
+    "latestMeasurements": [],
+    "records": {
+      "app": {
+        "version": 1,
+        "theme": "light"
+      },
+      "metronome": {
+        "version": 1,
+        "settings": {
+          "bpm": 151,
+          "numerator": 4,
+          "denominator": 4,
+          "accents": [
+            "strong",
+            "normal",
+            "normal",
+            "normal"
+          ],
+          "division": 2,
+          "divisionLevels": [
+            1,
+            0.5,
+            0.5,
+            0.5
+          ],
+          "swing": 66.7,
+          "volume": 41,
+          "precount": 0,
+          "ramp": {
+            "enabled": false,
+            "start": 120,
+            "target": 160,
+            "step": 5,
+            "every": 4
+          },
+          "silence": {
+            "enabled": false,
+            "audible": 3,
+            "silent": 1
+          }
+        }
+      },
+      "help-mode": {
+        "version": 1,
+        "enabled": false
+      },
+      "tuner": {
+        "version": 99,
+        "settings": {
+          "targetMode": "chromatic",
+          "presetId": "standard-e",
+          "stringIndex": 0,
+          "view": "needle",
+          "analysisMode": "standard",
+          "customPresets": [],
+          "deviceId": ""
+        }
+      }
+    },
+    "error": "保存したチューナー設定を読み込めませんでした。元のデータを保持し、このタブの設定を使用します。\n\n現在のチューナー設定で保存し直す"
+  },
+  {
+    "test": "explicit tuner record recovery affects tuner only",
+    "syntheticInput": true,
+    "collectedAt": "2026-11-13T05:26:51.652Z",
+    "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+    "analysisMode": "標準",
+    "displayedCents": "",
+    "requestCount": 0,
+    "constraints": [],
+    "activeTracks": 0,
+    "stoppedTracks": 0,
+    "firstConfirmedMs": null,
+    "captureOutputPeak": 0,
+    "latestMeasurements": [],
+    "records": {
+      "app": {
+        "version": 1,
+        "theme": "light"
+      },
+      "metronome": {
+        "version": 1,
+        "settings": {
+          "bpm": 151,
+          "numerator": 4,
+          "denominator": 4,
+          "accents": [
+            "strong",
+            "normal",
+            "normal",
+            "normal"
+          ],
+          "division": 2,
+          "divisionLevels": [
+            1,
+            0.5,
+            0.5,
+            0.5
+          ],
+          "swing": 66.7,
+          "volume": 41,
+          "precount": 0,
+          "ramp": {
+            "enabled": false,
+            "start": 120,
+            "target": 160,
+            "step": 5,
+            "every": 4
+          },
+          "silence": {
+            "enabled": false,
+            "audible": 3,
+            "silent": 1
+          }
+        }
+      },
+      "help-mode": {
+        "version": 1,
+        "enabled": false
+      },
+      "tuner": {
+        "version": 1,
+        "settings": {
+          "targetMode": "chromatic",
+          "presetId": "standard-e",
+          "stringIndex": 0,
+          "view": "fine",
+          "analysisMode": "standard",
+          "customPresets": [],
+          "deviceId": ""
+        }
+      }
+    }
+  },
+  {
+    "test": "seven existing routes regression",
+    "checks": [
+      {
+        "path": "/",
+        "title": "ホーム | Riff Workbench",
+        "pending": 1
+      },
+      {
+        "path": "/practice",
+        "title": "プラクティス | Riff Workbench",
+        "pending": 3
+      },
+      {
+        "path": "/songs",
+        "title": "ソング | Riff Workbench",
+        "pending": 3
+      },
+      {
+        "path": "/learning",
+        "title": "ラーニング | Riff Workbench",
+        "pending": 3
+      },
+      {
+        "path": "/analytics",
+        "title": "アナリティクス | Riff Workbench",
+        "pending": 3
+      },
+      {
+        "path": "/band",
+        "title": "バンド | Riff Workbench",
+        "pending": 3
+      },
+      {
+        "path": "/tools",
+        "title": "ツール | Riff Workbench",
+        "pending": 1
+      }
+    ]
+  },
+  {
+    "test": "metronome running BPM/meter/division/swing/volume changes",
+    "bpm": "185",
+    "beats": 7,
+    "swingDisabled": false
+  },
+  {
+    "test": "metronome precount",
+    "text": "1小節のカウントインから開始"
+  },
+  {
+    "test": "metronome target ramp reached and silence",
+    "bpm": "300",
+    "bar": "第8小節 · 無音区間"
+  },
+  {
+    "test": "metronome returns from silent bar",
+    "bpm": "300",
+    "bar": "第11小節 · 発音区間"
+  },
+  {
+    "test": "metronome tap UI acquisition",
+    "messages": [
+      "1回 · 間隔をそろえて続けてください",
+      "2回 · 間隔をそろえて続けてください",
+      "3回 · 間隔をそろえて続けてください",
+      "4回 · 間隔をそろえて続けてください",
+      "5回 · 114 BPMを適用"
+    ]
+  },
+  {
+    "test": "metronome Space play stop outside fields",
+    "result": "passed"
+  },
+  {
+    "test": "background tab visibility behavior",
+    "state": "入力中\n標準",
+    "message": []
+  },
+  {
+    "test": "real Web Audio metronome regression",
+    "pass": true,
+    "livePeak": 0.19789569079875946,
+    "stoppedPeak": 0,
+    "offlineCases": 3
+  },
+  {
+    "test": "responsive needle layouts",
+    "checks": [
+      {
+        "size": "320x700",
+        "main": "チューナー",
+        "nav": "ツール",
+        "scrollWidth": 305,
+        "viewHeight": 700,
+        "width": 305
+      },
+      {
+        "size": "390x844",
+        "main": "チューナー",
+        "nav": "ツール",
+        "scrollWidth": 375,
+        "viewHeight": 844,
+        "width": 375
+      },
+      {
+        "size": "768x1024",
+        "main": "チューナー",
+        "nav": "ツール",
+        "scrollWidth": 753,
+        "viewHeight": 1024,
+        "width": 753
+      },
+      {
+        "size": "820x1180",
+        "main": "チューナー",
+        "nav": "ツール",
+        "scrollWidth": 805,
+        "viewHeight": 1180,
+        "width": 805
+      },
+      {
+        "size": "1024x768",
+        "main": "チューナー",
+        "nav": "ツール",
+        "scrollWidth": 1009,
+        "viewHeight": 768,
+        "width": 1009
+      },
+      {
+        "size": "1280x900",
+        "main": "チューナー",
+        "nav": "ツール",
+        "scrollWidth": 1265,
+        "viewHeight": 900,
+        "width": 1265
+      }
+    ]
+  },
+  {
+    "test": "native getUserMedia in cloud environment",
+    "result": "no audio input device available",
+    "message": "選択した入力が見つかりません。既定の入力へ戻しました。接続を確認して入力を開始してください。"
+  },
+  {
+    "test": "fixed primary hover contrast and native no-device message after reload",
+    "styles": {
+      "background": "rgb(134, 231, 193)",
+      "color": "rgb(17, 21, 29)"
+    },
+    "message": "利用できる音声入力が見つかりません。機器の接続とOS・ブラウザの入力設定を確認してください。"
+  },
+  {
+    "test": "mobile 320 before compact control fix",
+    "metrics": {
+      "modes": [
+        {
+          "bottom": 409.484375,
+          "height": 44,
+          "left": 82.5,
+          "right": 222.5,
+          "top": 365.484375,
+          "width": 140,
+          "x": 82.5,
+          "y": 365.484375
+        },
+        {
+          "bottom": 453.484375,
+          "height": 44,
+          "left": 82,
+          "right": 222,
+          "top": 409.484375,
+          "width": 140,
+          "x": 82,
+          "y": 409.484375
+        }
+      ],
+      "strings": [
+        {
+          "bottom": 609.3125,
+          "height": 58,
+          "left": 16,
+          "right": 58.15625,
+          "top": 551.3125,
+          "width": 42.15625,
+          "x": 16,
+          "y": 551.3125
+        },
+        {
+          "bottom": 609.3125,
+          "height": 58,
+          "left": 62.15625,
+          "right": 104.328125,
+          "top": 551.3125,
+          "width": 42.171875,
+          "x": 62.15625,
+          "y": 551.3125
+        },
+        {
+          "bottom": 609.3125,
+          "height": 58,
+          "left": 108.328125,
+          "right": 150.5,
+          "top": 551.3125,
+          "width": 42.171875,
+          "x": 108.328125,
+          "y": 551.3125
+        },
+        {
+          "bottom": 609.3125,
+          "height": 58,
+          "left": 154.5,
+          "right": 196.65625,
+          "top": 551.3125,
+          "width": 42.15625,
+          "x": 154.5,
+          "y": 551.3125
+        },
+        {
+          "bottom": 609.3125,
+          "height": 58,
+          "left": 200.65625,
+          "right": 242.828125,
+          "top": 551.3125,
+          "width": 42.171875,
+          "x": 200.65625,
+          "y": 551.3125
+        },
+        {
+          "bottom": 609.3125,
+          "height": 58,
+          "left": 246.828125,
+          "right": 289,
+          "top": 551.3125,
+          "width": 42.171875,
+          "x": 246.828125,
+          "y": 551.3125
+        }
+      ]
+    }
+  },
+  {
+    "test": "mobile 320 after compact control fix",
+    "metrics": {
+      "modes": [
+        {
+          "bottom": 409.484375,
+          "height": 44,
+          "left": 16,
+          "right": 153,
+          "top": 365.484375,
+          "width": 137,
+          "x": 16,
+          "y": 365.484375
+        },
+        {
+          "bottom": 409.484375,
+          "height": 44,
+          "left": 152,
+          "right": 289,
+          "top": 365.484375,
+          "width": 137,
+          "x": 152,
+          "y": 365.484375
+        }
+      ],
+      "strings": [
+        {
+          "bottom": 565.3125,
+          "height": 58,
+          "left": 16,
+          "right": 104.328125,
+          "top": 507.3125,
+          "width": 88.328125,
+          "x": 16,
+          "y": 507.3125
+        },
+        {
+          "bottom": 565.3125,
+          "height": 58,
+          "left": 108.328125,
+          "right": 196.65625,
+          "top": 507.3125,
+          "width": 88.328125,
+          "x": 108.328125,
+          "y": 507.3125
+        },
+        {
+          "bottom": 565.3125,
+          "height": 58,
+          "left": 200.65625,
+          "right": 289,
+          "top": 507.3125,
+          "width": 88.34375,
+          "x": 200.65625,
+          "y": 507.3125
+        },
+        {
+          "bottom": 627.3125,
+          "height": 58,
+          "left": 16,
+          "right": 104.328125,
+          "top": 569.3125,
+          "width": 88.328125,
+          "x": 16,
+          "y": 569.3125
+        },
+        {
+          "bottom": 627.3125,
+          "height": 58,
+          "left": 108.328125,
+          "right": 196.65625,
+          "top": 569.3125,
+          "width": 88.328125,
+          "x": 108.328125,
+          "y": 569.3125
+        },
+        {
+          "bottom": 627.3125,
+          "height": 58,
+          "left": 200.65625,
+          "right": 289,
+          "top": 569.3125,
+          "width": 88.34375,
+          "x": 200.65625,
+          "y": 569.3125
+        }
+      ]
+    }
+  }
+]

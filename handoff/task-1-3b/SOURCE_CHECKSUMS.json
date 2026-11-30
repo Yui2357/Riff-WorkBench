@@ -1,0 +1,925 @@
+{
+  "note": "Work tree byte snapshot; not a release or audit approval",
+  "files": [
+    {
+      "path": "project/riff-workbench/.gitignore",
+      "bytes": 34,
+      "sha256": "61022f949eb49fe0ee5b774835be844845b3d71d9001f676d9ac82bd433e49a7"
+    },
+    {
+      "path": "project/riff-workbench/.nvmrc",
+      "bytes": 3,
+      "sha256": "68ca3fba3b7e864770cb61aeb306d4bd4354b68ab4dd38450860c5d823e42a53"
+    },
+    {
+      "path": "project/riff-workbench/COMMAND_RESULTS_TASK_1-3A.txt",
+      "bytes": 2333,
+      "sha256": "c0d47b5585d4e7b80e8a11531fd7d6aaa73af6462518486b08dd6669558f78e7"
+    },
+    {
+      "path": "project/riff-workbench/README.md",
+      "bytes": 9663,
+      "sha256": "94d81f0a9b85a05096eeff1fcdc375892deb18446aa726a833d29e93f258018b"
+    },
+    {
+      "path": "project/riff-workbench/REVIEW_TASK_1-1.md",
+      "bytes": 11526,
+      "sha256": "ac4cda009238c6f3c8e988075e9d41bf60ddc7ac859933541bd546c31fda2dd6"
+    },
+    {
+      "path": "project/riff-workbench/REVIEW_TASK_1-2.md",
+      "bytes": 25193,
+      "sha256": "3cc268276a4161c6cc549e9b336a3f6f0b9f8feaff6191dcba1862c25f740a5b"
+    },
+    {
+      "path": "project/riff-workbench/REVIEW_TASK_1-2_FINAL.md",
+      "bytes": 20491,
+      "sha256": "335ad29cb9e107bb01787812094a862ca9a960081ac61411cf885d9f3b72317b"
+    },
+    {
+      "path": "project/riff-workbench/REVIEW_TASK_1-3A.md",
+      "bytes": 33268,
+      "sha256": "f1637103ac182f2f04c4003abab0fe4dabfa90dfae9b948a045e33fcc8945a28"
+    },
+    {
+      "path": "project/riff-workbench/UI_REVIEW_TASK_1-2.md",
+      "bytes": 6196,
+      "sha256": "5b547cbe5bef3c7f00c83db1b11efbd0ce00be37caa1e2b6bfdbcbb540e85663"
+    },
+    {
+      "path": "project/riff-workbench/index.html",
+      "bytes": 637,
+      "sha256": "336d2dbcbebd7456873bc2f61fa278306b7c88c73ee010a7e2f9e83664e64edd"
+    },
+    {
+      "path": "project/riff-workbench/package-lock.json",
+      "bytes": 45341,
+      "sha256": "35a32285259faa88e3bf533c0194a8e70dfd302d36706b64956aa2b5c53d8b95"
+    },
+    {
+      "path": "project/riff-workbench/package.json",
+      "bytes": 679,
+      "sha256": "e3926def74e9be0a3fbcffbebf65c6c2ac9bd3dfe1dc5baacbe08bdebe4908cd"
+    },
+    {
+      "path": "project/riff-workbench/public/audio/tuner-capture.js",
+      "bytes": 1962,
+      "sha256": "89db15318563a1a5d3e368f71eee1439949b4020efa440deb374f762986c482e"
+    },
+    {
+      "path": "project/riff-workbench/public/mark.svg",
+      "bytes": 262,
+      "sha256": "dd0c6cb74192ddf788be654938ac4c92333692bb3524f47696a4f730dec7f374"
+    },
+    {
+      "path": "project/riff-workbench/qa/audio-output.json",
+      "bytes": 2500,
+      "sha256": "662b840e3f15d1aa3905a3f91f2da40d87d4aacbbebe78228bffa79bf37510f7"
+    },
+    {
+      "path": "project/riff-workbench/qa/audio.html",
+      "bytes": 722,
+      "sha256": "f36ff473fe592e925003a300bbb855563034e6a3a9d186642e308a2fca4170fb"
+    },
+    {
+      "path": "project/riff-workbench/qa/audio.ts",
+      "bytes": 4612,
+      "sha256": "410fd3bebe9b3e6aa4266e091ef416781376fb5efdc5cf44e19de2718cb0e306"
+    },
+    {
+      "path": "project/riff-workbench/qa/browser-verification.json",
+      "bytes": 13470,
+      "sha256": "29b14cad6203448b56cdd706b40aa7764da1c0cbdf8511e71d4e5e6528dd55c2"
+    },
+    {
+      "path": "project/riff-workbench/qa/check-commands.txt",
+      "bytes": 1436,
+      "sha256": "4b74e1cfd58f4e15f044373a4a494470c0b910935c9559b926a524ef0490d42b"
+    },
+    {
+      "path": "project/riff-workbench/qa/check-summary.json",
+      "bytes": 787,
+      "sha256": "123c69baa59bc55e7c8cfb1964c4b5df595daf12614d1fae2d85543ff85c5746"
+    },
+    {
+      "path": "project/riff-workbench/qa/final/after-settings-metrics.json",
+      "bytes": 200,
+      "sha256": "2ee9e5acdd13fe281a38a207a7974038c01ab39c64f47c37b9483e321f261829"
+    },
+    {
+      "path": "project/riff-workbench/qa/final/audio-output.json",
+      "bytes": 2541,
+      "sha256": "a1e5e49d795a049879fd5af8d7576cce347b6049c0dec983f547a389cc4ed18b"
+    },
+    {
+      "path": "project/riff-workbench/qa/final/baseline-commands.txt",
+      "bytes": 786,
+      "sha256": "d18d6e1ec816d3ecdf1f6f8b5db8b3934b8b2d86cdf830b9bbe50035937f1c15"
+    },
+    {
+      "path": "project/riff-workbench/qa/final/baseline-results.json",
+      "bytes": 241,
+      "sha256": "bd73e80c3dc5e5de70b8be9f6685e908f2fe454527427c6890fb7a60b1168142"
+    },
+    {
+      "path": "project/riff-workbench/qa/final/baseline-tests-build.json",
+      "bytes": 118,
+      "sha256": "21d6c087c1e819b44e3e5d6861408642fa4f4fe015383e15d64ca955bbe9c884"
+    },
+    {
+      "path": "project/riff-workbench/qa/final/baseline-tests-build.txt",
+      "bytes": 1691,
+      "sha256": "92926f75d9dbb79245bb8d32c577e0833c3a54d6c62faed94faa5a4f26794745"
+    },
+    {
+      "path": "project/riff-workbench/qa/final/before-metrics.json",
+      "bytes": 1048,
+      "sha256": "d223521a838c4c0fa1749b71caad0ca10de4f0e0399582bd47316e314f4daad9"
+    },
+    {
+      "path": "project/riff-workbench/qa/final/browser-verification.json",
+      "bytes": 31180,
+      "sha256": "7cac74c2ef887ebd7596bb96438e685d63fae6d6fb9409bb11b8f7f7b1f6edd5"
+    },
+    {
+      "path": "project/riff-workbench/qa/final/command-results.json",
+      "bytes": 815,
+      "sha256": "5675d18c83ba8d9cd0f4293ef7a228a9bd1fc5710e4970a316256422aa11c9b2"
+    },
+    {
+      "path": "project/riff-workbench/qa/final/commands.txt",
+      "bytes": 1435,
+      "sha256": "ac411bf6c2783dcc8e4d242271bc96245b795f4b80d1b7f88b11ccd5c61da8af"
+    },
+    {
+      "path": "project/riff-workbench/qa/final/layouts.json",
+      "bytes": 9950,
+      "sha256": "63f9b383d174b604e40445c27f02657fc082016578694c0d2b8e3fc11c543b17"
+    },
+    {
+      "path": "project/riff-workbench/qa/final/settings-layouts.json",
+      "bytes": 1056,
+      "sha256": "7410f0c3cf09a94e70672fbf5f5b6f6c7f8e0807be8e54155fda60385be6d3bd"
+    },
+    {
+      "path": "project/riff-workbench/qa/final/source-manifest.json",
+      "bytes": 4320,
+      "sha256": "ee18f476d1d74240f7dbddd7bff264b151e4fd828fe1a2d320e9d510797ea487"
+    },
+    {
+      "path": "project/riff-workbench/qa/final/storage-scenarios.json",
+      "bytes": 7302,
+      "sha256": "26f0a83346dc2d87ce38d457d6d0f557db0266d8343e0f5d8d3252d1ce1e1ed4"
+    },
+    {
+      "path": "project/riff-workbench/qa/final/unchanged-core.json",
+      "bytes": 1975,
+      "sha256": "52a5efb49950a7e87767fa05b4b518e23d95934639ba5080da150d48b253e487"
+    },
+    {
+      "path": "project/riff-workbench/qa/final-fixture.html",
+      "bytes": 666,
+      "sha256": "0f5ec4e2bd57f6999a52708b1d9a0b81621bb3e681b6be159554304742734fcc"
+    },
+    {
+      "path": "project/riff-workbench/qa/final-fixture.ts",
+      "bytes": 3374,
+      "sha256": "6d1bef9b451f8c3d8107eb8e1c93b772005ecbc52ce2351a5869b78aad937c5c"
+    },
+    {
+      "path": "project/riff-workbench/qa/final-scenarios.html",
+      "bytes": 998,
+      "sha256": "c0ae77ab1aa3ecb85943be0d15bb4b126aa5fc15aea5376ee0bc971f998a13cb"
+    },
+    {
+      "path": "project/riff-workbench/qa/responsive.html",
+      "bytes": 1553,
+      "sha256": "bdf75f5dbcd7c003679416c744b496b979f1569e5527880b4cfc0041b9c745db"
+    },
+    {
+      "path": "project/riff-workbench/qa/source-manifest.json",
+      "bytes": 3520,
+      "sha256": "dfdd1479e82cf7c5e8b829621acd44c94c802d75412daf0f8a1ec201d80f72a1"
+    },
+    {
+      "path": "project/riff-workbench/qa/task-1-3a/base-comparison.json",
+      "bytes": 3483,
+      "sha256": "7f6fffe10f25e51d677fae8c14ed144109fbce11f8afe0ce19fcdcad492e2acd"
+    },
+    {
+      "path": "project/riff-workbench/qa/task-1-3a/baseline-ci.txt",
+      "bytes": 333,
+      "sha256": "52f0d09e9f53bf7e8e77f1e253dddd6da8162667a06e56984f2d2660550b2cd1"
+    },
+    {
+      "path": "project/riff-workbench/qa/task-1-3a/baseline-tests.txt",
+      "bytes": 387,
+      "sha256": "555b98392bfa6b7ef5a5b676460e4ca59d21b42ddaa47d851534bc5b3aff64f6"
+    },
+    {
+      "path": "project/riff-workbench/qa/task-1-3a/browser-evidence.json",
+      "bytes": 54241,
+      "sha256": "2012ceb2f0e15fe12c0732aabfd92f6efea75430880c3e66cb6600840a9aca1a"
+    },
+    {
+      "path": "project/riff-workbench/qa/task-1-3a/browser-verification.json",
+      "bytes": 603,
+      "sha256": "33d6a3bd9660da164d99a1b200550d23fd89ac722946448020da45da7a1c6abd"
+    },
+    {
+      "path": "project/riff-workbench/qa/task-1-3a/clean-build.txt",
+      "bytes": 576,
+      "sha256": "4ad7ada50265a7f2529606ec4d9ca63b36aa71dc5d1b6abac793ccb16a3c6ab3"
+    },
+    {
+      "path": "project/riff-workbench/qa/task-1-3a/clean-ci.txt",
+      "bytes": 124,
+      "sha256": "e9f0ac321553934aa66cc6e76e67a24d6b6769b682b9150dd478c61b8a8ad039"
+    },
+    {
+      "path": "project/riff-workbench/qa/task-1-3a/clean-tests.txt",
+      "bytes": 408,
+      "sha256": "593a8b64b215abaa7566b654c4207f4bd4962b1baa2bbcec18a3faf76dcab090"
+    },
+    {
+      "path": "project/riff-workbench/qa/task-1-3a/clean-typecheck.txt",
+      "bytes": 149,
+      "sha256": "7a85ec3a0167a0cead5502ccf6a9da3edd1f9e24eeeb92bd10eb04259fdf2b0e"
+    },
+    {
+      "path": "project/riff-workbench/qa/task-1-3a/command-results.json",
+      "bytes": 1065,
+      "sha256": "4878abce30ac5f4ff768d24901d6c066aed4d98b7d6380380c5f9cecce12d40d"
+    },
+    {
+      "path": "project/riff-workbench/qa/task-1-3a/format-command.txt",
+      "bytes": 771,
+      "sha256": "3440d373757fff0604ce392e6402a7babdf0d149ec305e75daccc4748b7a4f81"
+    },
+    {
+      "path": "project/riff-workbench/qa/task-1-3a/isolated-evaluation.txt",
+      "bytes": 432,
+      "sha256": "474ef436e15c342b5b0bd13fa5db3fc5fce2e52585a03bc0e9b7acf983e62cce"
+    },
+    {
+      "path": "project/riff-workbench/qa/task-1-3a/metronome-audio-output.json",
+      "bytes": 2629,
+      "sha256": "4b2f717786ad3f2448732c8d6cefd6cd789e082009cc06be263e754ab5b4deed"
+    },
+    {
+      "path": "project/riff-workbench/qa/task-1-3a/pitch-evaluation-command.txt",
+      "bytes": 415,
+      "sha256": "72ff83fb9ead6c2ea9c7995c366d4c4cf78fb090fd42432f6b894e1276d21940"
+    },
+    {
+      "path": "project/riff-workbench/qa/task-1-3a/pitch-evaluation.csv",
+      "bytes": 205998,
+      "sha256": "e784e38623f66a6f4f42460af63163af0b81437b297f9aa575cc7252d2c657b3"
+    },
+    {
+      "path": "project/riff-workbench/qa/task-1-3a/pitch-evaluation.json",
+      "bytes": 674001,
+      "sha256": "f0229e80caba7ecda6d5950bc09cc3b8931fcb47a993387f01d94c5278c6deb5"
+    },
+    {
+      "path": "project/riff-workbench/qa/task-1-3a/preliminary-build.txt",
+      "bytes": 576,
+      "sha256": "b9228e7f2fa943e228c159fb14a623569ef07a1aab23dfb6a41043c0d58f5387"
+    },
+    {
+      "path": "project/riff-workbench/qa/task-1-3a/preliminary-tests.txt",
+      "bytes": 391,
+      "sha256": "50c019fe7e11e9b3313cfe0a0c6c3f3553a2c4db525e0a0e8bd0f6863fd89ad5"
+    },
+    {
+      "path": "project/riff-workbench/qa/task-1-3a/preliminary-typecheck.txt",
+      "bytes": 149,
+      "sha256": "7a85ec3a0167a0cead5502ccf6a9da3edd1f9e24eeeb92bd10eb04259fdf2b0e"
+    },
+    {
+      "path": "project/riff-workbench/qa/task-1-3a/source-manifest.json",
+      "bytes": 5926,
+      "sha256": "05ac1c16ad8dcc862175767f4269a6c624cda453e44f330217a51ce81587cbf5"
+    },
+    {
+      "path": "project/riff-workbench/qa/task-1-3b/baseline-ci.txt",
+      "bytes": 332,
+      "sha256": "fbfb484cd564f8aa3b4fc19a4a35ede59c982ce6be333dae9242b51e81b772a9"
+    },
+    {
+      "path": "project/riff-workbench/qa/task-1-3b/baseline-tests.txt",
+      "bytes": 391,
+      "sha256": "4b610f93549637e69097ef94aa1b242f3e944c60651861037d39c1479f5a675c"
+    },
+    {
+      "path": "project/riff-workbench/qa/task-1-3b/clean-build.txt",
+      "bytes": 576,
+      "sha256": "c619d45766446b9d0a9e1ae79021c6175349ddb3d4a13d90923586fcc371c877"
+    },
+    {
+      "path": "project/riff-workbench/qa/task-1-3b/clean-ci.txt",
+      "bytes": 125,
+      "sha256": "961ad2f06738c4c82365459ba25275b3dac5bb1f651eb3f5402a5174bd5b18cc"
+    },
+    {
+      "path": "project/riff-workbench/qa/task-1-3b/clean-tests.txt",
+      "bytes": 391,
+      "sha256": "0c287da97f9a1c46edff38c709f216584643085be591b06d9e02ef078d4e56ee"
+    },
+    {
+      "path": "project/riff-workbench/qa/task-1-3b/clean-typecheck.txt",
+      "bytes": 149,
+      "sha256": "02e65e101c859fcb09ebc713f2fce80694f4622d7c346931150e5e9ef76d28c6"
+    },
+    {
+      "path": "project/riff-workbench/qa/task-1-3b/command-results.json",
+      "bytes": 838,
+      "sha256": "018bf99e43560eedbd1be900bd55471d46266aa06fccfbc93e2019b96f631b1b"
+    },
+    {
+      "path": "project/riff-workbench/qa/task-1-3b/evaluation-coherence.txt",
+      "bytes": 476,
+      "sha256": "d61b555d42c35b606bb24f27becfcd6c5b1c9069d068a881c2265a59da52840c"
+    },
+    {
+      "path": "project/riff-workbench/qa/task-1-3b/evaluation-fixed.txt",
+      "bytes": 476,
+      "sha256": "953732294b43d72bafd2a857da67a058d58331bfb4077ab5a0196337b8bd67ad"
+    },
+    {
+      "path": "project/riff-workbench/qa/task-1-3b/evaluation-run.txt",
+      "bytes": 443,
+      "sha256": "f9bfbf8d1cf61e5ae69e5ad429d5f45607d745743cb4d1ee99c48d19449fc328"
+    },
+    {
+      "path": "project/riff-workbench/qa/task-1-3b/initial-command-results.json",
+      "bytes": 653,
+      "sha256": "90c8719e86322d25e120c3d207bd4b529fa2ef048fd14316d3be0a627c94aaed"
+    },
+    {
+      "path": "project/riff-workbench/qa/task-1-3b/initial-full-test-timeout.txt",
+      "bytes": 2203,
+      "sha256": "a02c710b78e2ffe869479c3af29db4455c47dcafe8d5d55e7e317ffd027e1967"
+    },
+    {
+      "path": "project/riff-workbench/qa/task-1-3b/phase-first.txt",
+      "bytes": 1626,
+      "sha256": "fa99a05c9fe6f96049277f0c609fbf6a496f99844621c343301937cf018799f9"
+    },
+    {
+      "path": "project/riff-workbench/qa/task-1-3b/phase-fixed.txt",
+      "bytes": 1313,
+      "sha256": "2db022e1165e4f9b487b7cba1dc5fcee7440df60b854a2d0718f0eb6aa415af5"
+    },
+    {
+      "path": "project/riff-workbench/qa/task-1-3b/strobe-evaluation.json",
+      "bytes": 2281525,
+      "sha256": "2a1a20e5ff6d676d2a63926033de1327b46191fba19e776611e11a10f7d5bfdd"
+    },
+    {
+      "path": "project/riff-workbench/qa/task-1-3b/strobe-timeseries.csv",
+      "bytes": 807092,
+      "sha256": "efa56982371f965e73abdd6529e971c2ffe88566ce58c70f9e1fe16bb274b1be"
+    },
+    {
+      "path": "project/riff-workbench/qa/task-1-3b/targeted.txt",
+      "bytes": 496,
+      "sha256": "848d843b1415ed80c533dc953044f33ea6168f4a90903227a17f7652fe3c816f"
+    },
+    {
+      "path": "project/riff-workbench/qa/tuner-fixture.ts",
+      "bytes": 13254,
+      "sha256": "2a9ba6d1ca5595a46e77e1cdb02ddbc55a053ca7998c5a15c3454cee3c511aed"
+    },
+    {
+      "path": "project/riff-workbench/qa/tuner.html",
+      "bytes": 3241,
+      "sha256": "9c60806d1251cdd76912953fbe58b53b8f12c5b58188ca00d775732f8b1c3032"
+    },
+    {
+      "path": "project/riff-workbench/screenshots/final/before-after-mobile.jpg",
+      "bytes": 108947,
+      "sha256": "8e042203048269788d04e0fe349d587a7cb79a1027a02fdddfbab851a5a41a5e"
+    },
+    {
+      "path": "project/riff-workbench/screenshots/final/before-after-settings.jpg",
+      "bytes": 241215,
+      "sha256": "966d61b482563c01692fa48a91c6d10050ca35d7105baed4f7a4df0e117244ff"
+    },
+    {
+      "path": "project/riff-workbench/screenshots/final/before-mobile-help-off.jpg",
+      "bytes": 52902,
+      "sha256": "1bc86247b5125ae403a6dd1c5185279109c308ef0391a2fc553fe9d46a485070"
+    },
+    {
+      "path": "project/riff-workbench/screenshots/final/before-mobile-help-on.jpg",
+      "bytes": 61367,
+      "sha256": "bb6ca8a7b05efb7f35cfa71ff9ef46ceb988366e8fda460b1fd1f156047bf288"
+    },
+    {
+      "path": "project/riff-workbench/screenshots/final/before-pc-help-off.jpg",
+      "bytes": 60031,
+      "sha256": "505242d0fd695df62d5a1a997dee27cf70bd68d0710ee4f95183256e735ab629"
+    },
+    {
+      "path": "project/riff-workbench/screenshots/final/before-pc-help-on.jpg",
+      "bytes": 81610,
+      "sha256": "d0cfb59a2a5e73be59d017091aa67a69754f30bb93f4e126cd14a17dcd9550ac"
+    },
+    {
+      "path": "project/riff-workbench/screenshots/final/before-settings-off.jpg",
+      "bytes": 61858,
+      "sha256": "f63f85050676cca7d65d31a4873a808ea4fb3a6039a68c9b9c7175a19238e7a3"
+    },
+    {
+      "path": "project/riff-workbench/screenshots/final/before-settings.jpg",
+      "bytes": 62359,
+      "sha256": "2363f612018130e6c2354d150163e65199e31f7b2fa4ee3d1abde8e8094f66c6"
+    },
+    {
+      "path": "project/riff-workbench/screenshots/final/final-details.jpg",
+      "bytes": 69791,
+      "sha256": "596e0adc6af10f20200906b0eac50a59256e2e1543d40606a2ffc06330f489c7"
+    },
+    {
+      "path": "project/riff-workbench/screenshots/final/final-light.jpg",
+      "bytes": 62938,
+      "sha256": "bede88ed18456d33ffad8b21fc7eb6eb85a0000782bb19345b604b1bda0d5113"
+    },
+    {
+      "path": "project/riff-workbench/screenshots/final/final-mobile-help-on.jpg",
+      "bytes": 59674,
+      "sha256": "417836fe0e2c959572f7c899163df4349aef3a29c7c279178f51d9eddccb4deb"
+    },
+    {
+      "path": "project/riff-workbench/screenshots/final/final-mobile.jpg",
+      "bytes": 67271,
+      "sha256": "8ea51b494c79b510ac284d2f7f9d6dd4b12fd7d4544f79d3f693e4a976e5005c"
+    },
+    {
+      "path": "project/riff-workbench/screenshots/final/final-pc-help-off.jpg",
+      "bytes": 60432,
+      "sha256": "619061ca5e08783cc3530dcde143bdc494c8e75a8e764216a34352fc093f4bdb"
+    },
+    {
+      "path": "project/riff-workbench/screenshots/final/final-pc-help-on.jpg",
+      "bytes": 77862,
+      "sha256": "634e92dcdd6152eac2edebc78ad29bd946c27a7f515c705f3c9384542b25c614"
+    },
+    {
+      "path": "project/riff-workbench/screenshots/final/final-settings.jpg",
+      "bytes": 47641,
+      "sha256": "422c750db1f6d031a674196a51313abc3d3d39931362df7a144096ba8f12b47f"
+    },
+    {
+      "path": "project/riff-workbench/screenshots/final/qa-audio-error.jpg",
+      "bytes": 59861,
+      "sha256": "a19f13d63ccca9a1b62152229adefed3cf49ffe19646823044324fc0c9c78788"
+    },
+    {
+      "path": "project/riff-workbench/screenshots/final/theme-comparison.jpg",
+      "bytes": 265460,
+      "sha256": "1c6c2314010bd1878df82d53ce33bd53ffef8c738e3f16709d7f68cd5d3bd695"
+    },
+    {
+      "path": "project/riff-workbench/screenshots/home-desktop.jpg",
+      "bytes": 91930,
+      "sha256": "80f4d2846778ce19e0fd9ad63e6953e9df87ade3265f9183b460e1b0f4fe10fa"
+    },
+    {
+      "path": "project/riff-workbench/screenshots/home-mobile.jpg",
+      "bytes": 40974,
+      "sha256": "1cd6e8d88a9a8ea1f3ffcd1415613f73860d3aad8091cd02eedb52a54afe6339"
+    },
+    {
+      "path": "project/riff-workbench/screenshots/metronome-desktop.jpg",
+      "bytes": 78452,
+      "sha256": "916cbe90e1fecc769c70192625e8d8ff980fc1ff6481f190dd513af8a2ce8411"
+    },
+    {
+      "path": "project/riff-workbench/screenshots/metronome-details.jpg",
+      "bytes": 89273,
+      "sha256": "1517fc8e390b46eedb1afdc183ad5ab4f327848aa072b3cb65e9513d5fb4a566"
+    },
+    {
+      "path": "project/riff-workbench/screenshots/metronome-light.jpg",
+      "bytes": 78369,
+      "sha256": "9d8c8c95e72e179a207b33a788e7aa73cf54789c1d05f98d94123f086e5175e1"
+    },
+    {
+      "path": "project/riff-workbench/screenshots/metronome-mobile.jpg",
+      "bytes": 71705,
+      "sha256": "eef2d9725423072c0a20c0c6642ff0f2233044d6f6c58855baa27be7140ab4fe"
+    },
+    {
+      "path": "project/riff-workbench/screenshots/practice.jpg",
+      "bytes": 66481,
+      "sha256": "730913af86b147a89bfe496ebb15462d62510cab4fed3713d6c7f84db2ae6b6d"
+    },
+    {
+      "path": "project/riff-workbench/screenshots/settings.jpg",
+      "bytes": 56712,
+      "sha256": "ffcb09bacf689d960001d927e514d644f5c1e0e0219ea634bb560d9039b81e78"
+    },
+    {
+      "path": "project/riff-workbench/screenshots/tools-integration.jpg",
+      "bytes": 63700,
+      "sha256": "3ea0257fc07058d9865ddbe03cd91beb6760cef439ec99bed8549d2e4a51ab05"
+    },
+    {
+      "path": "project/riff-workbench/screenshots/tuner/01-tuner-pc.jpg",
+      "bytes": 48141,
+      "sha256": "1db205ed6a4a98c649b4ed5655bb3adc5f3c956028f21f84f7c0e01eb46863c9"
+    },
+    {
+      "path": "project/riff-workbench/screenshots/tuner/02-tuner-mobile.jpg",
+      "bytes": 52919,
+      "sha256": "964a61b81e84595c9c33aaa5faacfa6027a318ff21118fc892039c7f99eb2b4d"
+    },
+    {
+      "path": "project/riff-workbench/screenshots/tuner/03-tuner-fine.jpg",
+      "bytes": 50640,
+      "sha256": "9d7ccb64b891a86401c49fcf52fe9ec698570377b3b79121a2cbf6882f12f631"
+    },
+    {
+      "path": "project/riff-workbench/screenshots/tuner/04-tuner-analysis-settings.jpg",
+      "bytes": 66211,
+      "sha256": "2b9d782cf92f6d29fed80f1522036ee1b5bf40e023b752cae9c8d6f2962df80c"
+    },
+    {
+      "path": "project/riff-workbench/screenshots/tuner/05-tuner-presets.jpg",
+      "bytes": 47820,
+      "sha256": "bb3bc495fe099c0188b927e37562ad3bcc3acbaf0fc783596ad6fae408729626"
+    },
+    {
+      "path": "project/riff-workbench/screenshots/tuner/06-tuner-custom-preset.jpg",
+      "bytes": 56122,
+      "sha256": "4a2d4655130f46d1745b01084a210c9b90919c12cc55c0ed2ee750e91a3c72b8"
+    },
+    {
+      "path": "project/riff-workbench/screenshots/tuner/07-tuner-input-devices.jpg",
+      "bytes": 68733,
+      "sha256": "17827b4189c23fdb2afc29538c41f20027d31ae5a79ad581f14bc056d550d5e7"
+    },
+    {
+      "path": "project/riff-workbench/screenshots/tuner/08-app-settings-precise.jpg",
+      "bytes": 77773,
+      "sha256": "7d64d05dfa2d4dcb7a7c6c6b7c4dabda53daba27e0405662fb225e4f704be993"
+    },
+    {
+      "path": "project/riff-workbench/screenshots/tuner/09-tuner-light-help-on.jpg",
+      "bytes": 52548,
+      "sha256": "bf3a2833b8838ad7b1b328e4768397c4de03ebedd5e1cf86046dd94f5f813780"
+    },
+    {
+      "path": "project/riff-workbench/screenshots/tuner/11-tools-integration.jpg",
+      "bytes": 65364,
+      "sha256": "2d46bf6f85e395b5b6c8777548eabd6b7ae6ba41030668ca97ac37bf1e2513c8"
+    },
+    {
+      "path": "project/riff-workbench/screenshots/tuner/README.md",
+      "bytes": 1135,
+      "sha256": "7074d889e68b5e83cbd21aa18636d6468e9d5e4e0642871c72ea955f7a648a84"
+    },
+    {
+      "path": "project/riff-workbench/screenshots/tuner/TUNER_SCREENS_TASK_1-3A.jpg",
+      "bytes": 334276,
+      "sha256": "ccc5ffdd795f291ff58cc99e3247e7326190fa67ac3636822ed2fcc687fe0698"
+    },
+    {
+      "path": "project/riff-workbench/screenshots/tuner/after-primary-hover.jpg",
+      "bytes": 46871,
+      "sha256": "1049c3fe3322c68dbd449e7446ef13b2ce4cb5f4405eafaf21c79a6769b34703"
+    },
+    {
+      "path": "project/riff-workbench/screenshots/tuner/before-primary-hover.jpg",
+      "bytes": 46562,
+      "sha256": "7b39912301501d2e959aee77c97d731ef6f93d01f05da296a88d9dc9684353e3"
+    },
+    {
+      "path": "project/riff-workbench/screenshots/tuner/primary-hover-comparison.jpg",
+      "bytes": 81222,
+      "sha256": "6d9c548a4b9b1ac1284a3412acc931dd2400332c6b6dca891df3e2c596d783ee"
+    },
+    {
+      "path": "project/riff-workbench/scripts/verify-task-1-3b.py",
+      "bytes": 1374,
+      "sha256": "939866035bdfde9d98cf032eb734a42f04b504306455dc78d6362abcbdd12136"
+    },
+    {
+      "path": "project/riff-workbench/src/app/App.tsx",
+      "bytes": 1870,
+      "sha256": "948a3da71345d5a20bcbe354a02bc6de599a3d3f4488ad22330ca2933fba973b"
+    },
+    {
+      "path": "project/riff-workbench/src/app/AppShell.tsx",
+      "bytes": 5510,
+      "sha256": "f38327afab0549743f3ad6d5c331b7f4bab7c537e84c5f905a9d7474380f99bb"
+    },
+    {
+      "path": "project/riff-workbench/src/app/routes.ts",
+      "bytes": 1195,
+      "sha256": "35ad2cca318e30f1f075ee83f6ea94e07b372dac426013f4ce69a5db1ff2a5cd"
+    },
+    {
+      "path": "project/riff-workbench/src/app/useHelpMode.ts",
+      "bytes": 1430,
+      "sha256": "2931135419d8c8ddf3b22487a715f70c40ae1dc002a3b3cd80d78b21b8d2d514"
+    },
+    {
+      "path": "project/riff-workbench/src/app/useThemeSettings.ts",
+      "bytes": 1543,
+      "sha256": "ae7166faca342826259002d689c4ec27c031e417248202216bd9f2038f912334"
+    },
+    {
+      "path": "project/riff-workbench/src/components/HelpModeToggle.tsx",
+      "bytes": 938,
+      "sha256": "ecfca371ed45042a4d8e7eff4290cc995e33aaf67b5b8d9a0e7fcb2d03636bbe"
+    },
+    {
+      "path": "project/riff-workbench/src/components/Icon.tsx",
+      "bytes": 2935,
+      "sha256": "66a6f515c94c58b5cd6008bf454ffe11c203e572d7172bbbb1fb62bdd1371665"
+    },
+    {
+      "path": "project/riff-workbench/src/components/Ui.tsx",
+      "bytes": 1700,
+      "sha256": "c04f86bc37853411e4e8a275629c265539f5b8bf24567e863ddad0ad5b1c7f08"
+    },
+    {
+      "path": "project/riff-workbench/src/data/helpModeRepository.ts",
+      "bytes": 1412,
+      "sha256": "b92c1eb65482bd9c7f7bbe211e43a23ea7f70f97124a868dbc2ca85090800522"
+    },
+    {
+      "path": "project/riff-workbench/src/data/metronomeRepository.ts",
+      "bytes": 1211,
+      "sha256": "10f69c8149ae09c3bbb36807d7ef5ca3e96c30da39a967d442dc90292ee9b595"
+    },
+    {
+      "path": "project/riff-workbench/src/data/models.ts",
+      "bytes": 717,
+      "sha256": "e73d52a53d72f636ac24d7e4fd617a660cc60cf576deaee8a791b324581d0b9f"
+    },
+    {
+      "path": "project/riff-workbench/src/data/settingsRepository.ts",
+      "bytes": 2924,
+      "sha256": "8d85232f50ee85b4af978b4e77859a8847541f931f7745cc6fd1f06bf2db4797"
+    },
+    {
+      "path": "project/riff-workbench/src/data/tunerRepository.ts",
+      "bytes": 2281,
+      "sha256": "7bf0625b2a3338a4782c1392ec8c3fd6d9cce9ebcf61a01ed7539f969c9bc5ea"
+    },
+    {
+      "path": "project/riff-workbench/src/main.tsx",
+      "bytes": 330,
+      "sha256": "913140359b3f2c853503d293b9e745071c5a316e76985c1804e39d2bb88d3b40"
+    },
+    {
+      "path": "project/riff-workbench/src/metronome/NumberField.tsx",
+      "bytes": 916,
+      "sha256": "b19904b6a5001f51ddf7c114f9bd0f88f8f6b64ba0bfb82e6f12ec0c503628a0"
+    },
+    {
+      "path": "project/riff-workbench/src/metronome/engine.ts",
+      "bytes": 7118,
+      "sha256": "e9894b3128175c04cd3784b66c60cad6a941bb3c5c3555c7e718a2267bce1085"
+    },
+    {
+      "path": "project/riff-workbench/src/metronome/settings.ts",
+      "bytes": 4206,
+      "sha256": "beb7bf640aea561f0483356ec8215d70dc6904c0fbaac9ca894fe4c5e5ebb61c"
+    },
+    {
+      "path": "project/riff-workbench/src/metronome/timing.ts",
+      "bytes": 4724,
+      "sha256": "1ec2b0a2afa17b3eff607c5dcb7f9686ccf1eb05e046cb0fe04a26f61c42abc3"
+    },
+    {
+      "path": "project/riff-workbench/src/metronome/useMetronomeSettings.ts",
+      "bytes": 1821,
+      "sha256": "adb579ad5a10b1e97906fe64268d4e8235a101ce4f0e445b57548ffee0045e9d"
+    },
+    {
+      "path": "project/riff-workbench/src/pages/FeaturePage.tsx",
+      "bytes": 6204,
+      "sha256": "7994b01ac983dd80e3c18a70d5acff9ac1b6bfcca841731b40a85d624b663b8a"
+    },
+    {
+      "path": "project/riff-workbench/src/pages/HomePage.tsx",
+      "bytes": 6198,
+      "sha256": "ffc24411ba3706ccca0f6e6de3bb777e0e8af01074d14fd2047b48c29a8bd511"
+    },
+    {
+      "path": "project/riff-workbench/src/pages/MetronomePage.tsx",
+      "bytes": 19083,
+      "sha256": "ef2bdb68408a02c007600c0c7eee10c8a700690e7d54b5b245686a37f8b3d185"
+    },
+    {
+      "path": "project/riff-workbench/src/pages/SettingsPage.tsx",
+      "bytes": 5845,
+      "sha256": "9d9f0f6f4120564e42305f8d74e2fae96cb170ce7fbb913e707ade7139bf0aa0"
+    },
+    {
+      "path": "project/riff-workbench/src/pages/TunerPage.tsx",
+      "bytes": 18875,
+      "sha256": "d3a8f8a9c4685690b1a1ccd367386668fe7a4d512ea9dbb44772296d8e25b99f"
+    },
+    {
+      "path": "project/riff-workbench/src/styles/app.css",
+      "bytes": 17032,
+      "sha256": "1f50cd89300fa150e316f33ac0ae009e7ef51434e0b462b043676164fb348026"
+    },
+    {
+      "path": "project/riff-workbench/src/styles/metronome.css",
+      "bytes": 14197,
+      "sha256": "0d2c92b98eb46c4508bce7424465ebdc526d9f64baf00145d81fddb907a0d83c"
+    },
+    {
+      "path": "project/riff-workbench/src/styles/theme.css",
+      "bytes": 1729,
+      "sha256": "5e0358fbdbdaf4db08c14d220c60af3e40deedc1bceabb1fce6962622db34f27"
+    },
+    {
+      "path": "project/riff-workbench/src/styles/tuner.css",
+      "bytes": 15724,
+      "sha256": "1a750258f24cb963cc7279cfd4ada6dd27305091cf1779d67cf3e105d5d33781"
+    },
+    {
+      "path": "project/riff-workbench/src/tuner/AnalysisSettings.tsx",
+      "bytes": 1481,
+      "sha256": "e7cad86c24c868c7b17ff692b54ef77c446761398f3816ed3e99d47ca723cf22"
+    },
+    {
+      "path": "project/riff-workbench/src/tuner/PresetEditor.tsx",
+      "bytes": 6175,
+      "sha256": "fb5339893a5adbc23cc03a14bf493ff9533d958987338365608940d2dae87581"
+    },
+    {
+      "path": "project/riff-workbench/src/tuner/StrobeView.tsx",
+      "bytes": 4833,
+      "sha256": "c8140a9cc82fcba62916f1e269dda33f6fa59f126d80610eb210de94d3acedf6"
+    },
+    {
+      "path": "project/riff-workbench/src/tuner/TunerDisplay.tsx",
+      "bytes": 5406,
+      "sha256": "abb548b3044621b148d5652bced1f206d8388439781aa3627f5abf8c0d3467ed"
+    },
+    {
+      "path": "project/riff-workbench/src/tuner/dsp.ts",
+      "bytes": 9556,
+      "sha256": "7a95259ea3a600223c29ca09748a4ad35c049860e5627a7b50c77728297092a7"
+    },
+    {
+      "path": "project/riff-workbench/src/tuner/inputEngine.ts",
+      "bytes": 15216,
+      "sha256": "98fab4d72f29ffa6f9324682d3fc33068dfe408958c06714b5d13c5d7afe25f7"
+    },
+    {
+      "path": "project/riff-workbench/src/tuner/music.ts",
+      "bytes": 1984,
+      "sha256": "09d1ee10aa1261b43d3dc1ebe1b80544f539cdebe28697468384b3adde6c31ef"
+    },
+    {
+      "path": "project/riff-workbench/src/tuner/pitch.worker.ts",
+      "bytes": 1813,
+      "sha256": "8f2fc8ac9ddc91902ebfa26f428a7bf481309deb6707d28dde17a6463904ae3b"
+    },
+    {
+      "path": "project/riff-workbench/src/tuner/protocol.ts",
+      "bytes": 534,
+      "sha256": "e52525820eda169cda38cfacddff1c1917e1e671d0112a1ccdef7eff750f9ba5"
+    },
+    {
+      "path": "project/riff-workbench/src/tuner/settings.ts",
+      "bytes": 4857,
+      "sha256": "2307669143b90473c7b4b74a0ec75fff1ab352513f7725aac61ed1737cf6331c"
+    },
+    {
+      "path": "project/riff-workbench/src/tuner/strobe.ts",
+      "bytes": 7781,
+      "sha256": "576b1096b404ea51c49aca0f5e54a4819d40005d4b551fd37d7758121a416fc6"
+    },
+    {
+      "path": "project/riff-workbench/src/tuner/tracker.ts",
+      "bytes": 2386,
+      "sha256": "8ea8c4e796201c3f28059d6a21615d696aafc34ff91d9ac10dc9b10af4228f8b"
+    },
+    {
+      "path": "project/riff-workbench/src/tuner/useTunerSettings.ts",
+      "bytes": 1877,
+      "sha256": "3c99c742530812364c37be15116a09712b232ab176f14a2ee71a50f84756a98a"
+    },
+    {
+      "path": "project/riff-workbench/src/vite-env.d.ts",
+      "bytes": 38,
+      "sha256": "65996936fbb042915f7b74a200fcdde7e410f32a669b1ab9597cfaa4b0faddb5"
+    },
+    {
+      "path": "project/riff-workbench/tests/helpModeRepository.test.ts",
+      "bytes": 4561,
+      "sha256": "3217b84ac1f157bbdb316353f32342ffe446f9f37ebdafd60c3fe2fcb1818191"
+    },
+    {
+      "path": "project/riff-workbench/tests/helpModeUi.test.tsx",
+      "bytes": 4079,
+      "sha256": "1c92bb0ccbd9a9e20c8cd4ab7d2f401797228352ce18b9e477787b1948a64ba5"
+    },
+    {
+      "path": "project/riff-workbench/tests/metronomeEngine.test.ts",
+      "bytes": 8731,
+      "sha256": "4dc3ed996f9066b4d438f527a25be062a8b9c146e4915f9af49a113e643df1d0"
+    },
+    {
+      "path": "project/riff-workbench/tests/metronomeRepository.test.ts",
+      "bytes": 5649,
+      "sha256": "207a9062a4c2f551e439eefadf97b0ef3dd589ba3775844614babcd3cada2a7a"
+    },
+    {
+      "path": "project/riff-workbench/tests/metronomeTiming.test.ts",
+      "bytes": 8306,
+      "sha256": "ac5808c41a7df15965fd940f643828b0c9d3b023a9744b795f653dac0f0849c5"
+    },
+    {
+      "path": "project/riff-workbench/tests/settingsRepository.test.ts",
+      "bytes": 2582,
+      "sha256": "6b098d91b16b6af26d1accb71deb3967eca8a0da83bde3f54b05098797306d70"
+    },
+    {
+      "path": "project/riff-workbench/tests/strobeAnalysis.test.ts",
+      "bytes": 6857,
+      "sha256": "d02e4590cee3e46f11f8ff8a8fea7173df4496d8a4d255e1774dbedac370ef79"
+    },
+    {
+      "path": "project/riff-workbench/tests/strobeEvaluation.test.ts",
+      "bytes": 6275,
+      "sha256": "599f44167a13888133dab05ba9634becdf3f96cf4bbdc5a3c930c4ac01e2ca97"
+    },
+    {
+      "path": "project/riff-workbench/tests/strobeRepository.test.ts",
+      "bytes": 4479,
+      "sha256": "28879c344e04324d96b210d2667c2ef5ecc2e805e0469d00fcc5cdddf2223b30"
+    },
+    {
+      "path": "project/riff-workbench/tests/strobeUi.test.tsx",
+      "bytes": 4496,
+      "sha256": "316a810e117416d1fd8c9878e8c2b3178d0d2109561fce6f4e127fd04e406625"
+    },
+    {
+      "path": "project/riff-workbench/tests/strobeWorker.test.ts",
+      "bytes": 1737,
+      "sha256": "5a1b341bd91572c57773f80f000a3e9f1331dc5f53552dda78be13506f6ddc6c"
+    },
+    {
+      "path": "project/riff-workbench/tests/tunerCapture.test.ts",
+      "bytes": 2848,
+      "sha256": "22dca0a32d6862a7828729197c974f624f485b566ec6bc8de745c19f5a6abcdc"
+    },
+    {
+      "path": "project/riff-workbench/tests/tunerDsp.test.ts",
+      "bytes": 6827,
+      "sha256": "c153242647bab4edf46c05315c7a1cea2b7f120713e538222e2ae8a4f1b2d382"
+    },
+    {
+      "path": "project/riff-workbench/tests/tunerEvaluation.test.ts",
+      "bytes": 8988,
+      "sha256": "f7df7c9c8c9afdd75bf6e9d224dad34cc8b19c811b99f9a8bb9aca78f54c2dc6"
+    },
+    {
+      "path": "project/riff-workbench/tests/tunerInput.test.ts",
+      "bytes": 13671,
+      "sha256": "7647f5064defd19c0678bae513c0be678bfa25663e8db8e74087876796651798"
+    },
+    {
+      "path": "project/riff-workbench/tests/tunerRepository.test.ts",
+      "bytes": 5901,
+      "sha256": "9058653d60f4d6e7f9cc8ca2dd75b25d2267f1eec4e64e413913822c2cf9e240"
+    },
+    {
+      "path": "project/riff-workbench/tests/tunerSignals.ts",
+      "bytes": 683,
+      "sha256": "51dcb0c906eb4ff08d35d3eb04042e14230cb78dab4a190273c4fafaeeaa415b"
+    },
+    {
+      "path": "project/riff-workbench/tests/tunerUi.test.tsx",
+      "bytes": 6638,
+      "sha256": "f031f559d9947a122fbd28cafb8f1ad3a161ce17d8928a8d894fb48581d42633"
+    },
+    {
+      "path": "project/riff-workbench/tsconfig.json",
+      "bytes": 449,
+      "sha256": "a7ea730af255b336ca0afb2887403adf64c74de25049f87a9f1aa9dbd4760773"
+    },
+    {
+      "path": "project/riff-workbench/vite.config.ts",
+      "bytes": 279,
+      "sha256": "06f144ff6c68b344efbe0e3d1b0d834c7f65a4a75cf64151345ce40f5acd4621"
+    },
+    {
+      "path": "project/riff-workbench/vitest.config.ts",
+      "bytes": 270,
+      "sha256": "104bcee2f9077fa83cf900889e643bf55fec2670e018a56f3d5c790b84a37d80"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+$ npm test
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm.
+
+> riff-workbench@0.2.1 test
+> vitest run
+
+
+ RUN  v4.1.12 /workspace/scratch/ff92c8e67ede/final-quality/riff-workbench
+
+ ❯ tests/helpModeRepository.test.ts (4 tests | 1 failed) 46ms
+     × rejects invalid records without overwriting them 7ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  tests/helpModeRepository.test.ts > help mode settings > rejects invalid records without overwriting them
+NotFoundError: No objectStore named settings in this database
+ ❯ new NotFoundError node_modules/fake-indexeddb/build/esm/lib/errors.js:59:5
+ ❯ FDBDatabase.transaction node_modules/fake-indexeddb/build/esm/FDBDatabase.js:146:15
+ ❯ putRecord tests/helpModeRepository.test.ts:24:17
+     22|     request.onerror = () => reject(request.error)
+     23|   })
+     24|   const tx = db.transaction('settings', 'readwrite')
+       |                 ^
+     25|   tx.objectStore('settings').put(value, key)
+     26|   await new Promise<void>((resolve, reject) => {
+ ❯ tests/helpModeRepository.test.ts:68:5
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed | 4 passed (5)
+      Tests  1 failed | 93 passed (94)
+   Start at  12:32:32
+   Duration  591ms (transform 377ms, setup 0ms, import 653ms, tests 405ms, environment 1ms)
+
+exit 1
+
+$ npm run build
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm.
+
+> riff-workbench@0.2.1 build
+> tsc --noEmit && vite build
+
+src/pages/MetronomePage.tsx(5,1): error TS6133: 'Icon' is declared but its value is never read.
+exit 2

@@ -1,0 +1,47 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm.
+
+> riff-workbench@0.3.1 test
+> vitest run
+
+
+ RUN  v4.1.12 /workspace/scratch/ff92c8e67ede/task-1-3b/riff-workbench
+
+ ❯ tests/tunerEvaluation.test.ts (1 test | 1 failed) 155184ms
+     × measures error, dispersion, outliers, processing time and mode latency 155179ms
+ ❯ tests/strobeEvaluation.test.ts (1 test | 1 failed) 159633ms
+   × evaluates real shared DSP + tracker + I/Q on inharmonicity, decay, hum and micro-detuning 159630ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 2 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  tests/strobeEvaluation.test.ts > evaluates real shared DSP + tracker + I/Q on inharmonicity, decay, hum and micro-detuning
+Error: Test timed out in 120000ms.
+If this is a long-running test, pass a timeout value as the last argument or configure it globally with "testTimeout".
+ ❯ tests/strobeEvaluation.test.ts:33:1
+     31| }
+     32| function percentile(a:number[], p:number) { const s=[...a].sort((x,y)=…
+     33| it('evaluates real shared DSP + tracker + I/Q on inharmonicity, decay,…
+       | ^
+     34|   const rows:Record<string,string|number|null>[]=[]
+     35|   const latencies:Record<string,string|number|null>[]=[]
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
+
+ FAIL  tests/tunerEvaluation.test.ts > reproducible synthetic accuracy evaluation > measures error, dispersion, outliers, processing time and mode latency
+Error: Test timed out in 120000ms.
+If this is a long-running test, pass a timeout value as the last argument or configure it globally with "testTimeout".
+ ❯ tests/tunerEvaluation.test.ts:14:3
+     12| }
+     13| describe('reproducible synthetic accuracy evaluation', () => {
+     14|   it('measures error, dispersion, outliers, processing time and mode l…
+       |   ^
+     15|     const rows: {
+     16|       mode: 'standard' | 'precise'
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/2]⎯
+
+
+ Test Files  2 failed | 15 passed (17)
+      Tests  2 failed | 529 passed (531)
+   Start at  17:09:59
+   Duration  162.08s (transform 5.66s, setup 0ms, import 9.75s, tests 336.63s, environment 5ms)
+
