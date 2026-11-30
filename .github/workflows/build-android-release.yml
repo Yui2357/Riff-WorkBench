@@ -80,7 +80,7 @@ jobs:
           "$ANDROID_HOME/build-tools/35.0.0/aapt" dump permissions release-output/RiffWorkbench.apk > release-output/permissions.txt
           grep -q 'android.permission.RECORD_AUDIO' release-output/permissions.txt
           grep -q 'android.permission.MODIFY_AUDIO_SETTINGS' release-output/permissions.txt
-          grep -qi '9df762a202fce33be0c51a7610f6b9f59f06e246dd83db574e10d95b88e532e5' release-output/signature.txt
+          grep -qi '98b082f3f142467360d788b75d07d086e86e6e6383d3f4e9e8952dc71e416176' release-output/signature.txt
           cd release-output
           mv RiffWorkbench.apk "RiffWorkbench-signed-release-${GITHUB_RUN_NUMBER}-${GITHUB_RUN_ATTEMPT}.apk"
           mv RiffWorkbench-web.zip "RiffWorkbench-web-${GITHUB_RUN_NUMBER}-${GITHUB_RUN_ATTEMPT}.zip"
