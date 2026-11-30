@@ -1,0 +1,75 @@
+name: Validate Riff Workbench
+on:
+  push:
+    branches: [main, 'wip/**', 'feat/**']
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: riff-ci-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: project/riff-workbench
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: project/riff-workbench/package-lock.json
+      - name: Verify canonical backup
+        if: ${{ hashFiles('handoff/task-1-3b/SOURCE_CHECKSUMS.json') == '' }}
+        working-directory: .
+        run: python3 integrity/verify-backup.py
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm test
+        if: github.event_name != 'push' || github.ref != 'refs/heads/main'
+        env:
+          STROBE_EVALUATE: '1'
+          STROBE_OUTPUT_DIR: lab/results/noise/strobe
+      - run: npm run build
+      - run: npm run build:single
+      - name: Preserve standalone HTML
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: riff-standalone-html-${{ github.run_id }}
+          path: release-output/RiffWorkbench.html
+          if-no-files-found: error
+      - run: npm --prefix lab ci
+      - run: npm --prefix lab test
+      - run: npm --prefix lab run noise
+        if: github.event_name != 'push' || github.ref != 'refs/heads/main'
+      - run: npm --prefix lab exec playwright install --with-deps chromium
+        if: github.event_name != 'push' || github.ref != 'refs/heads/main'
+      - run: npm --prefix lab run browser
+        if: github.event_name != 'push' || github.ref != 'refs/heads/main'
+      - run: npm --prefix lab run strobe
+        if: github.event_name != 'push' || github.ref != 'refs/heads/main'
+      - name: Preserve browser evidence even on failure
+        if: always() && (github.event_name != 'push' || github.ref != 'refs/heads/main')
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: guitar-lab-${{ github.run_id }}
+          path: project/riff-workbench/lab/results/latest/
+          retention-days: 30
+      - name: Preserve Task 1-3B evidence
+        if: always() && (github.event_name != 'push' || github.ref != 'refs/heads/main')
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: task-1-3b-${{ github.run_id }}
+          path: project/riff-workbench/lab/results/strobe/
+          retention-days: 30
+      - name: Preserve noise comparison
+        if: always() && (github.event_name != 'push' || github.ref != 'refs/heads/main')
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: noise-accuracy-${{ github.run_id }}
+          path: project/riff-workbench/lab/results/noise/
+          retention-days: 30
