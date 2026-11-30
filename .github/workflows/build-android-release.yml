@@ -1,7 +1,7 @@
 name: Release HTML and APK
 on:
   push:
-    branches: [main, 'fix/shared-signing-fingerprint']
+    branches: [main]
   workflow_dispatch:
     inputs:
       publish:
